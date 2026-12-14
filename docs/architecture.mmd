@@ -1,0 +1,39 @@
+flowchart LR
+  subgraph local["Developer machine, loopback only"]
+    browser["Browser<br/>four views"]
+    bff["Local API (BFF)<br/>sessions, CSRF, ownership, idempotency, dispatch"]
+    ledger[("SQLite ledger")]
+    replay["Static replay<br/>no credentials, no API client"]
+  end
+  subgraph aws["AWS account, us-east-1"]
+    cognito["Cognito<br/>code flow with PKCE"]
+    ecr["ECR<br/>image pinned by digest"]
+    subgraph runtime["AgentCore Runtime, ARM64 container"]
+      handler["Request handler<br/>verify token, bind scope and limits"]
+      agent["Strands agent<br/>at most 4 model calls, 6 reads, 60 s"]
+      policy["Tool policy<br/>decide and audit before every read"]
+      tools["Read-only tools<br/>search, get"]
+      denied["Denied<br/>no content"]
+      validator["Answer validator"]
+    end
+    ergo["Bedrock, Ergo 1.0<br/>US profile, routes to us-east-2"]
+    audit[("Audit log group, 30 days")]
+    spans[("Span log group, 7 days")]
+    ops["Ops reader role"]
+  end
+  browser <--> bff <--> ledger
+  bff <-->|sign in| cognito
+  bff -->|access token, new session| handler
+  cognito -.->|signing keys| handler
+  ecr -->|pull| runtime
+  handler --> agent
+  agent <--> ergo
+  agent <--> policy
+  policy <-->|allow| tools
+  policy -->|deny| denied
+  agent --> validator
+  policy -.-> audit
+  runtime -.-> spans
+  audit --> ops
+  spans --> ops
+  ops -->|confirm delivery| bff
