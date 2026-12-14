@@ -22,10 +22,6 @@ Parameters:
   FoundationModel:
     Type: String
     Default: amazon.ergo-1.0
-  ModelRegions:
-    Type: CommaDelimitedList
-    Default: us-east-1,us-east-2
-    Description: Source Region, then the destination Region of the US profile.
   OpsPrincipalArn:
     Type: String
     Description: IAM principal allowed to assume the read-only operations role.
@@ -165,13 +161,8 @@ Resources:
               - Sid: InvokeModelOnlyThroughProfile
                 Effect: Allow
                 Action: bedrock:InvokeModel
-                Resource:
-                  - !Sub
-                    - arn:${AWS::Partition}:bedrock:${R}::foundation-model/${FoundationModel}
-                    - R: !Select [0, !Ref ModelRegions]
-                  - !Sub
-                    - arn:${AWS::Partition}:bedrock:${R}::foundation-model/${FoundationModel}
-                    - R: !Select [1, !Ref ModelRegions]
+                # The US profile can route to any of its US Regions. The condition limits use to it.
+                Resource: !Sub arn:${AWS::Partition}:bedrock:us-*::foundation-model/${FoundationModel}
                 Condition:
                   StringEquals:
                     "bedrock:InferenceProfileArn": !Sub arn:${AWS::Partition}:bedrock:${AWS::Region}:${AWS::AccountId}:inference-profile/${ModelProfile}

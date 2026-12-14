@@ -5,7 +5,7 @@ flowchart LR
     ledger[("SQLite ledger")]
     replay["Static replay<br/>no credentials, no API client"]
   end
-  subgraph aws["AWS account, us-east-1"]
+  subgraph aws["AWS account, us-east-2"]
     cognito["Cognito<br/>code flow with PKCE"]
     ecr["ECR<br/>image pinned by digest"]
     subgraph runtime["AgentCore Runtime, ARM64 container"]
@@ -16,7 +16,7 @@ flowchart LR
       denied["Denied<br/>no content"]
       validator["Answer validator"]
     end
-    ergo["Bedrock, Ergo 1.0<br/>US profile, routes to us-east-2"]
+    ergo["Bedrock, Ergo 1.0<br/>US profile, stays in US Regions"]
     audit[("Audit log group, 30 days")]
     spans[("Span log group, 7 days")]
     ops["Ops reader role"]

@@ -15,7 +15,7 @@ spec.loader.exec_module(aws)
 LOGS = "/aws/bedrock-agentcore/runtimes/"
 OURS = f"{LOGS}thread_investigator-ours123456-DEFAULT"
 OTHER = f"{LOGS}thread_investigator-other98765-DEFAULT"
-ARN = "arn:aws:bedrock-agentcore:us-east-1:111122223333:runtime/thread_investigator-ours123456"
+ARN = "arn:aws:bedrock-agentcore:us-east-2:111122223333:runtime/thread_investigator-ours123456"
 
 
 class FakeAws:

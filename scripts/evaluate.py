@@ -38,7 +38,7 @@ def main() -> None:
 
     os.environ["AWS_PROFILE"] = os.environ.get("TI_AWS_PROFILE", PROJECT)
     issuer = LocalIssuer()
-    model = partial(bedrock_model, "us-east-1", MODEL_ID)
+    model = partial(bedrock_model, "us-east-2", MODEL_ID)
     runtime = Runtime(store, issuer.verifier(), model, MODEL_ID)
     rows, spent = [], 0.0
     for case in cases:

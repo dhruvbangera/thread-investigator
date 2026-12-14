@@ -7,7 +7,7 @@
 <rect x="30" y="90" width="330" height="560" rx="16" fill="#f3f5f0" stroke="#5b665d" stroke-width="1.4" stroke-dasharray="7 5"/>
 <text x="50" y="118" class="z" fill="#5b665d">Developer machine, loopback only</text>
 <rect x="400" y="90" width="970" height="890" rx="16" fill="#f4f7fc" stroke="#2456a6" stroke-width="1.4" stroke-dasharray="7 5"/>
-<text x="420" y="118" class="z" fill="#2456a6">AWS account, us-east-1</text>
+<text x="420" y="118" class="z" fill="#2456a6">AWS account, us-east-2</text>
 <rect x="670" y="190" width="420" height="560" rx="16" fill="#fff" stroke="#2456a6" stroke-width="1.4" />
 <text x="690" y="218" class="z" fill="#2456a6">AgentCore Runtime · ARM64 container</text>
 <rect x="60" y="140" width="270" height="80" rx="10" fill="#fff" stroke="#136044" stroke-width="1.6"/>
@@ -53,7 +53,7 @@
 <rect x="1140" y="330" width="200" height="80" rx="10" fill="#fffaf1" stroke="#94500e" stroke-width="1.6"/>
 <text x="1240.0" y="357.0" class="t" fill="#94500e">Bedrock · Ergo 1.0</text>
 <text x="1240.0" y="377.0" class="s">Converse, US profile</text>
-<text x="1240.0" y="395.0" class="s">Routes to us-east-2</text>
+<text x="1240.0" y="395.0" class="s">Stays in US Regions</text>
 <rect x="700" y="800" width="170" height="80" rx="10" fill="#fff" stroke="#6a3fa0" stroke-width="1.6"/>
 <text x="785.0" y="827.0" class="t" fill="#6a3fa0">Audit log group</text>
 <text x="785.0" y="847.0" class="s">Written first</text>

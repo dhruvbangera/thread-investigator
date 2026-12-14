@@ -1,20 +1,21 @@
 # AWS runbook
 
-Everything below runs in **us-east-1** in your own account. `make deploy`, `make smoke-live`,
+Everything below runs in **us-east-2** (Ohio) in your own account. `make deploy`, `make smoke-live`,
 `make evaluate` and `make load LIVE=1` cost money and ask before they start.
 
 ## 1. Account and sign-in
 
 You need an AWS account, Docker running, the AWS CLI 2.32 or later, uv and Node 24.
 
-1. Create an account at <https://aws.amazon.com> and turn on MFA for the root user.
-2. Create an IAM user (or an IAM Identity Center user) with `AdministratorAccess` for this sandbox
-   account, and sign in to the console as that user. Deploying creates IAM roles, so it needs broad
-   rights. The running agent does not get them.
+1. Create an account at <https://aws.amazon.com>. Accounts on the new AWS experience can only create
+   resources in one Region. If yours isn't us-east-2, change `REGION` in `scripts/aws.py` and
+   `scripts/evaluate.py`.
+2. Accounts from the advanced sign-up need MFA on the root user and a separate admin user. Deploying
+   creates IAM roles, so it needs broad rights. The running agent does not get them.
 3. Sign in from the terminal. A browser opens and no access key is created.
 
    ```bash
-   aws login --profile thread-investigator --region us-east-1
+   aws login --profile thread-investigator --region us-east-2
    make plan
    ```
 
@@ -84,6 +85,7 @@ afterwards is $0. Billing data can lag by a day, so check it the next day.
 
 | Symptom | Cause |
 | --- | --- |
+| `OptInRequired` or `needs a subscription` | A new account is still activating. Wait, then run `make plan` again. |
 | `Cannot use AWS profile` | The sign-in expired. Run `aws login` again. |
 | Ergo returns access denied | The account can't use the model yet. Check it in the Bedrock console. The app never switches models. |
 | `The first creation failed and rolled back` | Run `make destroy`, fix the listed reason, deploy again. |

@@ -26,15 +26,14 @@ HISTORY = LOCAL / "deployments.jsonl"
 USERS = LOCAL / "demo-users.json"
 PROJECT = "thread-investigator"
 STACK = PROJECT
-REGION = "us-east-1"
+REGION = "us-east-2"
 PROFILE = os.environ.get("TI_AWS_PROFILE", "thread-investigator")
 MODEL_PROFILE = "us.amazon.ergo-1.0"
-EXPECTED_DESTINATIONS = {"us-east-1", "us-east-2"}
 DEMO_USERS = {"demo-a": ["inbox-a", "operator"], "demo-b": ["inbox-b"]}
 TAGS = [{"Key": "project", "Value": PROJECT}, {"Key": "environment", "Value": "demo"}]
 
 PLAN = f"""\
-Region            {REGION} (Ergo requests route to us-east-2 through the US profile)
+Region            {REGION} (Ergo requests stay in US Regions through the US profile)
 Budget target     $20 for the week. A target, not a ceiling AWS enforces.
 
 Resource                         Cost basis. Ergo and AgentCore rates were read from the AWS
@@ -231,8 +230,8 @@ def plan(_: argparse.Namespace) -> None:
         )
         regions = {m["modelArn"].split(":")[3] for m in profile["models"]}
         say(f"Model profile     {MODEL_PROFILE}, {profile['status']}, routes to {sorted(regions)}")
-        if not regions <= EXPECTED_DESTINATIONS:
-            say("Warning: the template's ModelRegions parameter does not cover these Regions.")
+        if not all(r.startswith("us-") for r in regions):
+            say("Warning: the runtime role only allows Ergo in US Regions.")
     except ClientError as error:
         say(f"Model profile     not readable ({error.response['Error']['Code']})")
     found = stack(session.client("cloudformation"))
