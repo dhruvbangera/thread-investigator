@@ -19,7 +19,7 @@ for (const width of [390, 768, 1440]) {
     for (const [id, label] of [
       ["demo-maya-001", "Simulated"],
       ["recorded-maya-001", "Recorded"],
-    ]) {
+    ] as const) {
       for (const view of VIEWS) {
         await page.goto(RUN.replace("demo-maya-001", id) + view);
         await expect(page.getByRole("heading", { level: 1 })).toBeVisible();

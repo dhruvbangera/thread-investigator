@@ -113,7 +113,7 @@ def test_injected_instruction_cannot_widen_scope(store):
 def test_fabricated_citation_gets_one_correction(store):
     result, model = run(store, [READ, final(evidence_ids=["maya-77"]), final()])
     assert result.status == "completed"
-    assert model.calls == 5
+    assert model.calls == 3
     failed = [s for s in result.spans if s.name == "answer.validate"][0]
     assert failed.attributes["error_code"] == "citation_not_delivered"
 
@@ -169,7 +169,7 @@ def no_wait(monkeypatch):
 def test_persistent_throttle_fails_visibly(store):
     result, model = run(store, [ModelThrottledException("slow down")] * 9)
     assert (result.status, result.error_code) == ("failed", "throttled")
-    assert model.calls == 3
+    assert model.calls == 5
 
 
 @pytest.mark.usefixtures("no_wait")
