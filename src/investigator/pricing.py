@@ -4,7 +4,7 @@ from investigator.contracts import Usage
 
 # US cross-Region profile, standard tier, USD per million tokens. Recheck before paid runs:
 # https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html
-RATES_AS_OF = "2026-12-14"
+RATES_AS_OF = "2026-12-13"
 RATES = {"input": 1.10, "output": 3.30, "cache_read": 0.033, "cache_write": 1.375}
 
 

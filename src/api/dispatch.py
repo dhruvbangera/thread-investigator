@@ -12,7 +12,7 @@ from investigator.mail import MailStore
 from investigator.telemetry import RequestTrace
 
 log = logging.getLogger(__name__)
-WORKERS = 4
+WORKERS = 10
 CAPACITY = 12
 
 

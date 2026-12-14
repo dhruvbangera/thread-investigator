@@ -38,8 +38,9 @@ def problems(answer: Answer, delivered: Mapping[str, Message]) -> list[str]:
         found.append("resolved_with_action")
 
     if answer.due_date:
-        if not any(DATE_CUE.search(m.text) for m in cited):
+        dated = [m.sent_at.date() for m in cited if DATE_CUE.search(m.text)]
+        if not dated:
             found.append("deadline_not_cited")
-        elif answer.due_date < max(m.sent_at.date() for m in cited):
+        elif answer.due_date < min(dated):  # A later reminder may cite a deadline already missed.
             found.append("deadline_before_evidence")
     return found
