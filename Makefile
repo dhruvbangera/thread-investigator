@@ -1,5 +1,5 @@
 .DEFAULT_GOAL := help
-.PHONY: help demo dev check test test-ui replay image smoke-local plan deploy rollback live smoke-live load inventory destroy
+.PHONY: help demo dev check test test-ui replay image smoke-local plan deploy rollback live smoke-live load evaluate inventory destroy
 
 CONFIRM_FLAG = $(if $(CONFIRM),--confirm $(CONFIRM))
 
@@ -56,6 +56,9 @@ smoke-live: ## One real investigation plus its trace, audit and isolation checks
 
 load: ## Bounded concurrency check. Offline by default, LIVE=1 for AWS (costs money)
 	uv run python scripts/live_checks.py load $(if $(LIVE),--live) $(CONFIRM_FLAG)
+
+evaluate: ## Score the 30 labelled cases against Ergo on Bedrock (asks first, costs money)
+	uv run python scripts/evaluate.py $(CONFIRM_FLAG)
 
 inventory: ## List this project's AWS resources
 	uv run python scripts/aws.py inventory

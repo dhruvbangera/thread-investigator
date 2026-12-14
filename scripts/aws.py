@@ -38,7 +38,7 @@ Region            {REGION} (Ergo requests route to us-east-2 through the US prof
 Budget target     $20 for the week. A target, not a ceiling AWS enforces.
 
 Resource                         Cost basis. Ergo and AgentCore rates were read from the AWS
-                                 pages on 2026-12-14. Recheck the others before relying on them.
+                                 pages on 2026-12-13. Recheck the others before relying on them.
 Cognito user pool, 2 users       Free tier
 ECR repository, up to 3 images   $0.10 per GB-month, about $0.03 per month
 Log groups: spans 7d, audit 30d  $0.50 per GB ingested, well under $0.01 for this use
@@ -52,6 +52,7 @@ Expected spend
   One investigation   about $0.01 to $0.02
   Smoke test          under $0.05
   Load test (48 runs) about $0.50 to $1.00
+  Labelled cases (30) about $0.30 to $0.60
   Whole week          about $2 to $5
 
 Not created: VPC, NAT gateway, load balancer, always-on server. No account-wide setting changes.
