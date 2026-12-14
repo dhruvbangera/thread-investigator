@@ -40,12 +40,13 @@ Run on December 14, 2026, in us-east-2 on a new Free plan account.
 
 | Check | Result |
 | --- | --- |
-| `make deploy` | Pass, including four updates |
+| `make deploy` | Pass, including five updates |
 | `make smoke-live` | 11 of 11 checks pass: sign-in, answer, citations, spans and audit in CloudWatch, denied cross-mailbox read, no mail content in logs |
 | Live run in a browser | Pass: Cognito sign-in, answer, trace, denied read, reload |
 | `make evaluate` | 27 of 30 |
 | `make load LIVE=1` | 46 of 48 complete, 0 evidence leaks, every trace complete |
-| Rollback, teardown and final bill | Not run yet |
+| `make rollback` | Pass: the earlier image passed the live check, and so did the redeploy after it |
+| Teardown and final bill | Not run yet |
 
 All live testing used about $0.80 of inference, estimated from token counts. Runtime and logs are
 extra.
