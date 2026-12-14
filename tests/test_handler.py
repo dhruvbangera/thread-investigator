@@ -166,6 +166,12 @@ def test_persistent_throttle_fails_visibly(store):
     assert model.calls == 3
 
 
+@pytest.mark.parametrize("before", [[], [READ], [READ, READ]])
+def test_throttling_is_named_even_when_it_uses_up_the_attempts(store, before):
+    result, _ = run(store, before + [ModelThrottledException("slow down")] * 9)
+    assert (result.status, result.error_code) == ("failed", "throttled")
+
+
 def test_deadline_cancels_a_slow_model(store):
     result, _ = run(store, [READ, final()], limits=Limits(seconds=0.05), delay=2)
     assert (result.status, result.error_code) == ("failed", "timeout")

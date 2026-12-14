@@ -1,3 +1,5 @@
+import random
+
 from opentelemetry import trace
 
 from investigator.telemetry import RequestTrace
@@ -25,3 +27,15 @@ def test_no_global_provider_so_library_spans_are_never_recorded():
     RequestTrace("req")
     with trace.get_tracer("strands").start_as_current_span("chat") as span:
         assert not span.is_recording()
+
+
+def test_processes_started_from_one_snapshot_get_different_span_ids():
+    """AgentCore instances can start with the same `random` state."""
+    ids = set()
+    for _ in range(2):
+        random.seed(7)
+        trace = RequestTrace("r", "a" * 32)
+        with trace.span("runtime.handle", "agentcore"):
+            pass
+        ids.add(trace.records[0].span_id)
+    assert len(ids) == 2

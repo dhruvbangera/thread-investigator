@@ -62,6 +62,7 @@ class CallMeter(HookProvider):
         self._model_id = model_id
         self._span: Span | None = None
         self._last_failed = False
+        self.throttled = False
         self.fatal: Exception | None = None
         self.retries = 0
         self.unreported = 0
@@ -89,12 +90,15 @@ class CallMeter(HookProvider):
             return
         self._last_failed = event.stop_response is None
         if event.stop_response is None:
-            throttled = isinstance(event.exception, ModelThrottledException)
-            self.unreported += not throttled  # A throttled request was refused, so it used nothing.
+            self.throttled = isinstance(event.exception, ModelThrottledException)
+            self.unreported += (
+                not self.throttled
+            )  # A throttled request was refused, so it used nothing.
             span.set_attributes(
-                {"outcome": "error", "error_code": "throttled" if throttled else "model_error"}
+                {"outcome": "error", "error_code": "throttled" if self.throttled else "model_error"}
             )
         else:
+            self.throttled = False
             metadata: Any = event.stop_response.message.get("metadata") or {}
             usage = metadata.get("usage") or {}
             if usage.get("inputTokens") is None:  # Zero is real when the whole prompt is cached.
@@ -217,17 +221,16 @@ class Investigation:
             raise InvestigationFailed("invalid_output", incomplete=True)
         return result.structured_output
 
-    @staticmethod
-    def _explain(error: Exception) -> Exception:
+    def _explain(self, error: Exception) -> Exception:
         match error:
             case AuditUnavailable():
                 return InvestigationFailed("audit_unavailable")
             case BudgetExceeded(limit="seconds") | TimeoutError():
                 return InvestigationFailed("timeout")
+            case _ if self.meter.throttled:  # Even if the retries used up the attempts.
+                return InvestigationFailed("throttled")
             case BudgetExceeded():
                 return InvestigationFailed(f"limit_{error.limit}", incomplete=True)
-            case ModelThrottledException():
-                return InvestigationFailed("throttled")
             case StructuredOutputException():
                 return InvestigationFailed("invalid_output", incomplete=True)
             case _:

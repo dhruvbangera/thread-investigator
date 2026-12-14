@@ -5,6 +5,7 @@ instrumented libraries therefore get OpenTelemetry's no-op tracer, so their prom
 attributes are never recorded in the first place.
 """
 
+import secrets
 from collections.abc import Iterator, Sequence
 from contextlib import contextmanager
 from typing import get_args
@@ -72,12 +73,21 @@ class AllowlistExporter(SpanExporter):
         return SpanExportResult.SUCCESS
 
 
-class FixedTraceId(RandomIdGenerator):
+class RequestIds(RandomIdGenerator):
+    """The request's trace ID, with span IDs from the operating system.
+
+    AgentCore instances can start with the same `random` state, so the SDK's default span IDs
+    repeat across them.
+    """
+
     def __init__(self, trace_id: str) -> None:
         self._trace_id = int(trace_id, 16)
 
     def generate_trace_id(self) -> int:
         return self._trace_id
+
+    def generate_span_id(self) -> int:
+        return secrets.randbits(64) or 1
 
 
 class RequestTrace:
@@ -91,7 +101,7 @@ class RequestTrace:
         self, request_id: str, trace_id: str | None = None, parent_span_id: str | None = None
     ) -> None:
         self._exporter = AllowlistExporter(request_id)
-        provider = TracerProvider(id_generator=FixedTraceId(trace_id) if trace_id else None)
+        provider = TracerProvider(id_generator=RequestIds(trace_id) if trace_id else None)
         provider.add_span_processor(SimpleSpanProcessor(self._exporter))
         self._tracer = provider.get_tracer("thread-investigator")
         self._remote_parent = None

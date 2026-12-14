@@ -6,7 +6,7 @@ Last run on December 13, 2026, on an Apple silicon Mac.
 
 | Command | What it checks | Result |
 | --- | --- | --- |
-| `make check` | Lint, types, 146 Python tests, replay matches the code, both web builds | Pass |
+| `make check` | Lint, types, 150 Python tests, replay matches the code, both web builds | Pass |
 | `make test-ui` | 18 browser tests across the replay and the local app | Pass |
 | `make smoke-local` | Health, ARM64, non-root, one answer, missing token, foreign thread | 6 of 6 pass |
 | `make load` | Concurrency and evidence isolation with a scripted model | 48 of 48 complete, 0 leaks |

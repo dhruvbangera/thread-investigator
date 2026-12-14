@@ -102,6 +102,15 @@ def cost(client: TestClient, item: dict[str, Any]) -> float | None:
     return estimate_usd(Usage.model_validate(usage)) if usage else None
 
 
+def complete_trace(client: TestClient, item: dict[str, Any]) -> bool:
+    """Every model call the runtime counted has a stored span."""
+    if "request_id" not in item:
+        return True
+    trace = client.get(f"/api/investigations/{item['request_id']}/trace").json()
+    names = [s["name"] for s in trace["spans"]]
+    return not trace["usage"] or names.count("model.call") == trace["usage"]["model_calls"]
+
+
 def confirmed(client: TestClient, request_id: str, part: str) -> bool:
     """Wait for CloudWatch to hold everything the runtime reported."""
     for wait in (2, 4, 8, 15, 30, 60):
@@ -206,6 +215,7 @@ def load(deps: Deps) -> None:
             for pick, item in runs
             if item.get("answer")
         )
+        partial = sum(not complete_trace(work[pick][0], item) for pick, item in runs)
         done = [item["seconds"] for _, item in runs if item["status"] == "completed"]
         row = {
             "concurrency": stage,
@@ -214,12 +224,14 @@ def load(deps: Deps) -> None:
             "throttled": sum(item["error_code"] == "throttled" for _, item in runs),
             "not_completed": len(runs) - len(done),
             "evidence_leaks": leaks,
+            "partial_traces": partial,
             "p50_s": round(percentile(done, 0.5), 3) if done else None,
             "p95_s": round(percentile(done, 0.95), 3) if done else None,
         }
         results.append(row)
         print("     " + json.dumps(row))
         check("no evidence crossed sessions", leaks == 0)
+        check("every trace is complete", partial == 0)
     report = {
         "mode": deps.mode,
         "measured_at": datetime.now(UTC).isoformat(timespec="seconds"),
