@@ -1,3 +1,4 @@
+import recorded from "../../fixtures/recorded.json";
 import bundle from "../../fixtures/replay.json";
 import { type Audit, type Investigation, type Session, type Source, SourceError, type Thread, type Trace } from "./types";
 
@@ -8,7 +9,8 @@ interface Bundle {
   runs: { investigation: Investigation; trace: Trace; audit: Audit }[];
 }
 
-const data = bundle as unknown as Bundle;
+// A recorded run is listed first, so it replaces the simulated answer to the same question.
+const data = { ...bundle, runs: [...recorded, ...bundle.runs] } as unknown as Bundle;
 const latest = new Map<string, string>();
 const checked = new Set<string>();
 

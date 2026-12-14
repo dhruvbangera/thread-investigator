@@ -145,7 +145,7 @@ export function Governance(props: {
         <a href={toView(requestId)}>Return to the answer</a>
         <a href={toView(requestId, "architecture")}>Follow this request</a>
       </p>
-      <p class="muted note">{MODE[session.mode].note}</p>
+      <p class="muted note">{MODE[audit?.mode ?? session.mode].note}</p>
     </>
   );
 }

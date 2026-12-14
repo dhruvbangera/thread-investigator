@@ -164,6 +164,7 @@ function Main({ session }: { session: Session }) {
     }
   }
 
+  const mode = item?.mode ?? session.mode;
   const person = thread.data ? firstName(thread.data.participant) : "";
   return (
     <>
@@ -200,8 +201,8 @@ function Main({ session }: { session: Session }) {
         </div>
       </header>
       <section class="context" aria-label="Selected request">
-        <span class={`mode ${session.mode}`} title={MODE[session.mode].note}>
-          {MODE[session.mode].label}
+        <span class={`mode ${mode}`} title={MODE[mode].note}>
+          {MODE[mode].label}
         </span>
         {requestId && !(onList && narrow) && (
           <>

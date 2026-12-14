@@ -63,7 +63,8 @@ by you.
 
 `make smoke-live` signs in through Cognito, runs the Maya question once and checks the answer, the
 spans and audit events in CloudWatch, the denied cross-mailbox read and that stored telemetry holds
-no mail content. `make evaluate` scores all 30 labelled cases against Ergo.
+no mail content, including the log group AgentCore writes itself. `make record` then scrubs that run and
+adds it to the demo, marked Recorded. Review the file before committing it. `make evaluate` scores all 30 labelled cases against Ergo.
 
 ## 5. Roll back
 

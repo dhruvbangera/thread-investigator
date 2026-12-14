@@ -1,5 +1,5 @@
 .DEFAULT_GOAL := help
-.PHONY: help demo dev check test test-ui replay image smoke-local plan deploy rollback live smoke-live load evaluate inventory destroy
+.PHONY: help demo dev check test test-ui replay record image smoke-local plan deploy rollback live smoke-live load evaluate inventory destroy
 
 CONFIRM_FLAG = $(if $(CONFIRM),--confirm $(CONFIRM))
 
@@ -30,6 +30,9 @@ test-ui: web/node_modules ## Browser checks of all four views, phone to desktop
 
 replay: ## Regenerate the simulated replay bundle
 	uv run python scripts/export_replay.py
+
+record: ## Add the last live smoke run to the demo, scrubbed and marked Recorded
+	uv run python scripts/export_replay.py --record
 
 image: ## Build the ARM64 runtime image
 	docker build --platform linux/arm64 -t thread-investigator:local .

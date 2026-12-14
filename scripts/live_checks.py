@@ -4,6 +4,7 @@ import argparse
 import html
 import json
 import math
+import os
 import re
 import sys
 import tempfile
@@ -15,6 +16,7 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import urljoin
 
+import boto3
 import httpx
 from fastapi.testclient import TestClient
 
@@ -28,6 +30,7 @@ STAGES = (1, 5, 10)
 ROUNDS = 3
 SMOKE_LIMIT_USD = 0.25
 LOAD_LIMIT_USD = 2.00
+PRIVATE = ("Maya", "maya", "pricing", "proposal", "eyJ")
 DONE = {"completed", "incomplete", "denied", "failed", "unknown_outcome"}
 
 
@@ -109,6 +112,22 @@ def confirmed(client: TestClient, request_id: str, part: str) -> bool:
     return False
 
 
+def service_logs(since: float) -> list[str]:
+    """AgentCore writes container output, and possibly payloads, to a group of its own."""
+    live = json.loads((ROOT / ".local/live.json").read_text())
+    profile = os.environ.get("TI_AWS_PROFILE", PROJECT)
+    logs = boto3.Session(profile_name=profile, region_name=live["Region"]).client("logs")
+    prefix = f"/aws/bedrock-agentcore/runtimes/{live['RuntimeArn'].split('/')[-1]}-"
+    return [
+        event["message"]
+        for group in logs.describe_log_groups(logGroupNamePrefix=prefix)["logGroups"]
+        for page in logs.get_paginator("filter_log_events").paginate(
+            logGroupName=group["logGroupName"], startTime=int((since - 60) * 1000)
+        )
+        for event in page["events"]
+    ]
+
+
 def smoke(deps: Deps) -> None:
     client = connect(deps, "demo-a")
     thread = client.get("/api/threads/maya").json()
@@ -129,11 +148,25 @@ def smoke(deps: Deps) -> None:
             *deps.ops.messages("spans", request_id, since),
             *deps.ops.messages("audit", request_id, since),
         ]
-        private = ["Maya", "maya", "pricing", "proposal", "eyJ"]
-        check("stored telemetry has no content", not any(p in m for m in stored for p in private))
+        check("stored telemetry has no content", not any(p in m for m in stored for p in PRIVATE))
+        service: list[str] = []
+        for wait in (0, 10, 20, 40):
+            time.sleep(wait)
+            if service := service_logs(since):
+                break
+        if service:
+            clean = not any(p in m for m in service for p in PRIVATE)
+            check(f"AgentCore's own logs have no content ({len(service)} lines)", clean)
+        else:
+            print("???  AgentCore's own logs are empty so far, so their content is not verified")
     b = connect(deps, "demo-b")
     foreign = b.get(f"/api/investigations/{request_id}").status_code
     check("the second user can't read this run", foreign == 404)
+    run = {"investigation": client.get(f"/api/investigations/{request_id}").json()}
+    for part in ("trace", "audit"):
+        run[part] = client.get(f"/api/investigations/{request_id}/{part}").json()
+    (ROOT / ".local/smoke.json").write_text(json.dumps(run | {"isolation": denied.json()}))
+    print("     saved .local/smoke.json. `make record` turns it into a demo run.")
     spent = cost(client, item)
     print(f"     estimated inference cost: {f'${spent:.5f}' if spent is not None else 'unknown'}")
 

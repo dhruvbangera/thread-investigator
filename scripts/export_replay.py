@@ -26,6 +26,9 @@ from investigator.pricing import estimate_usd
 
 ROOT = Path(__file__).parents[1]
 TARGET = ROOT / "fixtures/replay.json"
+RECORDED = ROOT / "fixtures/recorded.json"
+# Account numbers, ARNs, tokens, links and the other mailbox must never reach the public demo.
+PRIVATE = re.compile(r"\b\d{12}\b|arn:|eyJ|https?://|river|SYNTHETIC_ONLY_B", re.IGNORECASE)
 # Authored milliseconds: time before the first child step, and time after the last one.
 TIMING = {
     "workspace.request": (6, 4),
@@ -155,10 +158,34 @@ def bundle() -> dict[str, Any]:
     return {"session": session, "threads": threads, "runs": runs}
 
 
+def recorded(run: dict[str, Any], label: str, actor: str) -> dict[str, Any]:
+    """Scrub one live run for the demo. Measured timings, usage and the answer stay as they were."""
+    if {run[p]["mode"] for p in ("investigation", "trace", "audit")} != {"live"}:
+        sys.exit("Only a live AWS run can be labelled recorded.")
+    run = stable(run, label)
+    for event in run["audit"]["events"]:
+        event["actor"] = actor
+    for part in ("investigation", "trace", "audit"):
+        run[part]["mode"] = "recorded"
+    if found := PRIVATE.search(json.dumps(run)):
+        sys.exit(f"Refusing to export: the run contains {found.group()[:4]}...")
+    return run
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="Fail if the bundle is out of date.")
+    parser.add_argument("--record", action="store_true", help="Export the last live smoke run.")
     options = parser.parse_args()
+    if options.record:
+        source = ROOT / ".local/smoke.json"
+        if not source.exists():
+            sys.exit("No live run saved. Run `make smoke-live` first.")
+        actor = json.loads(TARGET.read_text())["runs"][0]["audit"]["events"][0]["actor"]
+        run = recorded(json.loads(source.read_text()), "recorded-maya-001", actor)
+        RECORDED.write_text(json.dumps([run], indent=1, ensure_ascii=False) + "\n")
+        print(f"wrote {RECORDED.relative_to(ROOT)}. Review it before committing.")
+        return
     text = json.dumps(bundle(), indent=1, ensure_ascii=False) + "\n"
     if options.check:
         if text != TARGET.read_text(encoding="utf-8"):
