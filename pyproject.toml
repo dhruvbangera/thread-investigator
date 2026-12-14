@@ -2,6 +2,8 @@
 name = "thread-investigator"
 version = "0.1.0"
 description = "A read-only email agent whose behavior can be inspected from a single request ID."
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.13,<3.14"
 dependencies = [
   "strands-agents==1.69.0",

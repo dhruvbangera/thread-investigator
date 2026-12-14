@@ -111,3 +111,7 @@ testing and $0 after `make destroy`.
 - The audit trail covers the agent's reads. Opening your own inbox in the app is access-checked but
   not audited.
 - Sign-in sessions live in memory, so restarting the local API signs you out.
+
+## License
+
+[MIT](LICENSE)
