@@ -1,0 +1,253 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: >-
+  Thread Investigator. Cognito, ECR, log groups, roles and one AgentCore runtime.
+  The runtime is created on the second pass, once an image exists.
+
+Parameters:
+  Project:
+    Type: String
+    Default: thread-investigator
+    AllowedPattern: "[a-z][a-z0-9-]{2,30}"
+  ImageUri:
+    Type: String
+    Default: ""
+    Description: Image pinned by digest. Empty on the first pass.
+  Revision:
+    Type: String
+    Default: none
+    Description: Git commit the image was built from.
+  ModelProfile:
+    Type: String
+    Default: us.amazon.ergo-1.0
+  FoundationModel:
+    Type: String
+    Default: amazon.ergo-1.0
+  ModelRegions:
+    Type: CommaDelimitedList
+    Default: us-east-1,us-east-2
+    Description: Source Region, then the destination Region of the US profile.
+  OpsPrincipalArn:
+    Type: String
+    Description: IAM principal allowed to assume the read-only operations role.
+  CallbackUrl:
+    Type: String
+    Default: http://localhost:8000/auth/callback
+  LogoutUrl:
+    Type: String
+    Default: http://localhost:8000/
+
+Conditions:
+  HasImage: !Not [!Equals [!Ref ImageUri, ""]]
+
+Resources:
+  Repository:
+    Type: AWS::ECR::Repository
+    Properties:
+      RepositoryName: !Ref Project
+      EmptyOnDelete: true
+      ImageTagMutability: IMMUTABLE
+      ImageScanningConfiguration: { ScanOnPush: true }
+      LifecyclePolicy:
+        LifecyclePolicyText: >-
+          {"rules":[{"rulePriority":1,"description":"Keep three images for rollback",
+          "selection":{"tagStatus":"any","countType":"imageCountMoreThan","countNumber":3},
+          "action":{"type":"expire"}}]}
+
+  SpanLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: !Sub /${Project}/spans
+      RetentionInDays: 7
+
+  AuditLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: !Sub /${Project}/audit
+      RetentionInDays: 30
+
+  UserPool:
+    Type: AWS::Cognito::UserPool
+    Properties:
+      UserPoolName: !Ref Project
+      UserPoolTier: ESSENTIALS
+      AdminCreateUserConfig: { AllowAdminCreateUserOnly: true }
+      UsernameConfiguration: { CaseSensitive: false }
+      Policies:
+        PasswordPolicy:
+          MinimumLength: 16
+          RequireLowercase: true
+          RequireUppercase: true
+          RequireNumbers: true
+          RequireSymbols: false
+
+  UserPoolDomain:
+    Type: AWS::Cognito::UserPoolDomain
+    Properties:
+      UserPoolId: !Ref UserPool
+      ManagedLoginVersion: 1
+      # The stack ID suffix keeps the global domain prefix unique without exposing the account ID.
+      Domain: !Sub
+        - ${Project}-${Suffix}
+        - Suffix: !Select [4, !Split ["-", !Select [2, !Split ["/", !Ref AWS::StackId]]]]
+
+  ResourceServer:
+    Type: AWS::Cognito::UserPoolResourceServer
+    Properties:
+      UserPoolId: !Ref UserPool
+      Identifier: !Ref Project
+      Name: !Ref Project
+      Scopes:
+        - ScopeName: investigate
+          ScopeDescription: Run a read-only investigation
+
+  WebClient:
+    Type: AWS::Cognito::UserPoolClient
+    DependsOn: ResourceServer
+    Properties:
+      UserPoolId: !Ref UserPool
+      ClientName: !Sub ${Project}-web
+      # Public client. PKCE protects the code exchange, so there is no secret to store.
+      GenerateSecret: false
+      AllowedOAuthFlowsUserPoolClient: true
+      AllowedOAuthFlows: [code]
+      AllowedOAuthScopes: [openid, !Sub "${Project}/investigate"]
+      SupportedIdentityProviders: [COGNITO]
+      CallbackURLs: [!Ref CallbackUrl]
+      LogoutURLs: [!Ref LogoutUrl]
+      ExplicitAuthFlows: [ALLOW_REFRESH_TOKEN_AUTH]
+      PreventUserExistenceErrors: ENABLED
+      EnableTokenRevocation: true
+      AccessTokenValidity: 60
+      IdTokenValidity: 60
+      RefreshTokenValidity: 1
+      TokenValidityUnits: { AccessToken: minutes, IdToken: minutes, RefreshToken: days }
+
+  InboxAGroup:
+    Type: AWS::Cognito::UserPoolGroup
+    Properties: { UserPoolId: !Ref UserPool, GroupName: inbox-a }
+  InboxBGroup:
+    Type: AWS::Cognito::UserPoolGroup
+    Properties: { UserPoolId: !Ref UserPool, GroupName: inbox-b }
+  OperatorGroup:
+    Type: AWS::Cognito::UserPoolGroup
+    Properties: { UserPoolId: !Ref UserPool, GroupName: operator }
+
+  RuntimeRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal: { Service: bedrock-agentcore.amazonaws.com }
+            Action: sts:AssumeRole
+            Condition:
+              StringEquals: { "aws:SourceAccount": !Ref AWS::AccountId }
+              ArnLike:
+                "aws:SourceArn": !Sub arn:${AWS::Partition}:bedrock-agentcore:${AWS::Region}:${AWS::AccountId}:*
+      Policies:
+        - PolicyName: runtime
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Sid: PullImage
+                Effect: Allow
+                Action: [ecr:BatchGetImage, ecr:GetDownloadUrlForLayer]
+                Resource: !GetAtt Repository.Arn
+              - Sid: RegistryToken
+                Effect: Allow
+                Action: ecr:GetAuthorizationToken
+                Resource: "*"
+              - Sid: InvokeProfile
+                Effect: Allow
+                Action: bedrock:InvokeModel
+                Resource: !Sub arn:${AWS::Partition}:bedrock:${AWS::Region}:${AWS::AccountId}:inference-profile/${ModelProfile}
+              - Sid: InvokeModelOnlyThroughProfile
+                Effect: Allow
+                Action: bedrock:InvokeModel
+                Resource:
+                  - !Sub
+                    - arn:${AWS::Partition}:bedrock:${R}::foundation-model/${FoundationModel}
+                    - R: !Select [0, !Ref ModelRegions]
+                  - !Sub
+                    - arn:${AWS::Partition}:bedrock:${R}::foundation-model/${FoundationModel}
+                    - R: !Select [1, !Ref ModelRegions]
+                Condition:
+                  StringEquals:
+                    "bedrock:InferenceProfileArn": !Sub arn:${AWS::Partition}:bedrock:${AWS::Region}:${AWS::AccountId}:inference-profile/${ModelProfile}
+              - Sid: AppendTelemetry
+                Effect: Allow
+                Action: [logs:CreateLogStream, logs:PutLogEvents]
+                Resource: [!GetAtt SpanLogGroup.Arn, !GetAtt AuditLogGroup.Arn]
+              - Sid: ServiceLogs
+                Effect: Allow
+                Action:
+                  [logs:CreateLogGroup, logs:CreateLogStream, logs:PutLogEvents, logs:DescribeLogStreams]
+                Resource: !Sub arn:${AWS::Partition}:logs:${AWS::Region}:${AWS::AccountId}:log-group:/aws/bedrock-agentcore/runtimes/*
+
+  OpsReaderRole:
+    Type: AWS::IAM::Role
+    Properties:
+      MaxSessionDuration: 3600
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal: { AWS: !Ref OpsPrincipalArn }
+            Action: sts:AssumeRole
+      Policies:
+        - PolicyName: read-project-telemetry
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action: logs:FilterLogEvents
+                Resource: [!GetAtt SpanLogGroup.Arn, !GetAtt AuditLogGroup.Arn]
+
+  Runtime:
+    Type: AWS::BedrockAgentCore::Runtime
+    Condition: HasImage
+    Properties:
+      AgentRuntimeName: !Join ["_", !Split ["-", !Ref Project]]
+      Description: Read-only email agent. Synthetic mail only.
+      RoleArn: !GetAtt RuntimeRole.Arn
+      AgentRuntimeArtifact:
+        ContainerConfiguration: { ContainerUri: !Ref ImageUri }
+      NetworkConfiguration: { NetworkMode: PUBLIC }
+      ProtocolConfiguration: HTTP
+      LifecycleConfiguration: { IdleRuntimeSessionTimeout: 60, MaxLifetime: 300 }
+      AuthorizerConfiguration:
+        CustomJWTAuthorizer:
+          DiscoveryUrl: !Sub https://cognito-idp.${AWS::Region}.amazonaws.com/${UserPool}/.well-known/openid-configuration
+          AllowedClients: [!Ref WebClient]
+          AllowedScopes: [!Sub "${Project}/investigate"]
+      RequestHeaderConfiguration:
+        RequestHeaderAllowlist: [Authorization]
+      EnvironmentVariables:
+        # The agent exports its own allowlisted spans. AWS auto-instrumentation records message
+        # content, so it stays off.
+        DISABLE_ADOT_OBSERVABILITY: "true"
+        TI_MODEL_ID: !Ref ModelProfile
+        TI_REVISION: !Ref Revision
+        TI_SCOPE: !Sub ${Project}/investigate
+        TI_COGNITO_ISSUER: !Sub https://cognito-idp.${AWS::Region}.amazonaws.com/${UserPool}
+        TI_COGNITO_CLIENT_ID: !Ref WebClient
+        TI_SPAN_LOG_GROUP: !Ref SpanLogGroup
+        TI_AUDIT_LOG_GROUP: !Ref AuditLogGroup
+
+Outputs:
+  RepositoryUri: { Value: !GetAtt Repository.RepositoryUri }
+  UserPoolId: { Value: !Ref UserPool }
+  ClientId: { Value: !Ref WebClient }
+  Scope: { Value: !Sub "${Project}/investigate" }
+  Issuer: { Value: !Sub "https://cognito-idp.${AWS::Region}.amazonaws.com/${UserPool}" }
+  LoginUrl: { Value: !Sub "https://${UserPoolDomain}.auth.${AWS::Region}.amazoncognito.com" }
+  SpanLogGroup: { Value: !Ref SpanLogGroup }
+  AuditLogGroup: { Value: !Ref AuditLogGroup }
+  OpsReaderRoleArn: { Value: !GetAtt OpsReaderRole.Arn }
+  RuntimeArn:
+    Condition: HasImage
+    Value: !GetAtt Runtime.AgentRuntimeArn
+  RuntimeVersion:
+    Condition: HasImage
+    Value: !GetAtt Runtime.AgentRuntimeVersion

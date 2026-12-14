@@ -1,0 +1,7 @@
+*
+!pyproject.toml
+!uv.lock
+!src/investigator/**
+!src/devkit/**
+!fixtures/mail.json
+**/__pycache__
