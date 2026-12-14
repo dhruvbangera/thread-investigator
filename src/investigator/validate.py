@@ -10,12 +10,20 @@ from collections.abc import Mapping
 from investigator.contracts import Answer
 from investigator.mail import Message
 
+_MONTH = (
+    r"(jan(uary)?|feb(ruary)?|mar(ch)?|apr(il)?|may|june?|july?|aug(ust)?"
+    r"|sept?(ember)?|oct(ober)?|nov(ember)?|dec(ember)?)\b\.?"
+)
+_COUNT = r"(\d+|an?|one|two|three|four|five|six|seven|eight|nine|ten|couple of|few)"
 DATE_CUE = re.compile(
-    r"\b(mon|tues|wednes|thurs|fri|satur|sun)day\b|\b(today|tonight|tomorrow|eod|eow)\b"
-    r"|\b(end|close) of (the )?(day|week|month|business)\b|\bnext week\b"
-    r"|\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.? \d{1,2}\b"
-    r"|\b\d{4}-\d{2}-\d{2}\b|\b\d{1,2}/\d{1,2}\b|\bthe \d{1,2}(st|nd|rd|th)\b"
-    r"|\bin (\d+|a|two|three) (days?|weeks?)\b",
+    r"\b(mon|tues?|wed(nes)?|thu(rs?)?|fri|sat(ur)?|sun)day\b|\b(tues?|wed|thu(rs?)?|fri)\b"
+    r"|\b(today|tonight|tomorrow|fortnight|eod|eow|eom|cob)\b"
+    r"|\bthis (morning|afternoon|evening)\b"
+    r"|\b(end|close) of (the )?(day|week|month|business)\b|\bnext (week|month)\b"
+    rf"|\b{_MONTH} \d{{1,2}}\b|\b\d{{1,2}} {_MONTH}|\b\d{{1,2}}(st|nd|rd|th)\b"
+    r"|\b\d{4}-\d{2}-\d{2}\b|\b\d{1,2}/\d{1,2}\b|\b\d{1,2}\.\d{1,2}\.\d{2,4}\b"
+    rf"|\b{_COUNT} ((working|business) )?(days?|weeks?)\b"
+    r"|\b\d{1,2}(:\d{2})? ?[ap]\.?m\b|\b\d{1,2}:\d{2}\b",
     re.IGNORECASE,
 )
 
