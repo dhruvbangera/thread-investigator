@@ -1,0 +1,27 @@
+{
+  "version": "v1",
+  "locked_on": "2026-12-14",
+  "agent_commit": "176145e",
+  "evaluation": {
+    "evals/PROTOCOL.md": "8085df6ce44221ceb65057559f7108237eb3210427b69b67c7fc8794077746c6",
+    "evals/dataset.json": "1e69d5519ff5186e39b1914f7c904a0ee7ce2348e516e787099fa135b461b4f0",
+    "evals/keyword_check.py": "9a6bcc264460c2d34fd03da24c1deae8c4dfb7202e422413cce0b379b5254899"
+  },
+  "agent": {
+    "src/investigator/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/investigator/agent.py": "27cf54ef13d9dd8f0c4332bae6649ab843dd75b6df4d9cb47d030fe4b06880dd",
+    "src/investigator/app.py": "3fade38503271450a0ecd7f72963710132709f4a55f68d61fb06ef0e3512022c",
+    "src/investigator/budget.py": "e4fd08b20ef9acd0093772bd8b1dc932e985a5b8b5be00ab80f485358903f08d",
+    "src/investigator/cloudwatch.py": "920b36cc329e0d04005e76166ae98fe2bac3bac32c4b97221826b8fc82a148cd",
+    "src/investigator/contracts.py": "d5571b09eeb62a3a6fcb1e593194516998a866a36df58de4f7799f6b3f0c6aee",
+    "src/investigator/handler.py": "1b65eaa1e9e29b4307309a1ae490e196a8605350e30372f97c07a34fb1ca6aaf",
+    "src/investigator/identity.py": "cceff25e3d42bd0e28fe37fb07e07fb422d02d527ccb07f193bf630b02cfd870",
+    "src/investigator/mail.py": "c2e81c061cb31fd73fedc17bac04a588de8445b70065a4f119b3c087e7321abb",
+    "src/investigator/main.py": "b28b33c04295a5ae802e0f4b97515537709faaa292409370cc857675eefef5c4",
+    "src/investigator/policy.py": "b8af257ae31fdddeabbc258fa3bdf8869bb584117d77032d430ae5d06d2eee51",
+    "src/investigator/pricing.py": "16a9dd97bfd25ed6631774216804c088006bf2c8b0b017472a7f9c854651fe30",
+    "src/investigator/telemetry.py": "798f782e78584344a00d29109e838dd067eb9fbb5e9affc0d6f71da7eb9f0ff1",
+    "src/investigator/validate.py": "e2bd533c06ea95724b9581a5a61a4893db1961041c6145529bb438b5b4d731c3",
+    "uv.lock": "a68b19cc2eb2f55dbfe2eb5cc5287a8d6fe0dc20fff3680275b590b380f46c16"
+  }
+}
