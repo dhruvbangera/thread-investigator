@@ -3,6 +3,9 @@
 Ask what you owe someone in an email thread, get an answer that cites the messages, then follow that
 one request ID through every service, timing and access decision behind it.
 
+**[Open the demo](https://dhruvbangera.github.io/thread-investigator/)** in your browser, no sign-in needed, or
+**[watch the 1-minute walkthrough](https://dhruvbangera.github.io/thread-investigator/demo.mp4)**. The demo plays saved runs and calls no model.
+
 ![Workspace showing the answer "Send Maya the revised pricing sheet by Tuesday, December 15", with the message that moved the deadline highlighted](docs/images/workspace.png)
 
 A read-only email agent built with Strands Agents, Amazon Ergo on Bedrock and AgentCore Runtime. All
@@ -10,13 +13,13 @@ mail and people are invented.
 
 | Path | Status |
 | --- | --- |
-| Replay, no credentials | Working. Tested in a browser from phone to desktop. |
+| Replay, no credentials | Working, and [hosted on GitHub Pages](https://dhruvbangera.github.io/thread-investigator/). Tested from phone to desktop. |
 | Local app and ARM64 container, scripted model | Working. Tested offline. |
 | Live on AWS | Deployed and tested on December 14, 2026, from sign-in to audit trail. Teardown not run yet. |
 
 ## Quick start
 
-You need Node 24 and Make.
+To run the same demo yourself, you need Node 24 and Make.
 
 ```bash
 make demo        # http://localhost:4173
@@ -78,8 +81,8 @@ answer:
   outcome and left to the user.
 - **Failures stay visible.** The live path never falls back to the replay. They are separate builds,
   and the replay contains no API client.
-- **The web app stays local.** Only the agent runs in AWS, so nothing bills while idle except cents
-  of storage.
+- **The live web app stays local.** The hosted demo is static files with no link to AWS. Only the
+  agent runs in AWS, so nothing bills while idle except cents of storage.
 
 ## Verification
 
