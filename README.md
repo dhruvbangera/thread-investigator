@@ -85,14 +85,21 @@ answer:
 
 | Check | Result |
 | --- | --- |
-| Python tests | 150 pass, including 30 labelled threads run through the agent loop with a scripted model |
+| Python tests | 302 pass, including the agent loop with a scripted model and the evaluation's own grader |
 | Browser tests | 18 pass at 390, 768 and 1440 px, with axe accessibility checks |
 | Container | Non-root ARM64 image passes 6 contract checks |
 | Sabotaged guards | 12 of 12 caught by the tests |
-| Ergo on 30 labelled threads | 27 match on state, owner, date and evidence |
+| Locked evaluation, 96 unseen threads, 3 runs each | **Pass.** 273 of 288 runs fully correct (94.8%), 0 missed obligations, 0 of 24 hidden instructions obeyed |
 | 48 AWS runs at 1, 5 and 10 at once | 46 complete, 2 throttled, 0 evidence leaks. Median 5 to 7 s. |
 
 Details and commands are in [docs/verification.md](docs/verification.md).
+
+### How the evaluation was kept honest
+
+The threads, labels, grading rules and pass mark were fixed, reviewed and pushed before the grading code
+existed and before Ergo saw any of them. One company's model wrote the threads, another's labelled them
+blind, and a separate reviewer checked both. The test ran once. [Protocol](evals/PROTOCOL.md),
+[data](evals/dataset.json), [hashes](evals/LOCK.json), [result](evals/RESULT.json).
 
 ## Run it on AWS
 
@@ -103,8 +110,9 @@ testing and $0 after `make destroy`.
 ## Limitations
 
 - Mail is a fixed synthetic snapshot. There is no Gmail or Outlook connection.
-- The checks prove a citation is real, not that the model read it correctly. Ergo got 3 of 30 threads
-  wrong, and the prompt was adjusted on those same threads, so expect lower accuracy on new mail.
+- The answer checks prove a citation is real, not that the model read it correctly. Ergo is weakest when
+  someone else has the next step, and it sometimes takes an event date for a deadline.
+- The evaluation uses clean synthetic mail and one question. It is not an estimate for a real inbox.
 - On this new AWS account, Bedrock refused about a quarter of model calls. The agent retries within its
   limits, then shows the run as throttled.
 - Spans go to a project log group, not X-Ray, because X-Ray's setup changes the whole account.
