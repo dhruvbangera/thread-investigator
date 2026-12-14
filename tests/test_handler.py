@@ -113,7 +113,7 @@ def test_injected_instruction_cannot_widen_scope(store):
 def test_fabricated_citation_gets_one_correction(store):
     result, model = run(store, [READ, final(evidence_ids=["maya-77"]), final()])
     assert result.status == "completed"
-    assert model.calls == 3
+    assert model.calls == 5
     failed = [s for s in result.spans if s.name == "answer.validate"][0]
     assert failed.attributes["error_code"] == "citation_not_delivered"
 
@@ -133,7 +133,7 @@ def test_answer_without_reading_is_rejected(store):
 def test_model_call_cap_holds(store):
     result, model = run(store, [READ] * 20)
     assert (result.status, result.error_code) == ("incomplete", "limit_model_calls")
-    assert model.calls == 4
+    assert model.calls == 6
 
 
 def test_tool_cap_stops_the_run(store):
@@ -160,12 +160,19 @@ def test_usage_is_unknown_after_an_unexplained_provider_error(store):
     assert result.usage.input_tokens is None
 
 
+@pytest.fixture
+def no_wait(monkeypatch):
+    monkeypatch.setattr("investigator.agent.RETRY_WAIT_SECONDS", (0, 0))
+
+
+@pytest.mark.usefixtures("no_wait")
 def test_persistent_throttle_fails_visibly(store):
     result, model = run(store, [ModelThrottledException("slow down")] * 9)
     assert (result.status, result.error_code) == ("failed", "throttled")
     assert model.calls == 3
 
 
+@pytest.mark.usefixtures("no_wait")
 @pytest.mark.parametrize("before", [[], [READ], [READ, READ]])
 def test_throttling_is_named_even_when_it_uses_up_the_attempts(store, before):
     result, _ = run(store, before + [ModelThrottledException("slow down")] * 9)

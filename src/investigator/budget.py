@@ -6,7 +6,8 @@ from dataclasses import dataclass
 
 @dataclass(frozen=True)
 class Limits:
-    model_calls: int = 4
+    # Two calls answer most questions. The rest cover AWS throttling, which is common and unbilled.
+    model_calls: int = 6
     tool_calls: int = 6
     seconds: float = 60.0
     evidence_bytes: int = 64 * 1024

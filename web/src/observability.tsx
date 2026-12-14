@@ -50,8 +50,11 @@ export function Observability(props: { trace: Trace; spanId: string | null; onRe
   }
   const total = root.duration_us;
   const errors = spans.filter((s) => s.outcome === "error" && s.name !== "workspace.request").length;
+  const cached = (usage?.cache_read_tokens ?? 0) + (usage?.cache_write_tokens ?? 0);
   const tokens =
-    usage?.input_tokens == null || usage.output_tokens == null ? null : usage.input_tokens + usage.output_tokens;
+    usage?.input_tokens == null || usage.output_tokens == null
+      ? null
+      : usage.input_tokens + usage.output_tokens + cached;
   return (
     <>
       <div class="view-head">
@@ -166,7 +169,7 @@ export function Observability(props: { trace: Trace; spanId: string | null; onRe
         <p>
           Cost uses {count(usage?.input_tokens)} input and {count(usage?.output_tokens)} output tokens at $
           {trace.rates.input.toFixed(2)} and ${trace.rates.output.toFixed(2)} per million, the US Ergo rates on{" "}
-          {trace.rates.as_of}. Cached tokens are priced separately. Runtime, logs and storage aren’t included.
+          {trace.rates.as_of}. The {count(cached)} cached input tokens are priced separately. Runtime, logs and storage aren’t included.
         </p>
         <p>
           Trace <code>{trace.trace_id}</code>. Spans never record prompts, messages, names or tokens used to sign in.

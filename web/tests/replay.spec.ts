@@ -16,14 +16,19 @@ for (const width of [390, 768, 1440]) {
     page.on("console", (m) => m.type() === "error" && problems.push(m.text()));
     page.on("pageerror", (e) => problems.push(e.message));
     await page.setViewportSize({ width, height: 900 });
-    for (const view of VIEWS) {
-      await page.goto(RUN + view);
-      await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
-      await expect(page.locator(".context code")).toHaveText("demo-maya-001");
-      await expect(page.getByText("Simulated", { exact: true })).toBeVisible();
-      await noOverflow(page);
-      const { violations } = await new AxeBuilder({ page }).analyze();
-      expect(violations.map((v) => `${v.id}: ${v.nodes[0]?.target}`)).toEqual([]);
+    for (const [id, label] of [
+      ["demo-maya-001", "Simulated"],
+      ["recorded-maya-001", "Recorded"],
+    ]) {
+      for (const view of VIEWS) {
+        await page.goto(RUN.replace("demo-maya-001", id) + view);
+        await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+        await expect(page.locator(".context code")).toHaveText(id);
+        await expect(page.getByText(label, { exact: true })).toBeVisible();
+        await noOverflow(page);
+        const { violations } = await new AxeBuilder({ page }).analyze();
+        expect(violations.map((v) => `${v.id}: ${v.nodes[0]?.target}`)).toEqual([]);
+      }
     }
     expect(problems).toEqual([]);
   });

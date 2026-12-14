@@ -37,7 +37,7 @@
 <text x="880.0" y="284.0" class="s">Verify token again, bind scope and limits</text>
 <rect x="700" y="336" width="360" height="64" rx="10" fill="#fff" stroke="#2456a6" stroke-width="1.6"/>
 <text x="880.0" y="364.0" class="t" fill="#2456a6">Strands agent</text>
-<text x="880.0" y="384.0" class="s">At most 4 model calls and 6 reads in 60 s</text>
+<text x="880.0" y="384.0" class="s">At most 6 model calls and 6 reads in 60 s</text>
 <rect x="700" y="436" width="360" height="64" rx="10" fill="#fff" stroke="#136044" stroke-width="1.6"/>
 <text x="880.0" y="464.0" class="t" fill="#136044">Tool policy</text>
 <text x="880.0" y="484.0" class="s">Decide and audit before every read</text>

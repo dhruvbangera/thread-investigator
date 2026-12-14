@@ -29,7 +29,7 @@ limits that do apply are in code:
 
 | Limit | Value |
 | --- | --- |
-| Per investigation | 4 model calls, 6 reads, 64 KiB of mail, 8,192 output tokens per call, 60 s |
+| Per investigation | 6 model calls including retries, 6 reads, 64 KiB of mail, 8,192 output tokens per call, 60 s |
 | `make smoke-live` | 1 investigation |
 | `make evaluate` | 30 investigations, stops past $1 of estimated inference |
 | `make load LIVE=1` | 48 investigations, stops past $2 of estimated inference |

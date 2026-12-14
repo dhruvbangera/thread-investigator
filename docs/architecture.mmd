@@ -10,7 +10,7 @@ flowchart LR
     ecr["ECR<br/>image pinned by digest"]
     subgraph runtime["AgentCore Runtime, ARM64 container"]
       handler["Request handler<br/>verify token, bind scope and limits"]
-      agent["Strands agent<br/>at most 4 model calls, 6 reads, 60 s"]
+      agent["Strands agent<br/>at most 6 model calls, 6 reads, 60 s"]
       policy["Tool policy<br/>decide and audit before every read"]
       tools["Read-only tools<br/>search, get"]
       denied["Denied<br/>no content"]

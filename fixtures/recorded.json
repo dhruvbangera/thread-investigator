@@ -1,1 +1,296 @@
-[]
+[
+ {
+  "investigation": {
+   "request_id": "recorded-maya-001",
+   "thread_id": "maya",
+   "question": "What do I owe Maya, and when?",
+   "mode": "recorded",
+   "snapshot": "synthetic-v1",
+   "status": "completed",
+   "accepted_at": 1797227010.545494,
+   "completed_at": 1797227019.594377,
+   "answer": {
+    "state": "action_required",
+    "action": "Send Maya the revised pricing sheet",
+    "owner": "me",
+    "due_date": "2026-12-15",
+    "evidence_ids": [
+     "maya-02",
+     "maya-03"
+    ],
+    "reason": "Maya confirmed the proposal arrived but said she still needs the revised pricing sheet, and in her latest message she moved the deadline up from Friday to Tuesday, December 15, 2026."
+   },
+   "error_code": null
+  },
+  "trace": {
+   "request_id": "recorded-maya-001",
+   "trace_id": "9540a5d67c125e7f89117e0c02c80cdb",
+   "mode": "recorded",
+   "status": "completed",
+   "spans": [
+    {
+     "request_id": "recorded-maya-001",
+     "trace_id": "9540a5d67c125e7f89117e0c02c80cdb",
+     "span_id": "eda69e65a4675d4c",
+     "parent_id": null,
+     "name": "workspace.request",
+     "service": "workspace",
+     "start_us": 1797227010545494,
+     "duration_us": 9048851,
+     "outcome": "ok",
+     "attributes": {
+      "status": "completed",
+      "error_code": ""
+     }
+    },
+    {
+     "request_id": "recorded-maya-001",
+     "trace_id": "9540a5d67c125e7f89117e0c02c80cdb",
+     "span_id": "ac2a94515f555f76",
+     "parent_id": "eda69e65a4675d4c",
+     "name": "agentcore.invoke",
+     "service": "agentcore",
+     "start_us": 1797227010547109,
+     "duration_us": 9046561,
+     "outcome": "ok",
+     "attributes": {}
+    },
+    {
+     "request_id": "recorded-maya-001",
+     "trace_id": "9540a5d67c125e7f89117e0c02c80cdb",
+     "span_id": "d7c162055bea52d9",
+     "parent_id": "ac2a94515f555f76",
+     "name": "runtime.handle",
+     "service": "agentcore",
+     "start_us": 1797227012427673,
+     "duration_us": 7122767,
+     "outcome": "ok",
+     "attributes": {
+      "operation": "investigate",
+      "runtime_revision": "ebccce7ebf6f",
+      "status": "completed",
+      "error_code": ""
+     }
+    },
+    {
+     "request_id": "recorded-maya-001",
+     "trace_id": "9540a5d67c125e7f89117e0c02c80cdb",
+     "span_id": "44f815b5a8ea5be2",
+     "parent_id": "d7c162055bea52d9",
+     "name": "identity.verify",
+     "service": "cognito",
+     "start_us": 1797227012427749,
+     "duration_us": 833975,
+     "outcome": "ok",
+     "attributes": {}
+    },
+    {
+     "request_id": "recorded-maya-001",
+     "trace_id": "9540a5d67c125e7f89117e0c02c80cdb",
+     "span_id": "987d7edb5e8e5390",
+     "parent_id": "d7c162055bea52d9",
+     "name": "policy.check",
+     "service": "policy",
+     "start_us": 1797227013261964,
+     "duration_us": 143844,
+     "outcome": "ok",
+     "attributes": {
+      "operation": "investigate",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "policy_version": "2026-12-14.1"
+     }
+    },
+    {
+     "request_id": "recorded-maya-001",
+     "trace_id": "9540a5d67c125e7f89117e0c02c80cdb",
+     "span_id": "530182ab48b75f42",
+     "parent_id": "d7c162055bea52d9",
+     "name": "agent.run",
+     "service": "strands",
+     "start_us": 1797227014232375,
+     "duration_us": 5317859,
+     "outcome": "ok",
+     "attributes": {}
+    },
+    {
+     "request_id": "recorded-maya-001",
+     "trace_id": "9540a5d67c125e7f89117e0c02c80cdb",
+     "span_id": "b42d5aa433225168",
+     "parent_id": "530182ab48b75f42",
+     "name": "model.call",
+     "service": "bedrock",
+     "start_us": 1797227014233627,
+     "duration_us": 2494154,
+     "outcome": "ok",
+     "attributes": {
+      "model_id": "us.amazon.ergo-1.0",
+      "attempt": 1,
+      "input_tokens": 817,
+      "output_tokens": 35,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "stop_reason": "tool_use"
+     }
+    },
+    {
+     "request_id": "recorded-maya-001",
+     "trace_id": "9540a5d67c125e7f89117e0c02c80cdb",
+     "span_id": "8a9d8e7725a95674",
+     "parent_id": "530182ab48b75f42",
+     "name": "policy.check",
+     "service": "policy",
+     "start_us": 1797227016728881,
+     "duration_us": 13442,
+     "outcome": "ok",
+     "attributes": {
+      "operation": "get_thread",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "policy_version": "2026-12-14.1"
+     }
+    },
+    {
+     "request_id": "recorded-maya-001",
+     "trace_id": "9540a5d67c125e7f89117e0c02c80cdb",
+     "span_id": "0e44ccc1a35457a6",
+     "parent_id": "530182ab48b75f42",
+     "name": "mailbox.read",
+     "service": "mailbox",
+     "start_us": 1797227016742428,
+     "duration_us": 48,
+     "outcome": "ok",
+     "attributes": {
+      "returned_messages": 3,
+      "evidence_bytes": 207,
+      "truncated": false
+     }
+    },
+    {
+     "request_id": "recorded-maya-001",
+     "trace_id": "9540a5d67c125e7f89117e0c02c80cdb",
+     "span_id": "c8558ffb70e2564f",
+     "parent_id": "530182ab48b75f42",
+     "name": "model.call",
+     "service": "bedrock",
+     "start_us": 1797227016743370,
+     "duration_us": 2805209,
+     "outcome": "ok",
+     "attributes": {
+      "model_id": "us.amazon.ergo-1.0",
+      "attempt": 2,
+      "input_tokens": 4,
+      "output_tokens": 516,
+      "cache_read_tokens": 1103,
+      "cache_write_tokens": 0,
+      "stop_reason": "tool_use"
+     }
+    },
+    {
+     "request_id": "recorded-maya-001",
+     "trace_id": "9540a5d67c125e7f89117e0c02c80cdb",
+     "span_id": "7b3a7881bcdd5e3e",
+     "parent_id": "d7c162055bea52d9",
+     "name": "answer.validate",
+     "service": "validator",
+     "start_us": 1797227019550339,
+     "duration_us": 48,
+     "outcome": "ok",
+     "attributes": {}
+    },
+    {
+     "request_id": "recorded-maya-001",
+     "trace_id": "9540a5d67c125e7f89117e0c02c80cdb",
+     "span_id": "0c04938d00e75456",
+     "parent_id": "eda69e65a4675d4c",
+     "name": "response.check",
+     "service": "workspace",
+     "start_us": 1797227019594307,
+     "duration_us": 17,
+     "outcome": "ok",
+     "attributes": {}
+    }
+   ],
+   "usage": {
+    "model_calls": 2,
+    "tool_calls": 1,
+    "retries": 0,
+    "input_tokens": 821,
+    "output_tokens": 551,
+    "cache_read_tokens": 1103,
+    "cache_write_tokens": 0
+   },
+   "estimated_cost_usd": 0.002757799,
+   "rates": {
+    "input": 1.1,
+    "output": 3.3,
+    "cache_read": 0.033,
+    "cache_write": 1.375,
+    "as_of": "2026-12-13"
+   },
+   "clock_shift_us": 0,
+   "cloudwatch": {
+    "state": "confirmed",
+    "expected": 9,
+    "matched": 9
+   }
+  },
+  "audit": {
+   "request_id": "recorded-maya-001",
+   "mode": "recorded",
+   "policy_version": "2026-12-14.1",
+   "events": [
+    {
+     "event_id": "evt_644d0fee77505012",
+     "request_id": "recorded-maya-001",
+     "parent_request_id": null,
+     "actor": "act_f66e5d037f4a",
+     "operation": "investigate",
+     "target": "thr_a95db5b0ac15",
+     "policy_version": "2026-12-14.1",
+     "decision": "allow",
+     "reason": "owner_verified",
+     "returned_messages": 0,
+     "at": "2026-12-14T05:43:33.262022Z"
+    },
+    {
+     "event_id": "evt_56593df71f7352a4",
+     "request_id": "recorded-maya-001",
+     "parent_request_id": null,
+     "actor": "act_f66e5d037f4a",
+     "operation": "get_thread",
+     "target": "thr_a95db5b0ac15",
+     "policy_version": "2026-12-14.1",
+     "decision": "allow",
+     "reason": "owner_verified",
+     "returned_messages": 3,
+     "at": "2026-12-14T05:43:36.728959Z"
+    },
+    {
+     "event_id": "evt_51bc9482e8d654e4",
+     "request_id": "recorded-maya-001-isolation",
+     "parent_request_id": "recorded-maya-001",
+     "actor": "act_f66e5d037f4a",
+     "operation": "isolation_check",
+     "target": "thr_5f5a8ed8f139",
+     "policy_version": "2026-12-14.1",
+     "decision": "deny",
+     "reason": "owner_mismatch",
+     "returned_messages": 0,
+     "at": "2026-12-14T05:43:42.846826Z"
+    }
+   ],
+   "cloudwatch": {
+    "state": "confirmed",
+    "expected": 3,
+    "matched": 3
+   }
+  },
+  "isolation": {
+   "request_id": "recorded-maya-001-isolation",
+   "parent_request_id": "recorded-maya-001",
+   "decision": "deny",
+   "returned_messages": 0
+  }
+ }
+]
