@@ -48,6 +48,7 @@ def build(db: Path | str, static: Path | None = None, delay: float = 0.0) -> Dep
 if __name__ == "__main__":
     (ROOT / ".local").mkdir(exist_ok=True)
     port = int(os.environ.get("TI_PORT", "8000"))
-    deps = build(ROOT / ".local/dev.sqlite", ROOT / "web/dist-app", delay=0.6)
+    db = os.environ.get("TI_DB", str(ROOT / ".local/dev.sqlite"))
+    deps = build(db, ROOT / "web/dist-app", delay=0.6)
     print(f"Local test mode, scripted model: http://localhost:{port}")
     uvicorn.run(create_app(deps), host="127.0.0.1", port=port, access_log=False)

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1010" width="1400" height="1010" role="img" aria-labelledby="t d" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title id="t">Thread Investigator architecture</title>
+<desc id="d">The browser talks to a local API. The API signs in with Cognito and calls an AgentCore container. The container runs one Strands agent that calls Ergo on Bedrock and reads mail through a policy check. Audit events and spans go to separate CloudWatch log groups.</desc>
+<style>.t{font-size:16px;font-weight:600;text-anchor:middle}.s{font-size:13.5px;fill:#4d584f;text-anchor:middle}.z{font-size:14px;font-weight:600}.l{font-size:13px;fill:#4d584f}.h{font-size:24px;font-weight:650;fill:#242923}</style>
+<defs><marker id="a136044" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#136044"/></marker><marker id="b136044" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#136044"/></marker><marker id="a2456a6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2456a6"/></marker><marker id="b2456a6" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#2456a6"/></marker><marker id="a94500e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94500e"/></marker><marker id="b94500e" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#94500e"/></marker><marker id="a6a3fa0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6a3fa0"/></marker><marker id="b6a3fa0" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#6a3fa0"/></marker><marker id="a9f3826" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9f3826"/></marker><marker id="b9f3826" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#9f3826"/></marker><marker id="a242923" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#242923"/></marker><marker id="b242923" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#242923"/></marker></defs><rect width="1400" height="1010" fill="#f8f8f4"/>
+<text x="30" y="48" class="h">Thread Investigator</text><text x="30" y="72" class="l">Solid arrows carry requests and reads. Dashed arrows carry keys and telemetry. Dashed outlines are trust boundaries.</text>
+<rect x="30" y="90" width="330" height="560" rx="16" fill="#f3f5f0" stroke="#5b665d" stroke-width="1.4" stroke-dasharray="7 5"/>
+<text x="50" y="118" class="z" fill="#5b665d">Developer machine, loopback only</text>
+<rect x="400" y="90" width="970" height="890" rx="16" fill="#f4f7fc" stroke="#2456a6" stroke-width="1.4" stroke-dasharray="7 5"/>
+<text x="420" y="118" class="z" fill="#2456a6">AWS account, us-east-1</text>
+<rect x="670" y="190" width="420" height="560" rx="16" fill="#fff" stroke="#2456a6" stroke-width="1.4" />
+<text x="690" y="218" class="z" fill="#2456a6">AgentCore Runtime · ARM64 container</text>
+<rect x="60" y="140" width="270" height="80" rx="10" fill="#fff" stroke="#136044" stroke-width="1.6"/>
+<text x="195.0" y="167.0" class="t" fill="#136044">Browser</text>
+<text x="195.0" y="187.0" class="s">Workspace, Architecture,</text>
+<text x="195.0" y="205.0" class="s">Observability, Governance</text>
+<rect x="60" y="290" width="270" height="96" rx="10" fill="#fff" stroke="#136044" stroke-width="1.6"/>
+<text x="195.0" y="325.0" class="t" fill="#136044">Local API (BFF)</text>
+<text x="195.0" y="345.0" class="s">Sessions, CSRF, ownership,</text>
+<text x="195.0" y="363.0" class="s">idempotency, dispatch</text>
+<rect x="60" y="456" width="270" height="64" rx="10" fill="#fff" stroke="#242923" stroke-width="1.6"/>
+<text x="195.0" y="484.0" class="t" fill="#242923">SQLite ledger</text>
+<text x="195.0" y="504.0" class="s">Results, spans, audit events</text>
+<rect x="60" y="560" width="270" height="64" rx="10" fill="#fff" stroke="#242923" stroke-width="1.6"/>
+<text x="195.0" y="588.0" class="t" fill="#242923">Static replay</text>
+<text x="195.0" y="608.0" class="s">No credentials, no API client</text>
+<rect x="430" y="140" width="200" height="80" rx="10" fill="#fff" stroke="#2456a6" stroke-width="1.6"/>
+<text x="530.0" y="167.0" class="t" fill="#2456a6">Cognito</text>
+<text x="530.0" y="187.0" class="s">Code flow with PKCE</text>
+<text x="530.0" y="205.0" class="s">Signed groups and scope</text>
+<rect x="430" y="560" width="200" height="80" rx="10" fill="#fff" stroke="#242923" stroke-width="1.6"/>
+<text x="530.0" y="587.0" class="t" fill="#242923">ECR</text>
+<text x="530.0" y="607.0" class="s">Image pinned by digest</text>
+<text x="530.0" y="625.0" class="s">and Git commit</text>
+<rect x="700" y="236" width="360" height="64" rx="10" fill="#fff" stroke="#2456a6" stroke-width="1.6"/>
+<text x="880.0" y="264.0" class="t" fill="#2456a6">Request handler</text>
+<text x="880.0" y="284.0" class="s">Verify token again, bind scope and limits</text>
+<rect x="700" y="336" width="360" height="64" rx="10" fill="#fff" stroke="#2456a6" stroke-width="1.6"/>
+<text x="880.0" y="364.0" class="t" fill="#2456a6">Strands agent</text>
+<text x="880.0" y="384.0" class="s">At most 4 model calls and 6 reads in 60 s</text>
+<rect x="700" y="436" width="360" height="64" rx="10" fill="#fff" stroke="#136044" stroke-width="1.6"/>
+<text x="880.0" y="464.0" class="t" fill="#136044">Tool policy</text>
+<text x="880.0" y="484.0" class="s">Decide and audit before every read</text>
+<rect x="700" y="536" width="170" height="64" rx="10" fill="#fff" stroke="#136044" stroke-width="1.6"/>
+<text x="785.0" y="564.0" class="t" fill="#136044">Read-only tools</text>
+<text x="785.0" y="584.0" class="s">search · get</text>
+<rect x="890" y="536" width="170" height="64" rx="10" fill="#fff" stroke="#9f3826" stroke-width="1.6"/>
+<text x="975.0" y="564.0" class="t" fill="#9f3826">Denied</text>
+<text x="975.0" y="584.0" class="s">No content</text>
+<rect x="700" y="656" width="360" height="64" rx="10" fill="#fff" stroke="#2456a6" stroke-width="1.6"/>
+<text x="880.0" y="684.0" class="t" fill="#2456a6">Answer validator</text>
+<text x="880.0" y="704.0" class="s">Cited messages must have been read</text>
+<rect x="1140" y="330" width="200" height="80" rx="10" fill="#fffaf1" stroke="#94500e" stroke-width="1.6"/>
+<text x="1240.0" y="357.0" class="t" fill="#94500e">Bedrock · Ergo 1.0</text>
+<text x="1240.0" y="377.0" class="s">Converse, US profile</text>
+<text x="1240.0" y="395.0" class="s">Routes to us-east-2</text>
+<rect x="700" y="800" width="170" height="80" rx="10" fill="#fff" stroke="#6a3fa0" stroke-width="1.6"/>
+<text x="785.0" y="827.0" class="t" fill="#6a3fa0">Audit log group</text>
+<text x="785.0" y="847.0" class="s">Written first</text>
+<text x="785.0" y="865.0" class="s">30 days</text>
+<rect x="890" y="800" width="170" height="80" rx="10" fill="#fff" stroke="#6a3fa0" stroke-width="1.6"/>
+<text x="975.0" y="827.0" class="t" fill="#6a3fa0">Span log group</text>
+<text x="975.0" y="847.0" class="s">Metadata only</text>
+<text x="975.0" y="865.0" class="s">7 days, metrics</text>
+<rect x="430" y="800" width="200" height="80" rx="10" fill="#fff" stroke="#6a3fa0" stroke-width="1.6"/>
+<text x="530.0" y="827.0" class="t" fill="#6a3fa0">Ops reader role</text>
+<text x="530.0" y="847.0" class="s">Reads these two</text>
+<text x="530.0" y="865.0" class="s">groups only</text>
+<path d="M195 220 L195 290" fill="none" stroke="#136044" stroke-width="1.8" marker-end="url(#a136044)" marker-start="url(#b136044)" />
+<path d="M195 386 L195 456" fill="none" stroke="#242923" stroke-width="1.8" marker-end="url(#a242923)" marker-start="url(#b242923)" />
+<path d="M330 316 L380 316 L380 180 L430 180" fill="none" stroke="#2456a6" stroke-width="1.8" marker-end="url(#a2456a6)" marker-start="url(#b2456a6)" />
+<text x="410" y="205" class="l" text-anchor="start" dy="32">Sign in</text>
+<path d="M330 350 L650 350 L650 268 L700 268" fill="none" stroke="#2456a6" stroke-width="1.8" marker-end="url(#a2456a6)"  />
+<text x="490" y="341" class="l" text-anchor="middle">Access token, new session</text>
+<path d="M530 220 L530 256 L700 256" fill="none" stroke="#2456a6" stroke-width="1.8" marker-end="url(#a2456a6)"  stroke-dasharray="5 5"/>
+<text x="590" y="247" class="l" text-anchor="middle">Signing keys</text>
+<path d="M880 300 L880 336" fill="none" stroke="#2456a6" stroke-width="1.8" marker-end="url(#a2456a6)"  />
+<path d="M1060 368 L1140 368" fill="none" stroke="#94500e" stroke-width="1.8" marker-end="url(#a94500e)" marker-start="url(#b94500e)" />
+<path d="M880 400 L880 436" fill="none" stroke="#136044" stroke-width="1.8" marker-end="url(#a136044)" marker-start="url(#b136044)" />
+<path d="M785 500 L785 536" fill="none" stroke="#136044" stroke-width="1.8" marker-end="url(#a136044)" marker-start="url(#b136044)" />
+<text x="795" y="523" class="l" text-anchor="start">Allow</text>
+<path d="M975 500 L975 536" fill="none" stroke="#9f3826" stroke-width="1.8" marker-end="url(#a9f3826)"  />
+<text x="985" y="523" class="l" text-anchor="start">Deny</text>
+<path d="M700 368 L684 368 L684 688 L700 688" fill="none" stroke="#2456a6" stroke-width="1.8" marker-end="url(#a2456a6)"  />
+<path d="M700 468 L660 468 L660 778 L760 778 L760 800" fill="none" stroke="#6a3fa0" stroke-width="1.8" marker-end="url(#a6a3fa0)"  stroke-dasharray="5 5"/>
+<path d="M1060 688 L1076 688 L1076 778 L975 778 L975 800" fill="none" stroke="#6a3fa0" stroke-width="1.8" marker-end="url(#a6a3fa0)"  stroke-dasharray="5 5"/>
+<path d="M630 600 L670 600" fill="none" stroke="#242923" stroke-width="1.8" marker-end="url(#a242923)"  />
+<text x="644" y="619" class="l" text-anchor="middle">Pull</text>
+<path d="M785 880 L785 920 L530 920 L530 880" fill="none" stroke="#6a3fa0" stroke-width="1.8" marker-end="url(#a6a3fa0)"  />
+<path d="M975 880 L975 940 L510 940 L510 880" fill="none" stroke="#6a3fa0" stroke-width="1.8" marker-end="url(#a6a3fa0)"  />
+<path d="M430 840 L345 840 L345 366 L330 366" fill="none" stroke="#6a3fa0" stroke-width="1.8" marker-end="url(#a6a3fa0)"  />
+<text x="337" y="800" class="l" text-anchor="end">Confirm delivery</text>
+</svg>

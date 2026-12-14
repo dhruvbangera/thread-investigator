@@ -1,0 +1,22 @@
+{
+  "name": "thread-investigator-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build:replay": "VITE_SOURCE=replay vite build --outDir dist-replay",
+    "build:app": "VITE_SOURCE=api vite build --outDir dist-app",
+    "preview": "vite preview --outDir dist-replay --host localhost --port 4173 --strictPort"
+  },
+  "dependencies": {
+    "preact": "11.3.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.0",
+    "@types/node": "26.6.12",
+    "typescript": "7.0.2",
+    "vite": "8.4.2"
+  }
+}
