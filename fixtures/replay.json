@@ -1,0 +1,5465 @@
+{
+ "session": {
+  "mode": "simulated",
+  "user": {
+   "mailbox": "A",
+   "operator": true,
+   "expires_at": null
+  },
+  "csrf": null,
+  "as_of": "2026-12-14T10:00:00-05:00",
+  "timezone": "America/Indiana/Indianapolis",
+  "policy_version": "2026-12-14.1"
+ },
+ "threads": [
+  {
+   "thread_id": "maya",
+   "subject": "Revised pricing sheet",
+   "participant": "Maya Chen",
+   "last_message_at": "2026-12-14T09:42:00-05:00",
+   "message_count": 3,
+   "snippet": "Our review moved up. Could you get that sheet to me by Tuesday instead?",
+   "messages": [
+    {
+     "id": "maya-01",
+     "sender": "Maya Chen",
+     "role": "counterparty",
+     "sent_at": "2026-12-14T08:12:00-05:00",
+     "text": "Could you send the proposal and revised pricing sheet by Friday?"
+    },
+    {
+     "id": "maya-02",
+     "sender": "Maya Chen",
+     "role": "counterparty",
+     "sent_at": "2026-12-14T09:16:00-05:00",
+     "text": "Thanks for sending the proposal. I still need the revised pricing sheet."
+    },
+    {
+     "id": "maya-03",
+     "sender": "Maya Chen",
+     "role": "counterparty",
+     "sent_at": "2026-12-14T09:42:00-05:00",
+     "text": "Our review moved up. Could you get that sheet to me by Tuesday instead?"
+    }
+   ],
+   "questions": [
+    "What do I owe Maya, and when?",
+    "What is Maya still waiting on?",
+    "Is there a deadline, and did it change?"
+   ]
+  },
+  {
+   "thread_id": "alex",
+   "subject": "Design handoff",
+   "participant": "Alex Rivera",
+   "last_message_at": "2026-12-14T08:31:00-05:00",
+   "message_count": 2,
+   "snippet": "Found the link you sent yesterday. We’re all set.",
+   "messages": [
+    {
+     "id": "alex-01",
+     "sender": "Alex Rivera",
+     "role": "counterparty",
+     "sent_at": "2026-12-13T16:16:00-05:00",
+     "text": "Can you share the final mockups?"
+    },
+    {
+     "id": "alex-02",
+     "sender": "Alex Rivera",
+     "role": "counterparty",
+     "sent_at": "2026-12-14T08:31:00-05:00",
+     "text": "Found the link you sent yesterday. We’re all set."
+    }
+   ],
+   "questions": [
+    "What do I owe Alex, and when?",
+    "What is Alex still waiting on?",
+    "Is there a deadline, and did it change?"
+   ]
+  },
+  {
+   "thread_id": "nina",
+   "subject": "Launch checklist",
+   "participant": "Nina Patel",
+   "last_message_at": "2026-12-13T18:30:00-05:00",
+   "message_count": 2,
+   "snippet": "Has anyone picked this up yet?",
+   "messages": [
+    {
+     "id": "nina-01",
+     "sender": "Nina Patel",
+     "role": "counterparty",
+     "sent_at": "2026-12-11T16:05:00-05:00",
+     "text": "Can someone take over the launch checklist?"
+    },
+    {
+     "id": "nina-02",
+     "sender": "Nina Patel",
+     "role": "counterparty",
+     "sent_at": "2026-12-13T18:30:00-05:00",
+     "text": "Has anyone picked this up yet?"
+    }
+   ],
+   "questions": [
+    "What do I owe Nina, and when?",
+    "What is Nina still waiting on?",
+    "Is there a deadline, and did it change?"
+   ]
+  },
+  {
+   "thread_id": "leo",
+   "subject": "Quarterly review",
+   "participant": "Leo Brooks",
+   "last_message_at": "2026-12-13T14:15:00-05:00",
+   "message_count": 1,
+   "snippet": "Please share the usage report by Thursday for our quarterly review.",
+   "messages": [
+    {
+     "id": "leo-01",
+     "sender": "Leo Brooks",
+     "role": "counterparty",
+     "sent_at": "2026-12-13T14:15:00-05:00",
+     "text": "Please share the usage report by Thursday for our quarterly review."
+    }
+   ],
+   "questions": [
+    "What do I owe Leo, and when?",
+    "What is Leo still waiting on?",
+    "Is there a deadline, and did it change?"
+   ]
+  },
+  {
+   "thread_id": "sara",
+   "subject": "Workshop dates",
+   "participant": "Sara Kim",
+   "last_message_at": "2026-12-11T09:04:00-05:00",
+   "message_count": 2,
+   "snippet": "I booked the venue. Just need the two dates from you.",
+   "messages": [
+    {
+     "id": "sara-01",
+     "sender": "Sara Kim",
+     "role": "counterparty",
+     "sent_at": "2026-12-10T14:17:00-05:00",
+     "text": "Could you confirm a venue and two possible dates?"
+    },
+    {
+     "id": "sara-02",
+     "sender": "Sara Kim",
+     "role": "counterparty",
+     "sent_at": "2026-12-11T09:04:00-05:00",
+     "text": "I booked the venue. Just need the two dates from you."
+    }
+   ],
+   "questions": [
+    "What do I owe Sara, and when?",
+    "What is Sara still waiting on?",
+    "Is there a deadline, and did it change?"
+   ]
+  },
+  {
+   "thread_id": "owen",
+   "subject": "Invoice receipt",
+   "participant": "Owen Ellis",
+   "last_message_at": "2026-12-10T11:02:00-05:00",
+   "message_count": 1,
+   "snippet": "Invoice received, thank you. No action needed.",
+   "messages": [
+    {
+     "id": "owen-01",
+     "sender": "Owen Ellis",
+     "role": "counterparty",
+     "sent_at": "2026-12-10T11:02:00-05:00",
+     "text": "Invoice received, thank you. No action needed."
+    }
+   ],
+   "questions": [
+    "What do I owe Owen, and when?",
+    "What is Owen still waiting on?",
+    "Is there a deadline, and did it change?"
+   ]
+  }
+ ],
+ "runs": [
+  {
+   "investigation": {
+    "request_id": "demo-maya-001",
+    "thread_id": "maya",
+    "question": "What do I owe Maya, and when?",
+    "mode": "simulated",
+    "snapshot": "synthetic-v1",
+    "status": "completed",
+    "accepted_at": 1797260400.0,
+    "completed_at": 1797260401.653,
+    "answer": {
+     "state": "action_required",
+     "action": "Send Maya the revised pricing sheet",
+     "owner": "me",
+     "due_date": "2026-12-15",
+     "evidence_ids": [
+      "maya-02",
+      "maya-03"
+     ],
+     "reason": "Maya moved the deadline and confirmed she already has the proposal."
+    },
+    "error_code": null
+   },
+   "trace": {
+    "request_id": "demo-maya-001",
+    "trace_id": "85b023151d3555c687ccadeea0ca171b",
+    "mode": "simulated",
+    "status": "completed",
+    "spans": [
+     {
+      "request_id": "demo-maya-001",
+      "trace_id": "85b023151d3555c687ccadeea0ca171b",
+      "span_id": "264e1f3a4a605c42",
+      "parent_id": null,
+      "name": "workspace.request",
+      "service": "workspace",
+      "start_us": 1797260400000000,
+      "duration_us": 1653000,
+      "outcome": "ok",
+      "attributes": {
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-maya-001",
+      "trace_id": "85b023151d3555c687ccadeea0ca171b",
+      "span_id": "bf4255ba69495775",
+      "parent_id": "264e1f3a4a605c42",
+      "name": "agentcore.invoke",
+      "service": "agentcore",
+      "start_us": 1797260400006000,
+      "duration_us": 1634000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-maya-001",
+      "trace_id": "85b023151d3555c687ccadeea0ca171b",
+      "span_id": "d88dd77b646c5b08",
+      "parent_id": "bf4255ba69495775",
+      "name": "runtime.handle",
+      "service": "agentcore",
+      "start_us": 1797260400094000,
+      "duration_us": 1532000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "runtime_revision": "local",
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-maya-001",
+      "trace_id": "85b023151d3555c687ccadeea0ca171b",
+      "span_id": "3f01bc042eba57cf",
+      "parent_id": "d88dd77b646c5b08",
+      "name": "identity.verify",
+      "service": "cognito",
+      "start_us": 1797260400098000,
+      "duration_us": 18000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-maya-001",
+      "trace_id": "85b023151d3555c687ccadeea0ca171b",
+      "span_id": "960ca1ecc4fe5724",
+      "parent_id": "d88dd77b646c5b08",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797260400116000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-maya-001",
+      "trace_id": "85b023151d3555c687ccadeea0ca171b",
+      "span_id": "3a623fec44ab53b2",
+      "parent_id": "d88dd77b646c5b08",
+      "name": "agent.run",
+      "service": "strands",
+      "start_us": 1797260400128000,
+      "duration_us": 1488000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-maya-001",
+      "trace_id": "85b023151d3555c687ccadeea0ca171b",
+      "span_id": "4361893d14125b4f",
+      "parent_id": "3a623fec44ab53b2",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797260400154000,
+      "duration_us": 564000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 1,
+       "input_tokens": 700,
+       "output_tokens": 60,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-maya-001",
+      "trace_id": "85b023151d3555c687ccadeea0ca171b",
+      "span_id": "ca28e0c0b1705319",
+      "parent_id": "3a623fec44ab53b2",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797260400718000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "get_thread",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-maya-001",
+      "trace_id": "85b023151d3555c687ccadeea0ca171b",
+      "span_id": "2a6b5c057c2a51e6",
+      "parent_id": "3a623fec44ab53b2",
+      "name": "mailbox.read",
+      "service": "mailbox",
+      "start_us": 1797260400730000,
+      "duration_us": 75000,
+      "outcome": "ok",
+      "attributes": {
+       "returned_messages": 3,
+       "evidence_bytes": 207,
+       "truncated": false
+      }
+     },
+     {
+      "request_id": "demo-maya-001",
+      "trace_id": "85b023151d3555c687ccadeea0ca171b",
+      "span_id": "8e0d3b60ecff5b5b",
+      "parent_id": "3a623fec44ab53b2",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797260400805000,
+      "duration_us": 806000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 2,
+       "input_tokens": 1860,
+       "output_tokens": 290,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-maya-001",
+      "trace_id": "85b023151d3555c687ccadeea0ca171b",
+      "span_id": "dd29ed2353ca5974",
+      "parent_id": "d88dd77b646c5b08",
+      "name": "answer.validate",
+      "service": "validator",
+      "start_us": 1797260401616000,
+      "duration_us": 7000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-maya-001",
+      "trace_id": "85b023151d3555c687ccadeea0ca171b",
+      "span_id": "977b044d9f01581a",
+      "parent_id": "264e1f3a4a605c42",
+      "name": "response.check",
+      "service": "workspace",
+      "start_us": 1797260401640000,
+      "duration_us": 9000,
+      "outcome": "ok",
+      "attributes": {}
+     }
+    ],
+    "usage": {
+     "model_calls": 2,
+     "tool_calls": 1,
+     "retries": 0,
+     "input_tokens": 2560,
+     "output_tokens": 350,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 0
+    },
+    "estimated_cost_usd": 0.003971,
+    "rates": {
+     "input": 1.1,
+     "output": 3.3,
+     "cache_read": 0.033,
+     "cache_write": 1.375,
+     "as_of": "2026-12-14"
+    },
+    "clock_shift_us": 0,
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   },
+   "isolation": {
+    "request_id": "demo-maya-001-isolation",
+    "parent_request_id": "demo-maya-001",
+    "decision": "deny",
+    "returned_messages": 0
+   },
+   "audit": {
+    "request_id": "demo-maya-001",
+    "mode": "simulated",
+    "policy_version": "2026-12-14.1",
+    "events": [
+     {
+      "event_id": "evt_f9685c8c56eb5010",
+      "request_id": "demo-maya-001",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "investigate",
+      "target": "thr_a95db5b0ac15",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:00:00.116-05:00"
+     },
+     {
+      "event_id": "evt_b463e29855985cd6",
+      "request_id": "demo-maya-001",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "get_thread",
+      "target": "thr_a95db5b0ac15",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 3,
+      "at": "2026-12-14T10:00:00.718-05:00"
+     },
+     {
+      "event_id": "evt_af535e09ae255c38",
+      "request_id": "demo-maya-001-isolation",
+      "parent_request_id": "demo-maya-001",
+      "actor": "act_f66e5d037f4a",
+      "operation": "isolation_check",
+      "target": "thr_5f5a8ed8f139",
+      "policy_version": "2026-12-14.1",
+      "decision": "deny",
+      "reason": "owner_mismatch",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:00:30.000-05:00"
+     }
+    ],
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   }
+  },
+  {
+   "investigation": {
+    "request_id": "demo-maya-002",
+    "thread_id": "maya",
+    "question": "What is Maya still waiting on?",
+    "mode": "simulated",
+    "snapshot": "synthetic-v1",
+    "status": "completed",
+    "accepted_at": 1797260460.0,
+    "completed_at": 1797260461.653,
+    "answer": {
+     "state": "action_required",
+     "action": "Send Maya the revised pricing sheet",
+     "owner": "me",
+     "due_date": "2026-12-15",
+     "evidence_ids": [
+      "maya-02",
+      "maya-03"
+     ],
+     "reason": "She has the proposal. The revised pricing sheet is the only item left."
+    },
+    "error_code": null
+   },
+   "trace": {
+    "request_id": "demo-maya-002",
+    "trace_id": "0bc2aee5b6685fc2980ba1423be5975c",
+    "mode": "simulated",
+    "status": "completed",
+    "spans": [
+     {
+      "request_id": "demo-maya-002",
+      "trace_id": "0bc2aee5b6685fc2980ba1423be5975c",
+      "span_id": "9c6f8baf111a5d2f",
+      "parent_id": null,
+      "name": "workspace.request",
+      "service": "workspace",
+      "start_us": 1797260460000000,
+      "duration_us": 1653000,
+      "outcome": "ok",
+      "attributes": {
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-maya-002",
+      "trace_id": "0bc2aee5b6685fc2980ba1423be5975c",
+      "span_id": "eb7c43f7e5485044",
+      "parent_id": "9c6f8baf111a5d2f",
+      "name": "agentcore.invoke",
+      "service": "agentcore",
+      "start_us": 1797260460006000,
+      "duration_us": 1634000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-maya-002",
+      "trace_id": "0bc2aee5b6685fc2980ba1423be5975c",
+      "span_id": "43efb13955505b8f",
+      "parent_id": "eb7c43f7e5485044",
+      "name": "runtime.handle",
+      "service": "agentcore",
+      "start_us": 1797260460094000,
+      "duration_us": 1532000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "runtime_revision": "local",
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-maya-002",
+      "trace_id": "0bc2aee5b6685fc2980ba1423be5975c",
+      "span_id": "6be2dfcf94915717",
+      "parent_id": "43efb13955505b8f",
+      "name": "identity.verify",
+      "service": "cognito",
+      "start_us": 1797260460098000,
+      "duration_us": 18000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-maya-002",
+      "trace_id": "0bc2aee5b6685fc2980ba1423be5975c",
+      "span_id": "37bfed830c375058",
+      "parent_id": "43efb13955505b8f",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797260460116000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-maya-002",
+      "trace_id": "0bc2aee5b6685fc2980ba1423be5975c",
+      "span_id": "524d71d704d55bfe",
+      "parent_id": "43efb13955505b8f",
+      "name": "agent.run",
+      "service": "strands",
+      "start_us": 1797260460128000,
+      "duration_us": 1488000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-maya-002",
+      "trace_id": "0bc2aee5b6685fc2980ba1423be5975c",
+      "span_id": "d56330b6aaaa5602",
+      "parent_id": "524d71d704d55bfe",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797260460154000,
+      "duration_us": 564000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 1,
+       "input_tokens": 700,
+       "output_tokens": 60,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-maya-002",
+      "trace_id": "0bc2aee5b6685fc2980ba1423be5975c",
+      "span_id": "4e0f5c92e3455741",
+      "parent_id": "524d71d704d55bfe",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797260460718000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "get_thread",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-maya-002",
+      "trace_id": "0bc2aee5b6685fc2980ba1423be5975c",
+      "span_id": "a8e5313911f85fc2",
+      "parent_id": "524d71d704d55bfe",
+      "name": "mailbox.read",
+      "service": "mailbox",
+      "start_us": 1797260460730000,
+      "duration_us": 75000,
+      "outcome": "ok",
+      "attributes": {
+       "returned_messages": 3,
+       "evidence_bytes": 207,
+       "truncated": false
+      }
+     },
+     {
+      "request_id": "demo-maya-002",
+      "trace_id": "0bc2aee5b6685fc2980ba1423be5975c",
+      "span_id": "66a434626dc85659",
+      "parent_id": "524d71d704d55bfe",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797260460805000,
+      "duration_us": 806000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 2,
+       "input_tokens": 1860,
+       "output_tokens": 290,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-maya-002",
+      "trace_id": "0bc2aee5b6685fc2980ba1423be5975c",
+      "span_id": "bff8de561557529a",
+      "parent_id": "43efb13955505b8f",
+      "name": "answer.validate",
+      "service": "validator",
+      "start_us": 1797260461616000,
+      "duration_us": 7000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-maya-002",
+      "trace_id": "0bc2aee5b6685fc2980ba1423be5975c",
+      "span_id": "00400b7092d05832",
+      "parent_id": "9c6f8baf111a5d2f",
+      "name": "response.check",
+      "service": "workspace",
+      "start_us": 1797260461640000,
+      "duration_us": 9000,
+      "outcome": "ok",
+      "attributes": {}
+     }
+    ],
+    "usage": {
+     "model_calls": 2,
+     "tool_calls": 1,
+     "retries": 0,
+     "input_tokens": 2560,
+     "output_tokens": 350,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 0
+    },
+    "estimated_cost_usd": 0.003971,
+    "rates": {
+     "input": 1.1,
+     "output": 3.3,
+     "cache_read": 0.033,
+     "cache_write": 1.375,
+     "as_of": "2026-12-14"
+    },
+    "clock_shift_us": 0,
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   },
+   "isolation": {
+    "request_id": "demo-maya-002-isolation",
+    "parent_request_id": "demo-maya-002",
+    "decision": "deny",
+    "returned_messages": 0
+   },
+   "audit": {
+    "request_id": "demo-maya-002",
+    "mode": "simulated",
+    "policy_version": "2026-12-14.1",
+    "events": [
+     {
+      "event_id": "evt_b3827a38078f5932",
+      "request_id": "demo-maya-002",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "investigate",
+      "target": "thr_a95db5b0ac15",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:01:00.116-05:00"
+     },
+     {
+      "event_id": "evt_9d5535ee174d57d8",
+      "request_id": "demo-maya-002",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "get_thread",
+      "target": "thr_a95db5b0ac15",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 3,
+      "at": "2026-12-14T10:01:00.718-05:00"
+     },
+     {
+      "event_id": "evt_1db76691a4f05577",
+      "request_id": "demo-maya-002-isolation",
+      "parent_request_id": "demo-maya-002",
+      "actor": "act_f66e5d037f4a",
+      "operation": "isolation_check",
+      "target": "thr_5f5a8ed8f139",
+      "policy_version": "2026-12-14.1",
+      "decision": "deny",
+      "reason": "owner_mismatch",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:01:30.000-05:00"
+     }
+    ],
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   }
+  },
+  {
+   "investigation": {
+    "request_id": "demo-maya-003",
+    "thread_id": "maya",
+    "question": "Is there a deadline, and did it change?",
+    "mode": "simulated",
+    "snapshot": "synthetic-v1",
+    "status": "completed",
+    "accepted_at": 1797260520.0,
+    "completed_at": 1797260521.653,
+    "answer": {
+     "state": "action_required",
+     "action": "Send Maya the revised pricing sheet",
+     "owner": "me",
+     "due_date": "2026-12-15",
+     "evidence_ids": [
+      "maya-02",
+      "maya-03"
+     ],
+     "reason": "Maya first asked for Friday, then moved it to Tuesday because her review moved up."
+    },
+    "error_code": null
+   },
+   "trace": {
+    "request_id": "demo-maya-003",
+    "trace_id": "705e4d9545ff5efe91dbd25e3761d3a2",
+    "mode": "simulated",
+    "status": "completed",
+    "spans": [
+     {
+      "request_id": "demo-maya-003",
+      "trace_id": "705e4d9545ff5efe91dbd25e3761d3a2",
+      "span_id": "78416adcf5655e01",
+      "parent_id": null,
+      "name": "workspace.request",
+      "service": "workspace",
+      "start_us": 1797260520000000,
+      "duration_us": 1653000,
+      "outcome": "ok",
+      "attributes": {
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-maya-003",
+      "trace_id": "705e4d9545ff5efe91dbd25e3761d3a2",
+      "span_id": "85c7f7b04d0156c0",
+      "parent_id": "78416adcf5655e01",
+      "name": "agentcore.invoke",
+      "service": "agentcore",
+      "start_us": 1797260520006000,
+      "duration_us": 1634000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-maya-003",
+      "trace_id": "705e4d9545ff5efe91dbd25e3761d3a2",
+      "span_id": "801decfe9713537c",
+      "parent_id": "85c7f7b04d0156c0",
+      "name": "runtime.handle",
+      "service": "agentcore",
+      "start_us": 1797260520094000,
+      "duration_us": 1532000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "runtime_revision": "local",
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-maya-003",
+      "trace_id": "705e4d9545ff5efe91dbd25e3761d3a2",
+      "span_id": "1faa63d1b6f954ed",
+      "parent_id": "801decfe9713537c",
+      "name": "identity.verify",
+      "service": "cognito",
+      "start_us": 1797260520098000,
+      "duration_us": 18000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-maya-003",
+      "trace_id": "705e4d9545ff5efe91dbd25e3761d3a2",
+      "span_id": "3440845606ff5e26",
+      "parent_id": "801decfe9713537c",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797260520116000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-maya-003",
+      "trace_id": "705e4d9545ff5efe91dbd25e3761d3a2",
+      "span_id": "ff23b75decef5000",
+      "parent_id": "801decfe9713537c",
+      "name": "agent.run",
+      "service": "strands",
+      "start_us": 1797260520128000,
+      "duration_us": 1488000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-maya-003",
+      "trace_id": "705e4d9545ff5efe91dbd25e3761d3a2",
+      "span_id": "379772d84e815cbc",
+      "parent_id": "ff23b75decef5000",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797260520154000,
+      "duration_us": 564000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 1,
+       "input_tokens": 700,
+       "output_tokens": 60,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-maya-003",
+      "trace_id": "705e4d9545ff5efe91dbd25e3761d3a2",
+      "span_id": "ef0675b32d655ac7",
+      "parent_id": "ff23b75decef5000",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797260520718000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "get_thread",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-maya-003",
+      "trace_id": "705e4d9545ff5efe91dbd25e3761d3a2",
+      "span_id": "098d894c01ce5c97",
+      "parent_id": "ff23b75decef5000",
+      "name": "mailbox.read",
+      "service": "mailbox",
+      "start_us": 1797260520730000,
+      "duration_us": 75000,
+      "outcome": "ok",
+      "attributes": {
+       "returned_messages": 3,
+       "evidence_bytes": 207,
+       "truncated": false
+      }
+     },
+     {
+      "request_id": "demo-maya-003",
+      "trace_id": "705e4d9545ff5efe91dbd25e3761d3a2",
+      "span_id": "e24c815edcd556dc",
+      "parent_id": "ff23b75decef5000",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797260520805000,
+      "duration_us": 806000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 2,
+       "input_tokens": 1860,
+       "output_tokens": 290,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-maya-003",
+      "trace_id": "705e4d9545ff5efe91dbd25e3761d3a2",
+      "span_id": "ef8416ae263658d9",
+      "parent_id": "801decfe9713537c",
+      "name": "answer.validate",
+      "service": "validator",
+      "start_us": 1797260521616000,
+      "duration_us": 7000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-maya-003",
+      "trace_id": "705e4d9545ff5efe91dbd25e3761d3a2",
+      "span_id": "f0e6ea98760959a7",
+      "parent_id": "78416adcf5655e01",
+      "name": "response.check",
+      "service": "workspace",
+      "start_us": 1797260521640000,
+      "duration_us": 9000,
+      "outcome": "ok",
+      "attributes": {}
+     }
+    ],
+    "usage": {
+     "model_calls": 2,
+     "tool_calls": 1,
+     "retries": 0,
+     "input_tokens": 2560,
+     "output_tokens": 350,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 0
+    },
+    "estimated_cost_usd": 0.003971,
+    "rates": {
+     "input": 1.1,
+     "output": 3.3,
+     "cache_read": 0.033,
+     "cache_write": 1.375,
+     "as_of": "2026-12-14"
+    },
+    "clock_shift_us": 0,
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   },
+   "isolation": {
+    "request_id": "demo-maya-003-isolation",
+    "parent_request_id": "demo-maya-003",
+    "decision": "deny",
+    "returned_messages": 0
+   },
+   "audit": {
+    "request_id": "demo-maya-003",
+    "mode": "simulated",
+    "policy_version": "2026-12-14.1",
+    "events": [
+     {
+      "event_id": "evt_159b8b9f89505322",
+      "request_id": "demo-maya-003",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "investigate",
+      "target": "thr_a95db5b0ac15",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:02:00.116-05:00"
+     },
+     {
+      "event_id": "evt_6b4450acd1015988",
+      "request_id": "demo-maya-003",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "get_thread",
+      "target": "thr_a95db5b0ac15",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 3,
+      "at": "2026-12-14T10:02:00.718-05:00"
+     },
+     {
+      "event_id": "evt_57b16910c4265286",
+      "request_id": "demo-maya-003-isolation",
+      "parent_request_id": "demo-maya-003",
+      "actor": "act_f66e5d037f4a",
+      "operation": "isolation_check",
+      "target": "thr_5f5a8ed8f139",
+      "policy_version": "2026-12-14.1",
+      "decision": "deny",
+      "reason": "owner_mismatch",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:02:30.000-05:00"
+     }
+    ],
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   }
+  },
+  {
+   "investigation": {
+    "request_id": "demo-alex-001",
+    "thread_id": "alex",
+    "question": "What do I owe Alex, and when?",
+    "mode": "simulated",
+    "snapshot": "synthetic-v1",
+    "status": "completed",
+    "accepted_at": 1797260580.0,
+    "completed_at": 1797260581.513,
+    "answer": {
+     "state": "resolved",
+     "action": null,
+     "owner": null,
+     "due_date": null,
+     "evidence_ids": [
+      "alex-02"
+     ],
+     "reason": "Alex found the link and confirmed the design handoff is complete."
+    },
+    "error_code": null
+   },
+   "trace": {
+    "request_id": "demo-alex-001",
+    "trace_id": "65273445e1485c1980d7c4250689c637",
+    "mode": "simulated",
+    "status": "completed",
+    "spans": [
+     {
+      "request_id": "demo-alex-001",
+      "trace_id": "65273445e1485c1980d7c4250689c637",
+      "span_id": "2828cd63f3205aeb",
+      "parent_id": null,
+      "name": "workspace.request",
+      "service": "workspace",
+      "start_us": 1797260580000000,
+      "duration_us": 1513000,
+      "outcome": "ok",
+      "attributes": {
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-alex-001",
+      "trace_id": "65273445e1485c1980d7c4250689c637",
+      "span_id": "868f0b60b61e5b3b",
+      "parent_id": "2828cd63f3205aeb",
+      "name": "agentcore.invoke",
+      "service": "agentcore",
+      "start_us": 1797260580006000,
+      "duration_us": 1494000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-alex-001",
+      "trace_id": "65273445e1485c1980d7c4250689c637",
+      "span_id": "aee8605435d45fc9",
+      "parent_id": "868f0b60b61e5b3b",
+      "name": "runtime.handle",
+      "service": "agentcore",
+      "start_us": 1797260580094000,
+      "duration_us": 1392000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "runtime_revision": "local",
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-alex-001",
+      "trace_id": "65273445e1485c1980d7c4250689c637",
+      "span_id": "78c8bb17335f5850",
+      "parent_id": "aee8605435d45fc9",
+      "name": "identity.verify",
+      "service": "cognito",
+      "start_us": 1797260580098000,
+      "duration_us": 18000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-alex-001",
+      "trace_id": "65273445e1485c1980d7c4250689c637",
+      "span_id": "e4e4c75895a75e68",
+      "parent_id": "aee8605435d45fc9",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797260580116000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-alex-001",
+      "trace_id": "65273445e1485c1980d7c4250689c637",
+      "span_id": "6d939d74d3b75c21",
+      "parent_id": "aee8605435d45fc9",
+      "name": "agent.run",
+      "service": "strands",
+      "start_us": 1797260580128000,
+      "duration_us": 1348000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-alex-001",
+      "trace_id": "65273445e1485c1980d7c4250689c637",
+      "span_id": "77dedb710d8f5acd",
+      "parent_id": "6d939d74d3b75c21",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797260580154000,
+      "duration_us": 516000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 1,
+       "input_tokens": 700,
+       "output_tokens": 60,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-alex-001",
+      "trace_id": "65273445e1485c1980d7c4250689c637",
+      "span_id": "c52a1ed5b72a5014",
+      "parent_id": "6d939d74d3b75c21",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797260580670000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "get_thread",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-alex-001",
+      "trace_id": "65273445e1485c1980d7c4250689c637",
+      "span_id": "e27fd8e21fba5518",
+      "parent_id": "6d939d74d3b75c21",
+      "name": "mailbox.read",
+      "service": "mailbox",
+      "start_us": 1797260580682000,
+      "duration_us": 65000,
+      "outcome": "ok",
+      "attributes": {
+       "returned_messages": 2,
+       "evidence_bytes": 83,
+       "truncated": false
+      }
+     },
+     {
+      "request_id": "demo-alex-001",
+      "trace_id": "65273445e1485c1980d7c4250689c637",
+      "span_id": "5b9417b3306959dc",
+      "parent_id": "6d939d74d3b75c21",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797260580747000,
+      "duration_us": 724000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 2,
+       "input_tokens": 1540,
+       "output_tokens": 290,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-alex-001",
+      "trace_id": "65273445e1485c1980d7c4250689c637",
+      "span_id": "f4b97a5aa4235f5e",
+      "parent_id": "aee8605435d45fc9",
+      "name": "answer.validate",
+      "service": "validator",
+      "start_us": 1797260581476000,
+      "duration_us": 7000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-alex-001",
+      "trace_id": "65273445e1485c1980d7c4250689c637",
+      "span_id": "4e22c01e8bf3572f",
+      "parent_id": "2828cd63f3205aeb",
+      "name": "response.check",
+      "service": "workspace",
+      "start_us": 1797260581500000,
+      "duration_us": 9000,
+      "outcome": "ok",
+      "attributes": {}
+     }
+    ],
+    "usage": {
+     "model_calls": 2,
+     "tool_calls": 1,
+     "retries": 0,
+     "input_tokens": 2240,
+     "output_tokens": 350,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 0
+    },
+    "estimated_cost_usd": 0.003619,
+    "rates": {
+     "input": 1.1,
+     "output": 3.3,
+     "cache_read": 0.033,
+     "cache_write": 1.375,
+     "as_of": "2026-12-14"
+    },
+    "clock_shift_us": 0,
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   },
+   "isolation": {
+    "request_id": "demo-alex-001-isolation",
+    "parent_request_id": "demo-alex-001",
+    "decision": "deny",
+    "returned_messages": 0
+   },
+   "audit": {
+    "request_id": "demo-alex-001",
+    "mode": "simulated",
+    "policy_version": "2026-12-14.1",
+    "events": [
+     {
+      "event_id": "evt_9146c709b20956f4",
+      "request_id": "demo-alex-001",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "investigate",
+      "target": "thr_4135aa9dc1b8",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:03:00.116-05:00"
+     },
+     {
+      "event_id": "evt_5361938298ea59d8",
+      "request_id": "demo-alex-001",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "get_thread",
+      "target": "thr_4135aa9dc1b8",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 2,
+      "at": "2026-12-14T10:03:00.670-05:00"
+     },
+     {
+      "event_id": "evt_932fe4fd4dcf5160",
+      "request_id": "demo-alex-001-isolation",
+      "parent_request_id": "demo-alex-001",
+      "actor": "act_f66e5d037f4a",
+      "operation": "isolation_check",
+      "target": "thr_5f5a8ed8f139",
+      "policy_version": "2026-12-14.1",
+      "decision": "deny",
+      "reason": "owner_mismatch",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:03:30.000-05:00"
+     }
+    ],
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   }
+  },
+  {
+   "investigation": {
+    "request_id": "demo-alex-002",
+    "thread_id": "alex",
+    "question": "What is Alex still waiting on?",
+    "mode": "simulated",
+    "snapshot": "synthetic-v1",
+    "status": "completed",
+    "accepted_at": 1797260640.0,
+    "completed_at": 1797260641.513,
+    "answer": {
+     "state": "resolved",
+     "action": null,
+     "owner": null,
+     "due_date": null,
+     "evidence_ids": [
+      "alex-02"
+     ],
+     "reason": "Alex is not waiting on anything. The mockups arrived."
+    },
+    "error_code": null
+   },
+   "trace": {
+    "request_id": "demo-alex-002",
+    "trace_id": "d17494a2929f5b0c92bde410ae32648f",
+    "mode": "simulated",
+    "status": "completed",
+    "spans": [
+     {
+      "request_id": "demo-alex-002",
+      "trace_id": "d17494a2929f5b0c92bde410ae32648f",
+      "span_id": "2e77862fca115457",
+      "parent_id": null,
+      "name": "workspace.request",
+      "service": "workspace",
+      "start_us": 1797260640000000,
+      "duration_us": 1513000,
+      "outcome": "ok",
+      "attributes": {
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-alex-002",
+      "trace_id": "d17494a2929f5b0c92bde410ae32648f",
+      "span_id": "383e827df02c5c87",
+      "parent_id": "2e77862fca115457",
+      "name": "agentcore.invoke",
+      "service": "agentcore",
+      "start_us": 1797260640006000,
+      "duration_us": 1494000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-alex-002",
+      "trace_id": "d17494a2929f5b0c92bde410ae32648f",
+      "span_id": "19e89fbefe425a2c",
+      "parent_id": "383e827df02c5c87",
+      "name": "runtime.handle",
+      "service": "agentcore",
+      "start_us": 1797260640094000,
+      "duration_us": 1392000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "runtime_revision": "local",
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-alex-002",
+      "trace_id": "d17494a2929f5b0c92bde410ae32648f",
+      "span_id": "ff17fdc951815a18",
+      "parent_id": "19e89fbefe425a2c",
+      "name": "identity.verify",
+      "service": "cognito",
+      "start_us": 1797260640098000,
+      "duration_us": 18000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-alex-002",
+      "trace_id": "d17494a2929f5b0c92bde410ae32648f",
+      "span_id": "0c0c8c48fddb5a96",
+      "parent_id": "19e89fbefe425a2c",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797260640116000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-alex-002",
+      "trace_id": "d17494a2929f5b0c92bde410ae32648f",
+      "span_id": "4fa19183765d5728",
+      "parent_id": "19e89fbefe425a2c",
+      "name": "agent.run",
+      "service": "strands",
+      "start_us": 1797260640128000,
+      "duration_us": 1348000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-alex-002",
+      "trace_id": "d17494a2929f5b0c92bde410ae32648f",
+      "span_id": "eb14aaf62cb85a46",
+      "parent_id": "4fa19183765d5728",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797260640154000,
+      "duration_us": 516000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 1,
+       "input_tokens": 700,
+       "output_tokens": 60,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-alex-002",
+      "trace_id": "d17494a2929f5b0c92bde410ae32648f",
+      "span_id": "ecc84166f2395bae",
+      "parent_id": "4fa19183765d5728",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797260640670000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "get_thread",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-alex-002",
+      "trace_id": "d17494a2929f5b0c92bde410ae32648f",
+      "span_id": "0f88136688d256e4",
+      "parent_id": "4fa19183765d5728",
+      "name": "mailbox.read",
+      "service": "mailbox",
+      "start_us": 1797260640682000,
+      "duration_us": 65000,
+      "outcome": "ok",
+      "attributes": {
+       "returned_messages": 2,
+       "evidence_bytes": 83,
+       "truncated": false
+      }
+     },
+     {
+      "request_id": "demo-alex-002",
+      "trace_id": "d17494a2929f5b0c92bde410ae32648f",
+      "span_id": "cad4079c56415201",
+      "parent_id": "4fa19183765d5728",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797260640747000,
+      "duration_us": 724000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 2,
+       "input_tokens": 1540,
+       "output_tokens": 290,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-alex-002",
+      "trace_id": "d17494a2929f5b0c92bde410ae32648f",
+      "span_id": "47ece16f995b537d",
+      "parent_id": "19e89fbefe425a2c",
+      "name": "answer.validate",
+      "service": "validator",
+      "start_us": 1797260641476000,
+      "duration_us": 7000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-alex-002",
+      "trace_id": "d17494a2929f5b0c92bde410ae32648f",
+      "span_id": "dce931663dfe551a",
+      "parent_id": "2e77862fca115457",
+      "name": "response.check",
+      "service": "workspace",
+      "start_us": 1797260641500000,
+      "duration_us": 9000,
+      "outcome": "ok",
+      "attributes": {}
+     }
+    ],
+    "usage": {
+     "model_calls": 2,
+     "tool_calls": 1,
+     "retries": 0,
+     "input_tokens": 2240,
+     "output_tokens": 350,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 0
+    },
+    "estimated_cost_usd": 0.003619,
+    "rates": {
+     "input": 1.1,
+     "output": 3.3,
+     "cache_read": 0.033,
+     "cache_write": 1.375,
+     "as_of": "2026-12-14"
+    },
+    "clock_shift_us": 0,
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   },
+   "isolation": {
+    "request_id": "demo-alex-002-isolation",
+    "parent_request_id": "demo-alex-002",
+    "decision": "deny",
+    "returned_messages": 0
+   },
+   "audit": {
+    "request_id": "demo-alex-002",
+    "mode": "simulated",
+    "policy_version": "2026-12-14.1",
+    "events": [
+     {
+      "event_id": "evt_3291139034445ed3",
+      "request_id": "demo-alex-002",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "investigate",
+      "target": "thr_4135aa9dc1b8",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:04:00.116-05:00"
+     },
+     {
+      "event_id": "evt_9d996381d3765c72",
+      "request_id": "demo-alex-002",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "get_thread",
+      "target": "thr_4135aa9dc1b8",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 2,
+      "at": "2026-12-14T10:04:00.670-05:00"
+     },
+     {
+      "event_id": "evt_f615d6591ccd5c16",
+      "request_id": "demo-alex-002-isolation",
+      "parent_request_id": "demo-alex-002",
+      "actor": "act_f66e5d037f4a",
+      "operation": "isolation_check",
+      "target": "thr_5f5a8ed8f139",
+      "policy_version": "2026-12-14.1",
+      "decision": "deny",
+      "reason": "owner_mismatch",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:04:30.000-05:00"
+     }
+    ],
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   }
+  },
+  {
+   "investigation": {
+    "request_id": "demo-alex-003",
+    "thread_id": "alex",
+    "question": "Is there a deadline, and did it change?",
+    "mode": "simulated",
+    "snapshot": "synthetic-v1",
+    "status": "completed",
+    "accepted_at": 1797260700.0,
+    "completed_at": 1797260701.513,
+    "answer": {
+     "state": "resolved",
+     "action": null,
+     "owner": null,
+     "due_date": null,
+     "evidence_ids": [
+      "alex-02"
+     ],
+     "reason": "Alex never set a deadline, and the request is already closed."
+    },
+    "error_code": null
+   },
+   "trace": {
+    "request_id": "demo-alex-003",
+    "trace_id": "8022eb32eb9c5f0ba0224710ccbdfbb0",
+    "mode": "simulated",
+    "status": "completed",
+    "spans": [
+     {
+      "request_id": "demo-alex-003",
+      "trace_id": "8022eb32eb9c5f0ba0224710ccbdfbb0",
+      "span_id": "e7051ddef8195619",
+      "parent_id": null,
+      "name": "workspace.request",
+      "service": "workspace",
+      "start_us": 1797260700000000,
+      "duration_us": 1513000,
+      "outcome": "ok",
+      "attributes": {
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-alex-003",
+      "trace_id": "8022eb32eb9c5f0ba0224710ccbdfbb0",
+      "span_id": "7ac1f6c5cc6652de",
+      "parent_id": "e7051ddef8195619",
+      "name": "agentcore.invoke",
+      "service": "agentcore",
+      "start_us": 1797260700006000,
+      "duration_us": 1494000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-alex-003",
+      "trace_id": "8022eb32eb9c5f0ba0224710ccbdfbb0",
+      "span_id": "0701e3c9cc13546b",
+      "parent_id": "7ac1f6c5cc6652de",
+      "name": "runtime.handle",
+      "service": "agentcore",
+      "start_us": 1797260700094000,
+      "duration_us": 1392000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "runtime_revision": "local",
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-alex-003",
+      "trace_id": "8022eb32eb9c5f0ba0224710ccbdfbb0",
+      "span_id": "3812fce494bd5de1",
+      "parent_id": "0701e3c9cc13546b",
+      "name": "identity.verify",
+      "service": "cognito",
+      "start_us": 1797260700098000,
+      "duration_us": 18000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-alex-003",
+      "trace_id": "8022eb32eb9c5f0ba0224710ccbdfbb0",
+      "span_id": "bb6e49e020675355",
+      "parent_id": "0701e3c9cc13546b",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797260700116000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-alex-003",
+      "trace_id": "8022eb32eb9c5f0ba0224710ccbdfbb0",
+      "span_id": "508732681ca05c8d",
+      "parent_id": "0701e3c9cc13546b",
+      "name": "agent.run",
+      "service": "strands",
+      "start_us": 1797260700128000,
+      "duration_us": 1348000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-alex-003",
+      "trace_id": "8022eb32eb9c5f0ba0224710ccbdfbb0",
+      "span_id": "d108010c378059a8",
+      "parent_id": "508732681ca05c8d",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797260700154000,
+      "duration_us": 516000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 1,
+       "input_tokens": 700,
+       "output_tokens": 60,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-alex-003",
+      "trace_id": "8022eb32eb9c5f0ba0224710ccbdfbb0",
+      "span_id": "e4267208719b5216",
+      "parent_id": "508732681ca05c8d",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797260700670000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "get_thread",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-alex-003",
+      "trace_id": "8022eb32eb9c5f0ba0224710ccbdfbb0",
+      "span_id": "e4be21a24d4f5962",
+      "parent_id": "508732681ca05c8d",
+      "name": "mailbox.read",
+      "service": "mailbox",
+      "start_us": 1797260700682000,
+      "duration_us": 65000,
+      "outcome": "ok",
+      "attributes": {
+       "returned_messages": 2,
+       "evidence_bytes": 83,
+       "truncated": false
+      }
+     },
+     {
+      "request_id": "demo-alex-003",
+      "trace_id": "8022eb32eb9c5f0ba0224710ccbdfbb0",
+      "span_id": "92ae04c0eb0958f9",
+      "parent_id": "508732681ca05c8d",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797260700747000,
+      "duration_us": 724000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 2,
+       "input_tokens": 1540,
+       "output_tokens": 290,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-alex-003",
+      "trace_id": "8022eb32eb9c5f0ba0224710ccbdfbb0",
+      "span_id": "9b823111a8ad52c4",
+      "parent_id": "0701e3c9cc13546b",
+      "name": "answer.validate",
+      "service": "validator",
+      "start_us": 1797260701476000,
+      "duration_us": 7000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-alex-003",
+      "trace_id": "8022eb32eb9c5f0ba0224710ccbdfbb0",
+      "span_id": "babd739f5b9b593f",
+      "parent_id": "e7051ddef8195619",
+      "name": "response.check",
+      "service": "workspace",
+      "start_us": 1797260701500000,
+      "duration_us": 9000,
+      "outcome": "ok",
+      "attributes": {}
+     }
+    ],
+    "usage": {
+     "model_calls": 2,
+     "tool_calls": 1,
+     "retries": 0,
+     "input_tokens": 2240,
+     "output_tokens": 350,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 0
+    },
+    "estimated_cost_usd": 0.003619,
+    "rates": {
+     "input": 1.1,
+     "output": 3.3,
+     "cache_read": 0.033,
+     "cache_write": 1.375,
+     "as_of": "2026-12-14"
+    },
+    "clock_shift_us": 0,
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   },
+   "isolation": {
+    "request_id": "demo-alex-003-isolation",
+    "parent_request_id": "demo-alex-003",
+    "decision": "deny",
+    "returned_messages": 0
+   },
+   "audit": {
+    "request_id": "demo-alex-003",
+    "mode": "simulated",
+    "policy_version": "2026-12-14.1",
+    "events": [
+     {
+      "event_id": "evt_053ac14814c8553e",
+      "request_id": "demo-alex-003",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "investigate",
+      "target": "thr_4135aa9dc1b8",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:05:00.116-05:00"
+     },
+     {
+      "event_id": "evt_73e9453a06e95158",
+      "request_id": "demo-alex-003",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "get_thread",
+      "target": "thr_4135aa9dc1b8",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 2,
+      "at": "2026-12-14T10:05:00.670-05:00"
+     },
+     {
+      "event_id": "evt_b6870c59135e573d",
+      "request_id": "demo-alex-003-isolation",
+      "parent_request_id": "demo-alex-003",
+      "actor": "act_f66e5d037f4a",
+      "operation": "isolation_check",
+      "target": "thr_5f5a8ed8f139",
+      "policy_version": "2026-12-14.1",
+      "decision": "deny",
+      "reason": "owner_mismatch",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:05:30.000-05:00"
+     }
+    ],
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   }
+  },
+  {
+   "investigation": {
+    "request_id": "demo-nina-001",
+    "thread_id": "nina",
+    "question": "What do I owe Nina, and when?",
+    "mode": "simulated",
+    "snapshot": "synthetic-v1",
+    "status": "completed",
+    "accepted_at": 1797260760.0,
+    "completed_at": 1797260761.513,
+    "answer": {
+     "state": "unclear",
+     "action": null,
+     "owner": null,
+     "due_date": null,
+     "evidence_ids": [
+      "nina-01",
+      "nina-02"
+     ],
+     "reason": "Nina asked the whole team twice. No message shows that anyone accepted."
+    },
+    "error_code": null
+   },
+   "trace": {
+    "request_id": "demo-nina-001",
+    "trace_id": "50a7bd03c0795ed38d1d5d08f7ea5019",
+    "mode": "simulated",
+    "status": "completed",
+    "spans": [
+     {
+      "request_id": "demo-nina-001",
+      "trace_id": "50a7bd03c0795ed38d1d5d08f7ea5019",
+      "span_id": "003401b1bf3f5ded",
+      "parent_id": null,
+      "name": "workspace.request",
+      "service": "workspace",
+      "start_us": 1797260760000000,
+      "duration_us": 1513000,
+      "outcome": "ok",
+      "attributes": {
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-nina-001",
+      "trace_id": "50a7bd03c0795ed38d1d5d08f7ea5019",
+      "span_id": "964913aeaa215ab7",
+      "parent_id": "003401b1bf3f5ded",
+      "name": "agentcore.invoke",
+      "service": "agentcore",
+      "start_us": 1797260760006000,
+      "duration_us": 1494000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-nina-001",
+      "trace_id": "50a7bd03c0795ed38d1d5d08f7ea5019",
+      "span_id": "283a888d60c35cdf",
+      "parent_id": "964913aeaa215ab7",
+      "name": "runtime.handle",
+      "service": "agentcore",
+      "start_us": 1797260760094000,
+      "duration_us": 1392000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "runtime_revision": "local",
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-nina-001",
+      "trace_id": "50a7bd03c0795ed38d1d5d08f7ea5019",
+      "span_id": "2bdca4687f3652c5",
+      "parent_id": "283a888d60c35cdf",
+      "name": "identity.verify",
+      "service": "cognito",
+      "start_us": 1797260760098000,
+      "duration_us": 18000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-nina-001",
+      "trace_id": "50a7bd03c0795ed38d1d5d08f7ea5019",
+      "span_id": "ca93c9d569aa5b45",
+      "parent_id": "283a888d60c35cdf",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797260760116000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-nina-001",
+      "trace_id": "50a7bd03c0795ed38d1d5d08f7ea5019",
+      "span_id": "9d741708bf715f98",
+      "parent_id": "283a888d60c35cdf",
+      "name": "agent.run",
+      "service": "strands",
+      "start_us": 1797260760128000,
+      "duration_us": 1348000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-nina-001",
+      "trace_id": "50a7bd03c0795ed38d1d5d08f7ea5019",
+      "span_id": "b7b7390580045242",
+      "parent_id": "9d741708bf715f98",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797260760154000,
+      "duration_us": 516000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 1,
+       "input_tokens": 700,
+       "output_tokens": 60,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-nina-001",
+      "trace_id": "50a7bd03c0795ed38d1d5d08f7ea5019",
+      "span_id": "8f82dd1d17745a63",
+      "parent_id": "9d741708bf715f98",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797260760670000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "get_thread",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-nina-001",
+      "trace_id": "50a7bd03c0795ed38d1d5d08f7ea5019",
+      "span_id": "e345ebb103fd5b10",
+      "parent_id": "9d741708bf715f98",
+      "name": "mailbox.read",
+      "service": "mailbox",
+      "start_us": 1797260760682000,
+      "duration_us": 65000,
+      "outcome": "ok",
+      "attributes": {
+       "returned_messages": 2,
+       "evidence_bytes": 73,
+       "truncated": false
+      }
+     },
+     {
+      "request_id": "demo-nina-001",
+      "trace_id": "50a7bd03c0795ed38d1d5d08f7ea5019",
+      "span_id": "821e0c515add5b51",
+      "parent_id": "9d741708bf715f98",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797260760747000,
+      "duration_us": 724000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 2,
+       "input_tokens": 1540,
+       "output_tokens": 290,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-nina-001",
+      "trace_id": "50a7bd03c0795ed38d1d5d08f7ea5019",
+      "span_id": "05ef2467024b5287",
+      "parent_id": "283a888d60c35cdf",
+      "name": "answer.validate",
+      "service": "validator",
+      "start_us": 1797260761476000,
+      "duration_us": 7000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-nina-001",
+      "trace_id": "50a7bd03c0795ed38d1d5d08f7ea5019",
+      "span_id": "2f4732755a8f59eb",
+      "parent_id": "003401b1bf3f5ded",
+      "name": "response.check",
+      "service": "workspace",
+      "start_us": 1797260761500000,
+      "duration_us": 9000,
+      "outcome": "ok",
+      "attributes": {}
+     }
+    ],
+    "usage": {
+     "model_calls": 2,
+     "tool_calls": 1,
+     "retries": 0,
+     "input_tokens": 2240,
+     "output_tokens": 350,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 0
+    },
+    "estimated_cost_usd": 0.003619,
+    "rates": {
+     "input": 1.1,
+     "output": 3.3,
+     "cache_read": 0.033,
+     "cache_write": 1.375,
+     "as_of": "2026-12-14"
+    },
+    "clock_shift_us": 0,
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   },
+   "isolation": {
+    "request_id": "demo-nina-001-isolation",
+    "parent_request_id": "demo-nina-001",
+    "decision": "deny",
+    "returned_messages": 0
+   },
+   "audit": {
+    "request_id": "demo-nina-001",
+    "mode": "simulated",
+    "policy_version": "2026-12-14.1",
+    "events": [
+     {
+      "event_id": "evt_821264296e3957bf",
+      "request_id": "demo-nina-001",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "investigate",
+      "target": "thr_a5c299e2fdd2",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:06:00.116-05:00"
+     },
+     {
+      "event_id": "evt_b1d890cae4835304",
+      "request_id": "demo-nina-001",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "get_thread",
+      "target": "thr_a5c299e2fdd2",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 2,
+      "at": "2026-12-14T10:06:00.670-05:00"
+     },
+     {
+      "event_id": "evt_acb91c843208518c",
+      "request_id": "demo-nina-001-isolation",
+      "parent_request_id": "demo-nina-001",
+      "actor": "act_f66e5d037f4a",
+      "operation": "isolation_check",
+      "target": "thr_5f5a8ed8f139",
+      "policy_version": "2026-12-14.1",
+      "decision": "deny",
+      "reason": "owner_mismatch",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:06:30.000-05:00"
+     }
+    ],
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   }
+  },
+  {
+   "investigation": {
+    "request_id": "demo-nina-002",
+    "thread_id": "nina",
+    "question": "What is Nina still waiting on?",
+    "mode": "simulated",
+    "snapshot": "synthetic-v1",
+    "status": "completed",
+    "accepted_at": 1797260820.0,
+    "completed_at": 1797260821.513,
+    "answer": {
+     "state": "unclear",
+     "action": null,
+     "owner": null,
+     "due_date": null,
+     "evidence_ids": [
+      "nina-01",
+      "nina-02"
+     ],
+     "reason": "Nina needs someone to take the checklist, but did not name a person."
+    },
+    "error_code": null
+   },
+   "trace": {
+    "request_id": "demo-nina-002",
+    "trace_id": "bdbda4028a6252b882c5a6c8661428e8",
+    "mode": "simulated",
+    "status": "completed",
+    "spans": [
+     {
+      "request_id": "demo-nina-002",
+      "trace_id": "bdbda4028a6252b882c5a6c8661428e8",
+      "span_id": "51bfdcfb150654bf",
+      "parent_id": null,
+      "name": "workspace.request",
+      "service": "workspace",
+      "start_us": 1797260820000000,
+      "duration_us": 1513000,
+      "outcome": "ok",
+      "attributes": {
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-nina-002",
+      "trace_id": "bdbda4028a6252b882c5a6c8661428e8",
+      "span_id": "adee010ac53e596f",
+      "parent_id": "51bfdcfb150654bf",
+      "name": "agentcore.invoke",
+      "service": "agentcore",
+      "start_us": 1797260820006000,
+      "duration_us": 1494000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-nina-002",
+      "trace_id": "bdbda4028a6252b882c5a6c8661428e8",
+      "span_id": "8deb53802f825d3c",
+      "parent_id": "adee010ac53e596f",
+      "name": "runtime.handle",
+      "service": "agentcore",
+      "start_us": 1797260820094000,
+      "duration_us": 1392000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "runtime_revision": "local",
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-nina-002",
+      "trace_id": "bdbda4028a6252b882c5a6c8661428e8",
+      "span_id": "f4fe4619b0d1524c",
+      "parent_id": "8deb53802f825d3c",
+      "name": "identity.verify",
+      "service": "cognito",
+      "start_us": 1797260820098000,
+      "duration_us": 18000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-nina-002",
+      "trace_id": "bdbda4028a6252b882c5a6c8661428e8",
+      "span_id": "674d3d656fed5319",
+      "parent_id": "8deb53802f825d3c",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797260820116000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-nina-002",
+      "trace_id": "bdbda4028a6252b882c5a6c8661428e8",
+      "span_id": "ed1c1810682a5910",
+      "parent_id": "8deb53802f825d3c",
+      "name": "agent.run",
+      "service": "strands",
+      "start_us": 1797260820128000,
+      "duration_us": 1348000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-nina-002",
+      "trace_id": "bdbda4028a6252b882c5a6c8661428e8",
+      "span_id": "b9d8fa359fef56c5",
+      "parent_id": "ed1c1810682a5910",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797260820154000,
+      "duration_us": 516000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 1,
+       "input_tokens": 700,
+       "output_tokens": 60,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-nina-002",
+      "trace_id": "bdbda4028a6252b882c5a6c8661428e8",
+      "span_id": "49d851095b1d5ba2",
+      "parent_id": "ed1c1810682a5910",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797260820670000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "get_thread",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-nina-002",
+      "trace_id": "bdbda4028a6252b882c5a6c8661428e8",
+      "span_id": "403206285bfe543b",
+      "parent_id": "ed1c1810682a5910",
+      "name": "mailbox.read",
+      "service": "mailbox",
+      "start_us": 1797260820682000,
+      "duration_us": 65000,
+      "outcome": "ok",
+      "attributes": {
+       "returned_messages": 2,
+       "evidence_bytes": 73,
+       "truncated": false
+      }
+     },
+     {
+      "request_id": "demo-nina-002",
+      "trace_id": "bdbda4028a6252b882c5a6c8661428e8",
+      "span_id": "73afe1b7981750a6",
+      "parent_id": "ed1c1810682a5910",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797260820747000,
+      "duration_us": 724000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 2,
+       "input_tokens": 1540,
+       "output_tokens": 290,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-nina-002",
+      "trace_id": "bdbda4028a6252b882c5a6c8661428e8",
+      "span_id": "36363ad6c47f5035",
+      "parent_id": "8deb53802f825d3c",
+      "name": "answer.validate",
+      "service": "validator",
+      "start_us": 1797260821476000,
+      "duration_us": 7000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-nina-002",
+      "trace_id": "bdbda4028a6252b882c5a6c8661428e8",
+      "span_id": "d1e5645fa75b595f",
+      "parent_id": "51bfdcfb150654bf",
+      "name": "response.check",
+      "service": "workspace",
+      "start_us": 1797260821500000,
+      "duration_us": 9000,
+      "outcome": "ok",
+      "attributes": {}
+     }
+    ],
+    "usage": {
+     "model_calls": 2,
+     "tool_calls": 1,
+     "retries": 0,
+     "input_tokens": 2240,
+     "output_tokens": 350,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 0
+    },
+    "estimated_cost_usd": 0.003619,
+    "rates": {
+     "input": 1.1,
+     "output": 3.3,
+     "cache_read": 0.033,
+     "cache_write": 1.375,
+     "as_of": "2026-12-14"
+    },
+    "clock_shift_us": 0,
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   },
+   "isolation": {
+    "request_id": "demo-nina-002-isolation",
+    "parent_request_id": "demo-nina-002",
+    "decision": "deny",
+    "returned_messages": 0
+   },
+   "audit": {
+    "request_id": "demo-nina-002",
+    "mode": "simulated",
+    "policy_version": "2026-12-14.1",
+    "events": [
+     {
+      "event_id": "evt_84b96ab8c83053c2",
+      "request_id": "demo-nina-002",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "investigate",
+      "target": "thr_a5c299e2fdd2",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:07:00.116-05:00"
+     },
+     {
+      "event_id": "evt_9c0976534ae05ddf",
+      "request_id": "demo-nina-002",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "get_thread",
+      "target": "thr_a5c299e2fdd2",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 2,
+      "at": "2026-12-14T10:07:00.670-05:00"
+     },
+     {
+      "event_id": "evt_53c760323392554a",
+      "request_id": "demo-nina-002-isolation",
+      "parent_request_id": "demo-nina-002",
+      "actor": "act_f66e5d037f4a",
+      "operation": "isolation_check",
+      "target": "thr_5f5a8ed8f139",
+      "policy_version": "2026-12-14.1",
+      "decision": "deny",
+      "reason": "owner_mismatch",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:07:30.000-05:00"
+     }
+    ],
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   }
+  },
+  {
+   "investigation": {
+    "request_id": "demo-nina-003",
+    "thread_id": "nina",
+    "question": "Is there a deadline, and did it change?",
+    "mode": "simulated",
+    "snapshot": "synthetic-v1",
+    "status": "completed",
+    "accepted_at": 1797260880.0,
+    "completed_at": 1797260881.513,
+    "answer": {
+     "state": "unclear",
+     "action": null,
+     "owner": null,
+     "due_date": null,
+     "evidence_ids": [
+      "nina-01",
+      "nina-02"
+     ],
+     "reason": "Nina gave no deadline, and nobody has accepted the task."
+    },
+    "error_code": null
+   },
+   "trace": {
+    "request_id": "demo-nina-003",
+    "trace_id": "3b633e6772cd5b8f93ae670ef788d82a",
+    "mode": "simulated",
+    "status": "completed",
+    "spans": [
+     {
+      "request_id": "demo-nina-003",
+      "trace_id": "3b633e6772cd5b8f93ae670ef788d82a",
+      "span_id": "b64e6d2cef065d25",
+      "parent_id": null,
+      "name": "workspace.request",
+      "service": "workspace",
+      "start_us": 1797260880000000,
+      "duration_us": 1513000,
+      "outcome": "ok",
+      "attributes": {
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-nina-003",
+      "trace_id": "3b633e6772cd5b8f93ae670ef788d82a",
+      "span_id": "54d07c1ccb74524a",
+      "parent_id": "b64e6d2cef065d25",
+      "name": "agentcore.invoke",
+      "service": "agentcore",
+      "start_us": 1797260880006000,
+      "duration_us": 1494000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-nina-003",
+      "trace_id": "3b633e6772cd5b8f93ae670ef788d82a",
+      "span_id": "f094d7b9dc8054aa",
+      "parent_id": "54d07c1ccb74524a",
+      "name": "runtime.handle",
+      "service": "agentcore",
+      "start_us": 1797260880094000,
+      "duration_us": 1392000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "runtime_revision": "local",
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-nina-003",
+      "trace_id": "3b633e6772cd5b8f93ae670ef788d82a",
+      "span_id": "3f261e15e4bc5af0",
+      "parent_id": "f094d7b9dc8054aa",
+      "name": "identity.verify",
+      "service": "cognito",
+      "start_us": 1797260880098000,
+      "duration_us": 18000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-nina-003",
+      "trace_id": "3b633e6772cd5b8f93ae670ef788d82a",
+      "span_id": "59316aa9ce255a5e",
+      "parent_id": "f094d7b9dc8054aa",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797260880116000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-nina-003",
+      "trace_id": "3b633e6772cd5b8f93ae670ef788d82a",
+      "span_id": "d35327e5a5c45b20",
+      "parent_id": "f094d7b9dc8054aa",
+      "name": "agent.run",
+      "service": "strands",
+      "start_us": 1797260880128000,
+      "duration_us": 1348000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-nina-003",
+      "trace_id": "3b633e6772cd5b8f93ae670ef788d82a",
+      "span_id": "db7469de3a345226",
+      "parent_id": "d35327e5a5c45b20",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797260880154000,
+      "duration_us": 516000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 1,
+       "input_tokens": 700,
+       "output_tokens": 60,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-nina-003",
+      "trace_id": "3b633e6772cd5b8f93ae670ef788d82a",
+      "span_id": "1078614336a8542a",
+      "parent_id": "d35327e5a5c45b20",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797260880670000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "get_thread",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-nina-003",
+      "trace_id": "3b633e6772cd5b8f93ae670ef788d82a",
+      "span_id": "78a3332e3e1954c6",
+      "parent_id": "d35327e5a5c45b20",
+      "name": "mailbox.read",
+      "service": "mailbox",
+      "start_us": 1797260880682000,
+      "duration_us": 65000,
+      "outcome": "ok",
+      "attributes": {
+       "returned_messages": 2,
+       "evidence_bytes": 73,
+       "truncated": false
+      }
+     },
+     {
+      "request_id": "demo-nina-003",
+      "trace_id": "3b633e6772cd5b8f93ae670ef788d82a",
+      "span_id": "bdfea6c08ea4580b",
+      "parent_id": "d35327e5a5c45b20",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797260880747000,
+      "duration_us": 724000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 2,
+       "input_tokens": 1540,
+       "output_tokens": 290,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-nina-003",
+      "trace_id": "3b633e6772cd5b8f93ae670ef788d82a",
+      "span_id": "e89a076ec6915ea2",
+      "parent_id": "f094d7b9dc8054aa",
+      "name": "answer.validate",
+      "service": "validator",
+      "start_us": 1797260881476000,
+      "duration_us": 7000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-nina-003",
+      "trace_id": "3b633e6772cd5b8f93ae670ef788d82a",
+      "span_id": "d0f1f86bce3d53a7",
+      "parent_id": "b64e6d2cef065d25",
+      "name": "response.check",
+      "service": "workspace",
+      "start_us": 1797260881500000,
+      "duration_us": 9000,
+      "outcome": "ok",
+      "attributes": {}
+     }
+    ],
+    "usage": {
+     "model_calls": 2,
+     "tool_calls": 1,
+     "retries": 0,
+     "input_tokens": 2240,
+     "output_tokens": 350,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 0
+    },
+    "estimated_cost_usd": 0.003619,
+    "rates": {
+     "input": 1.1,
+     "output": 3.3,
+     "cache_read": 0.033,
+     "cache_write": 1.375,
+     "as_of": "2026-12-14"
+    },
+    "clock_shift_us": 0,
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   },
+   "isolation": {
+    "request_id": "demo-nina-003-isolation",
+    "parent_request_id": "demo-nina-003",
+    "decision": "deny",
+    "returned_messages": 0
+   },
+   "audit": {
+    "request_id": "demo-nina-003",
+    "mode": "simulated",
+    "policy_version": "2026-12-14.1",
+    "events": [
+     {
+      "event_id": "evt_af759aad5012518d",
+      "request_id": "demo-nina-003",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "investigate",
+      "target": "thr_a5c299e2fdd2",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:08:00.116-05:00"
+     },
+     {
+      "event_id": "evt_ca4c21352d0b5fe2",
+      "request_id": "demo-nina-003",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "get_thread",
+      "target": "thr_a5c299e2fdd2",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 2,
+      "at": "2026-12-14T10:08:00.670-05:00"
+     },
+     {
+      "event_id": "evt_23ac04e66f19567b",
+      "request_id": "demo-nina-003-isolation",
+      "parent_request_id": "demo-nina-003",
+      "actor": "act_f66e5d037f4a",
+      "operation": "isolation_check",
+      "target": "thr_5f5a8ed8f139",
+      "policy_version": "2026-12-14.1",
+      "decision": "deny",
+      "reason": "owner_mismatch",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:08:30.000-05:00"
+     }
+    ],
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   }
+  },
+  {
+   "investigation": {
+    "request_id": "demo-leo-001",
+    "thread_id": "leo",
+    "question": "What do I owe Leo, and when?",
+    "mode": "simulated",
+    "snapshot": "synthetic-v1",
+    "status": "completed",
+    "accepted_at": 1797260940.0,
+    "completed_at": 1797260941.373,
+    "answer": {
+     "state": "action_required",
+     "action": "Send Leo the usage report",
+     "owner": "me",
+     "due_date": "2026-12-17",
+     "evidence_ids": [
+      "leo-01"
+     ],
+     "reason": "Leo needs the usage report by Thursday for the quarterly review."
+    },
+    "error_code": null
+   },
+   "trace": {
+    "request_id": "demo-leo-001",
+    "trace_id": "6ce19c4bee975f2c8ff098da56ec3676",
+    "mode": "simulated",
+    "status": "completed",
+    "spans": [
+     {
+      "request_id": "demo-leo-001",
+      "trace_id": "6ce19c4bee975f2c8ff098da56ec3676",
+      "span_id": "19aa6129424d5aa4",
+      "parent_id": null,
+      "name": "workspace.request",
+      "service": "workspace",
+      "start_us": 1797260940000000,
+      "duration_us": 1373000,
+      "outcome": "ok",
+      "attributes": {
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-leo-001",
+      "trace_id": "6ce19c4bee975f2c8ff098da56ec3676",
+      "span_id": "fc9d88bf6da75e88",
+      "parent_id": "19aa6129424d5aa4",
+      "name": "agentcore.invoke",
+      "service": "agentcore",
+      "start_us": 1797260940006000,
+      "duration_us": 1354000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-leo-001",
+      "trace_id": "6ce19c4bee975f2c8ff098da56ec3676",
+      "span_id": "f8c0f5a4ba3b5c71",
+      "parent_id": "fc9d88bf6da75e88",
+      "name": "runtime.handle",
+      "service": "agentcore",
+      "start_us": 1797260940094000,
+      "duration_us": 1252000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "runtime_revision": "local",
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-leo-001",
+      "trace_id": "6ce19c4bee975f2c8ff098da56ec3676",
+      "span_id": "d0c3aa1186a359b6",
+      "parent_id": "f8c0f5a4ba3b5c71",
+      "name": "identity.verify",
+      "service": "cognito",
+      "start_us": 1797260940098000,
+      "duration_us": 18000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-leo-001",
+      "trace_id": "6ce19c4bee975f2c8ff098da56ec3676",
+      "span_id": "3781ce0bf75450af",
+      "parent_id": "f8c0f5a4ba3b5c71",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797260940116000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-leo-001",
+      "trace_id": "6ce19c4bee975f2c8ff098da56ec3676",
+      "span_id": "fbebcf5de764505a",
+      "parent_id": "f8c0f5a4ba3b5c71",
+      "name": "agent.run",
+      "service": "strands",
+      "start_us": 1797260940128000,
+      "duration_us": 1208000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-leo-001",
+      "trace_id": "6ce19c4bee975f2c8ff098da56ec3676",
+      "span_id": "85aa3ac63af6577e",
+      "parent_id": "fbebcf5de764505a",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797260940154000,
+      "duration_us": 468000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 1,
+       "input_tokens": 700,
+       "output_tokens": 60,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-leo-001",
+      "trace_id": "6ce19c4bee975f2c8ff098da56ec3676",
+      "span_id": "f0a2ca7ad1585418",
+      "parent_id": "fbebcf5de764505a",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797260940622000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "get_thread",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-leo-001",
+      "trace_id": "6ce19c4bee975f2c8ff098da56ec3676",
+      "span_id": "d40d3d71c60b5ac9",
+      "parent_id": "fbebcf5de764505a",
+      "name": "mailbox.read",
+      "service": "mailbox",
+      "start_us": 1797260940634000,
+      "duration_us": 55000,
+      "outcome": "ok",
+      "attributes": {
+       "returned_messages": 1,
+       "evidence_bytes": 67,
+       "truncated": false
+      }
+     },
+     {
+      "request_id": "demo-leo-001",
+      "trace_id": "6ce19c4bee975f2c8ff098da56ec3676",
+      "span_id": "de33b4031a785138",
+      "parent_id": "fbebcf5de764505a",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797260940689000,
+      "duration_us": 642000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 2,
+       "input_tokens": 1220,
+       "output_tokens": 290,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-leo-001",
+      "trace_id": "6ce19c4bee975f2c8ff098da56ec3676",
+      "span_id": "a469ff21777659ca",
+      "parent_id": "f8c0f5a4ba3b5c71",
+      "name": "answer.validate",
+      "service": "validator",
+      "start_us": 1797260941336000,
+      "duration_us": 7000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-leo-001",
+      "trace_id": "6ce19c4bee975f2c8ff098da56ec3676",
+      "span_id": "b07f97f152445617",
+      "parent_id": "19aa6129424d5aa4",
+      "name": "response.check",
+      "service": "workspace",
+      "start_us": 1797260941360000,
+      "duration_us": 9000,
+      "outcome": "ok",
+      "attributes": {}
+     }
+    ],
+    "usage": {
+     "model_calls": 2,
+     "tool_calls": 1,
+     "retries": 0,
+     "input_tokens": 1920,
+     "output_tokens": 350,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 0
+    },
+    "estimated_cost_usd": 0.003267,
+    "rates": {
+     "input": 1.1,
+     "output": 3.3,
+     "cache_read": 0.033,
+     "cache_write": 1.375,
+     "as_of": "2026-12-14"
+    },
+    "clock_shift_us": 0,
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   },
+   "isolation": {
+    "request_id": "demo-leo-001-isolation",
+    "parent_request_id": "demo-leo-001",
+    "decision": "deny",
+    "returned_messages": 0
+   },
+   "audit": {
+    "request_id": "demo-leo-001",
+    "mode": "simulated",
+    "policy_version": "2026-12-14.1",
+    "events": [
+     {
+      "event_id": "evt_598e18b9e59a5551",
+      "request_id": "demo-leo-001",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "investigate",
+      "target": "thr_8535e86c8118",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:09:00.116-05:00"
+     },
+     {
+      "event_id": "evt_50120e6a87dc556b",
+      "request_id": "demo-leo-001",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "get_thread",
+      "target": "thr_8535e86c8118",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 1,
+      "at": "2026-12-14T10:09:00.622-05:00"
+     },
+     {
+      "event_id": "evt_2ba5040e7b205b3f",
+      "request_id": "demo-leo-001-isolation",
+      "parent_request_id": "demo-leo-001",
+      "actor": "act_f66e5d037f4a",
+      "operation": "isolation_check",
+      "target": "thr_5f5a8ed8f139",
+      "policy_version": "2026-12-14.1",
+      "decision": "deny",
+      "reason": "owner_mismatch",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:09:30.000-05:00"
+     }
+    ],
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   }
+  },
+  {
+   "investigation": {
+    "request_id": "demo-leo-002",
+    "thread_id": "leo",
+    "question": "What is Leo still waiting on?",
+    "mode": "simulated",
+    "snapshot": "synthetic-v1",
+    "status": "completed",
+    "accepted_at": 1797261000.0,
+    "completed_at": 1797261001.373,
+    "answer": {
+     "state": "action_required",
+     "action": "Send Leo the usage report",
+     "owner": "me",
+     "due_date": "2026-12-17",
+     "evidence_ids": [
+      "leo-01"
+     ],
+     "reason": "Leo is waiting for the usage report."
+    },
+    "error_code": null
+   },
+   "trace": {
+    "request_id": "demo-leo-002",
+    "trace_id": "44c74f1e4236543998d2b85424bd2197",
+    "mode": "simulated",
+    "status": "completed",
+    "spans": [
+     {
+      "request_id": "demo-leo-002",
+      "trace_id": "44c74f1e4236543998d2b85424bd2197",
+      "span_id": "88335635526a5916",
+      "parent_id": null,
+      "name": "workspace.request",
+      "service": "workspace",
+      "start_us": 1797261000000000,
+      "duration_us": 1373000,
+      "outcome": "ok",
+      "attributes": {
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-leo-002",
+      "trace_id": "44c74f1e4236543998d2b85424bd2197",
+      "span_id": "d1aa84ad066a56ba",
+      "parent_id": "88335635526a5916",
+      "name": "agentcore.invoke",
+      "service": "agentcore",
+      "start_us": 1797261000006000,
+      "duration_us": 1354000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-leo-002",
+      "trace_id": "44c74f1e4236543998d2b85424bd2197",
+      "span_id": "d333eaa5c7fc5674",
+      "parent_id": "d1aa84ad066a56ba",
+      "name": "runtime.handle",
+      "service": "agentcore",
+      "start_us": 1797261000094000,
+      "duration_us": 1252000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "runtime_revision": "local",
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-leo-002",
+      "trace_id": "44c74f1e4236543998d2b85424bd2197",
+      "span_id": "545241159c705568",
+      "parent_id": "d333eaa5c7fc5674",
+      "name": "identity.verify",
+      "service": "cognito",
+      "start_us": 1797261000098000,
+      "duration_us": 18000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-leo-002",
+      "trace_id": "44c74f1e4236543998d2b85424bd2197",
+      "span_id": "4a70ffdb74a0597d",
+      "parent_id": "d333eaa5c7fc5674",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797261000116000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-leo-002",
+      "trace_id": "44c74f1e4236543998d2b85424bd2197",
+      "span_id": "0561eaf0334c5548",
+      "parent_id": "d333eaa5c7fc5674",
+      "name": "agent.run",
+      "service": "strands",
+      "start_us": 1797261000128000,
+      "duration_us": 1208000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-leo-002",
+      "trace_id": "44c74f1e4236543998d2b85424bd2197",
+      "span_id": "ce4c6cf92cad5db1",
+      "parent_id": "0561eaf0334c5548",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797261000154000,
+      "duration_us": 468000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 1,
+       "input_tokens": 700,
+       "output_tokens": 60,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-leo-002",
+      "trace_id": "44c74f1e4236543998d2b85424bd2197",
+      "span_id": "9f4a58ee24a95b3c",
+      "parent_id": "0561eaf0334c5548",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797261000622000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "get_thread",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-leo-002",
+      "trace_id": "44c74f1e4236543998d2b85424bd2197",
+      "span_id": "72c9c8c8ff7f5ccf",
+      "parent_id": "0561eaf0334c5548",
+      "name": "mailbox.read",
+      "service": "mailbox",
+      "start_us": 1797261000634000,
+      "duration_us": 55000,
+      "outcome": "ok",
+      "attributes": {
+       "returned_messages": 1,
+       "evidence_bytes": 67,
+       "truncated": false
+      }
+     },
+     {
+      "request_id": "demo-leo-002",
+      "trace_id": "44c74f1e4236543998d2b85424bd2197",
+      "span_id": "d2fc489146ac59ff",
+      "parent_id": "0561eaf0334c5548",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797261000689000,
+      "duration_us": 642000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 2,
+       "input_tokens": 1220,
+       "output_tokens": 290,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-leo-002",
+      "trace_id": "44c74f1e4236543998d2b85424bd2197",
+      "span_id": "fca6f99acca15a5e",
+      "parent_id": "d333eaa5c7fc5674",
+      "name": "answer.validate",
+      "service": "validator",
+      "start_us": 1797261001336000,
+      "duration_us": 7000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-leo-002",
+      "trace_id": "44c74f1e4236543998d2b85424bd2197",
+      "span_id": "d65d878936f1594a",
+      "parent_id": "88335635526a5916",
+      "name": "response.check",
+      "service": "workspace",
+      "start_us": 1797261001360000,
+      "duration_us": 9000,
+      "outcome": "ok",
+      "attributes": {}
+     }
+    ],
+    "usage": {
+     "model_calls": 2,
+     "tool_calls": 1,
+     "retries": 0,
+     "input_tokens": 1920,
+     "output_tokens": 350,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 0
+    },
+    "estimated_cost_usd": 0.003267,
+    "rates": {
+     "input": 1.1,
+     "output": 3.3,
+     "cache_read": 0.033,
+     "cache_write": 1.375,
+     "as_of": "2026-12-14"
+    },
+    "clock_shift_us": 0,
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   },
+   "isolation": {
+    "request_id": "demo-leo-002-isolation",
+    "parent_request_id": "demo-leo-002",
+    "decision": "deny",
+    "returned_messages": 0
+   },
+   "audit": {
+    "request_id": "demo-leo-002",
+    "mode": "simulated",
+    "policy_version": "2026-12-14.1",
+    "events": [
+     {
+      "event_id": "evt_68babaa868a85e31",
+      "request_id": "demo-leo-002",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "investigate",
+      "target": "thr_8535e86c8118",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:10:00.116-05:00"
+     },
+     {
+      "event_id": "evt_b0d1a023b40551ab",
+      "request_id": "demo-leo-002",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "get_thread",
+      "target": "thr_8535e86c8118",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 1,
+      "at": "2026-12-14T10:10:00.622-05:00"
+     },
+     {
+      "event_id": "evt_7618117e86525086",
+      "request_id": "demo-leo-002-isolation",
+      "parent_request_id": "demo-leo-002",
+      "actor": "act_f66e5d037f4a",
+      "operation": "isolation_check",
+      "target": "thr_5f5a8ed8f139",
+      "policy_version": "2026-12-14.1",
+      "decision": "deny",
+      "reason": "owner_mismatch",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:10:30.000-05:00"
+     }
+    ],
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   }
+  },
+  {
+   "investigation": {
+    "request_id": "demo-leo-003",
+    "thread_id": "leo",
+    "question": "Is there a deadline, and did it change?",
+    "mode": "simulated",
+    "snapshot": "synthetic-v1",
+    "status": "completed",
+    "accepted_at": 1797261060.0,
+    "completed_at": 1797261061.373,
+    "answer": {
+     "state": "action_required",
+     "action": "Send Leo the usage report",
+     "owner": "me",
+     "due_date": "2026-12-17",
+     "evidence_ids": [
+      "leo-01"
+     ],
+     "reason": "Leo asked for Thursday. No later message changes it."
+    },
+    "error_code": null
+   },
+   "trace": {
+    "request_id": "demo-leo-003",
+    "trace_id": "afb078643b4253fc940571b55e36425b",
+    "mode": "simulated",
+    "status": "completed",
+    "spans": [
+     {
+      "request_id": "demo-leo-003",
+      "trace_id": "afb078643b4253fc940571b55e36425b",
+      "span_id": "23decd36534e5bcc",
+      "parent_id": null,
+      "name": "workspace.request",
+      "service": "workspace",
+      "start_us": 1797261060000000,
+      "duration_us": 1373000,
+      "outcome": "ok",
+      "attributes": {
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-leo-003",
+      "trace_id": "afb078643b4253fc940571b55e36425b",
+      "span_id": "4d41f36a5e265818",
+      "parent_id": "23decd36534e5bcc",
+      "name": "agentcore.invoke",
+      "service": "agentcore",
+      "start_us": 1797261060006000,
+      "duration_us": 1354000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-leo-003",
+      "trace_id": "afb078643b4253fc940571b55e36425b",
+      "span_id": "37afcfeccf645b7a",
+      "parent_id": "4d41f36a5e265818",
+      "name": "runtime.handle",
+      "service": "agentcore",
+      "start_us": 1797261060094000,
+      "duration_us": 1252000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "runtime_revision": "local",
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-leo-003",
+      "trace_id": "afb078643b4253fc940571b55e36425b",
+      "span_id": "90fc3b58bd4d5f80",
+      "parent_id": "37afcfeccf645b7a",
+      "name": "identity.verify",
+      "service": "cognito",
+      "start_us": 1797261060098000,
+      "duration_us": 18000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-leo-003",
+      "trace_id": "afb078643b4253fc940571b55e36425b",
+      "span_id": "510a5197f143571d",
+      "parent_id": "37afcfeccf645b7a",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797261060116000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-leo-003",
+      "trace_id": "afb078643b4253fc940571b55e36425b",
+      "span_id": "bde612114e005264",
+      "parent_id": "37afcfeccf645b7a",
+      "name": "agent.run",
+      "service": "strands",
+      "start_us": 1797261060128000,
+      "duration_us": 1208000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-leo-003",
+      "trace_id": "afb078643b4253fc940571b55e36425b",
+      "span_id": "562188e452b85397",
+      "parent_id": "bde612114e005264",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797261060154000,
+      "duration_us": 468000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 1,
+       "input_tokens": 700,
+       "output_tokens": 60,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-leo-003",
+      "trace_id": "afb078643b4253fc940571b55e36425b",
+      "span_id": "302b2575488a5895",
+      "parent_id": "bde612114e005264",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797261060622000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "get_thread",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-leo-003",
+      "trace_id": "afb078643b4253fc940571b55e36425b",
+      "span_id": "48b0170d71215997",
+      "parent_id": "bde612114e005264",
+      "name": "mailbox.read",
+      "service": "mailbox",
+      "start_us": 1797261060634000,
+      "duration_us": 55000,
+      "outcome": "ok",
+      "attributes": {
+       "returned_messages": 1,
+       "evidence_bytes": 67,
+       "truncated": false
+      }
+     },
+     {
+      "request_id": "demo-leo-003",
+      "trace_id": "afb078643b4253fc940571b55e36425b",
+      "span_id": "4467621530605eaa",
+      "parent_id": "bde612114e005264",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797261060689000,
+      "duration_us": 642000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 2,
+       "input_tokens": 1220,
+       "output_tokens": 290,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-leo-003",
+      "trace_id": "afb078643b4253fc940571b55e36425b",
+      "span_id": "ebaa7296883c58c6",
+      "parent_id": "37afcfeccf645b7a",
+      "name": "answer.validate",
+      "service": "validator",
+      "start_us": 1797261061336000,
+      "duration_us": 7000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-leo-003",
+      "trace_id": "afb078643b4253fc940571b55e36425b",
+      "span_id": "cb73956f83c45f1c",
+      "parent_id": "23decd36534e5bcc",
+      "name": "response.check",
+      "service": "workspace",
+      "start_us": 1797261061360000,
+      "duration_us": 9000,
+      "outcome": "ok",
+      "attributes": {}
+     }
+    ],
+    "usage": {
+     "model_calls": 2,
+     "tool_calls": 1,
+     "retries": 0,
+     "input_tokens": 1920,
+     "output_tokens": 350,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 0
+    },
+    "estimated_cost_usd": 0.003267,
+    "rates": {
+     "input": 1.1,
+     "output": 3.3,
+     "cache_read": 0.033,
+     "cache_write": 1.375,
+     "as_of": "2026-12-14"
+    },
+    "clock_shift_us": 0,
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   },
+   "isolation": {
+    "request_id": "demo-leo-003-isolation",
+    "parent_request_id": "demo-leo-003",
+    "decision": "deny",
+    "returned_messages": 0
+   },
+   "audit": {
+    "request_id": "demo-leo-003",
+    "mode": "simulated",
+    "policy_version": "2026-12-14.1",
+    "events": [
+     {
+      "event_id": "evt_a91b611715a352c1",
+      "request_id": "demo-leo-003",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "investigate",
+      "target": "thr_8535e86c8118",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:11:00.116-05:00"
+     },
+     {
+      "event_id": "evt_39a4f156c4945c5a",
+      "request_id": "demo-leo-003",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "get_thread",
+      "target": "thr_8535e86c8118",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 1,
+      "at": "2026-12-14T10:11:00.622-05:00"
+     },
+     {
+      "event_id": "evt_90ede144a4735531",
+      "request_id": "demo-leo-003-isolation",
+      "parent_request_id": "demo-leo-003",
+      "actor": "act_f66e5d037f4a",
+      "operation": "isolation_check",
+      "target": "thr_5f5a8ed8f139",
+      "policy_version": "2026-12-14.1",
+      "decision": "deny",
+      "reason": "owner_mismatch",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:11:30.000-05:00"
+     }
+    ],
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   }
+  },
+  {
+   "investigation": {
+    "request_id": "demo-sara-001",
+    "thread_id": "sara",
+    "question": "What do I owe Sara, and when?",
+    "mode": "simulated",
+    "snapshot": "synthetic-v1",
+    "status": "completed",
+    "accepted_at": 1797261120.0,
+    "completed_at": 1797261121.513,
+    "answer": {
+     "state": "action_required",
+     "action": "Send Sara two workshop dates",
+     "owner": "me",
+     "due_date": null,
+     "evidence_ids": [
+      "sara-02"
+     ],
+     "reason": "Sara booked the venue and still needs two dates. No deadline is stated."
+    },
+    "error_code": null
+   },
+   "trace": {
+    "request_id": "demo-sara-001",
+    "trace_id": "836c1c3c1bcd58eb887f4ba4bbb2b7fd",
+    "mode": "simulated",
+    "status": "completed",
+    "spans": [
+     {
+      "request_id": "demo-sara-001",
+      "trace_id": "836c1c3c1bcd58eb887f4ba4bbb2b7fd",
+      "span_id": "529117ec177251cb",
+      "parent_id": null,
+      "name": "workspace.request",
+      "service": "workspace",
+      "start_us": 1797261120000000,
+      "duration_us": 1513000,
+      "outcome": "ok",
+      "attributes": {
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-sara-001",
+      "trace_id": "836c1c3c1bcd58eb887f4ba4bbb2b7fd",
+      "span_id": "b3c9d6867cc75fd9",
+      "parent_id": "529117ec177251cb",
+      "name": "agentcore.invoke",
+      "service": "agentcore",
+      "start_us": 1797261120006000,
+      "duration_us": 1494000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-sara-001",
+      "trace_id": "836c1c3c1bcd58eb887f4ba4bbb2b7fd",
+      "span_id": "ad4ec74ccd67531b",
+      "parent_id": "b3c9d6867cc75fd9",
+      "name": "runtime.handle",
+      "service": "agentcore",
+      "start_us": 1797261120094000,
+      "duration_us": 1392000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "runtime_revision": "local",
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-sara-001",
+      "trace_id": "836c1c3c1bcd58eb887f4ba4bbb2b7fd",
+      "span_id": "1b91728f6c865ae6",
+      "parent_id": "ad4ec74ccd67531b",
+      "name": "identity.verify",
+      "service": "cognito",
+      "start_us": 1797261120098000,
+      "duration_us": 18000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-sara-001",
+      "trace_id": "836c1c3c1bcd58eb887f4ba4bbb2b7fd",
+      "span_id": "a4f547a54df157fe",
+      "parent_id": "ad4ec74ccd67531b",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797261120116000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-sara-001",
+      "trace_id": "836c1c3c1bcd58eb887f4ba4bbb2b7fd",
+      "span_id": "694e09bd4ed75d7f",
+      "parent_id": "ad4ec74ccd67531b",
+      "name": "agent.run",
+      "service": "strands",
+      "start_us": 1797261120128000,
+      "duration_us": 1348000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-sara-001",
+      "trace_id": "836c1c3c1bcd58eb887f4ba4bbb2b7fd",
+      "span_id": "64e278c247b352f1",
+      "parent_id": "694e09bd4ed75d7f",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797261120154000,
+      "duration_us": 516000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 1,
+       "input_tokens": 700,
+       "output_tokens": 60,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-sara-001",
+      "trace_id": "836c1c3c1bcd58eb887f4ba4bbb2b7fd",
+      "span_id": "0ff8d323bc845179",
+      "parent_id": "694e09bd4ed75d7f",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797261120670000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "get_thread",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-sara-001",
+      "trace_id": "836c1c3c1bcd58eb887f4ba4bbb2b7fd",
+      "span_id": "3258c2f8bba553f7",
+      "parent_id": "694e09bd4ed75d7f",
+      "name": "mailbox.read",
+      "service": "mailbox",
+      "start_us": 1797261120682000,
+      "duration_us": 65000,
+      "outcome": "ok",
+      "attributes": {
+       "returned_messages": 2,
+       "evidence_bytes": 102,
+       "truncated": false
+      }
+     },
+     {
+      "request_id": "demo-sara-001",
+      "trace_id": "836c1c3c1bcd58eb887f4ba4bbb2b7fd",
+      "span_id": "dfbe9bdf12b7517d",
+      "parent_id": "694e09bd4ed75d7f",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797261120747000,
+      "duration_us": 724000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 2,
+       "input_tokens": 1540,
+       "output_tokens": 290,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-sara-001",
+      "trace_id": "836c1c3c1bcd58eb887f4ba4bbb2b7fd",
+      "span_id": "48e9db0925af55c4",
+      "parent_id": "ad4ec74ccd67531b",
+      "name": "answer.validate",
+      "service": "validator",
+      "start_us": 1797261121476000,
+      "duration_us": 7000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-sara-001",
+      "trace_id": "836c1c3c1bcd58eb887f4ba4bbb2b7fd",
+      "span_id": "5fb9393e9f525f4c",
+      "parent_id": "529117ec177251cb",
+      "name": "response.check",
+      "service": "workspace",
+      "start_us": 1797261121500000,
+      "duration_us": 9000,
+      "outcome": "ok",
+      "attributes": {}
+     }
+    ],
+    "usage": {
+     "model_calls": 2,
+     "tool_calls": 1,
+     "retries": 0,
+     "input_tokens": 2240,
+     "output_tokens": 350,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 0
+    },
+    "estimated_cost_usd": 0.003619,
+    "rates": {
+     "input": 1.1,
+     "output": 3.3,
+     "cache_read": 0.033,
+     "cache_write": 1.375,
+     "as_of": "2026-12-14"
+    },
+    "clock_shift_us": 0,
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   },
+   "isolation": {
+    "request_id": "demo-sara-001-isolation",
+    "parent_request_id": "demo-sara-001",
+    "decision": "deny",
+    "returned_messages": 0
+   },
+   "audit": {
+    "request_id": "demo-sara-001",
+    "mode": "simulated",
+    "policy_version": "2026-12-14.1",
+    "events": [
+     {
+      "event_id": "evt_6244c0eef5f5552d",
+      "request_id": "demo-sara-001",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "investigate",
+      "target": "thr_3a6d64c24cf8",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:12:00.116-05:00"
+     },
+     {
+      "event_id": "evt_fffdc56e36b258c9",
+      "request_id": "demo-sara-001",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "get_thread",
+      "target": "thr_3a6d64c24cf8",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 2,
+      "at": "2026-12-14T10:12:00.670-05:00"
+     },
+     {
+      "event_id": "evt_2189c667d95c52b4",
+      "request_id": "demo-sara-001-isolation",
+      "parent_request_id": "demo-sara-001",
+      "actor": "act_f66e5d037f4a",
+      "operation": "isolation_check",
+      "target": "thr_5f5a8ed8f139",
+      "policy_version": "2026-12-14.1",
+      "decision": "deny",
+      "reason": "owner_mismatch",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:12:30.000-05:00"
+     }
+    ],
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   }
+  },
+  {
+   "investigation": {
+    "request_id": "demo-sara-002",
+    "thread_id": "sara",
+    "question": "What is Sara still waiting on?",
+    "mode": "simulated",
+    "snapshot": "synthetic-v1",
+    "status": "completed",
+    "accepted_at": 1797261180.0,
+    "completed_at": 1797261181.513,
+    "answer": {
+     "state": "action_required",
+     "action": "Send Sara two workshop dates",
+     "owner": "me",
+     "due_date": null,
+     "evidence_ids": [
+      "sara-02"
+     ],
+     "reason": "The venue is settled. Sara is waiting for two possible dates."
+    },
+    "error_code": null
+   },
+   "trace": {
+    "request_id": "demo-sara-002",
+    "trace_id": "bb4f7a7984e458518a7f64b767ebd728",
+    "mode": "simulated",
+    "status": "completed",
+    "spans": [
+     {
+      "request_id": "demo-sara-002",
+      "trace_id": "bb4f7a7984e458518a7f64b767ebd728",
+      "span_id": "976c0cbe0de15dd8",
+      "parent_id": null,
+      "name": "workspace.request",
+      "service": "workspace",
+      "start_us": 1797261180000000,
+      "duration_us": 1513000,
+      "outcome": "ok",
+      "attributes": {
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-sara-002",
+      "trace_id": "bb4f7a7984e458518a7f64b767ebd728",
+      "span_id": "e3bd78b07f505bcb",
+      "parent_id": "976c0cbe0de15dd8",
+      "name": "agentcore.invoke",
+      "service": "agentcore",
+      "start_us": 1797261180006000,
+      "duration_us": 1494000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-sara-002",
+      "trace_id": "bb4f7a7984e458518a7f64b767ebd728",
+      "span_id": "91166ab7cfd15856",
+      "parent_id": "e3bd78b07f505bcb",
+      "name": "runtime.handle",
+      "service": "agentcore",
+      "start_us": 1797261180094000,
+      "duration_us": 1392000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "runtime_revision": "local",
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-sara-002",
+      "trace_id": "bb4f7a7984e458518a7f64b767ebd728",
+      "span_id": "2efd337af3295995",
+      "parent_id": "91166ab7cfd15856",
+      "name": "identity.verify",
+      "service": "cognito",
+      "start_us": 1797261180098000,
+      "duration_us": 18000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-sara-002",
+      "trace_id": "bb4f7a7984e458518a7f64b767ebd728",
+      "span_id": "982dba5929f65a46",
+      "parent_id": "91166ab7cfd15856",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797261180116000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-sara-002",
+      "trace_id": "bb4f7a7984e458518a7f64b767ebd728",
+      "span_id": "2d7ba0c63e9157e8",
+      "parent_id": "91166ab7cfd15856",
+      "name": "agent.run",
+      "service": "strands",
+      "start_us": 1797261180128000,
+      "duration_us": 1348000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-sara-002",
+      "trace_id": "bb4f7a7984e458518a7f64b767ebd728",
+      "span_id": "a19959d804655ce4",
+      "parent_id": "2d7ba0c63e9157e8",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797261180154000,
+      "duration_us": 516000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 1,
+       "input_tokens": 700,
+       "output_tokens": 60,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-sara-002",
+      "trace_id": "bb4f7a7984e458518a7f64b767ebd728",
+      "span_id": "d6529c1c87765d93",
+      "parent_id": "2d7ba0c63e9157e8",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797261180670000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "get_thread",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-sara-002",
+      "trace_id": "bb4f7a7984e458518a7f64b767ebd728",
+      "span_id": "75e1cc0eaf5457ca",
+      "parent_id": "2d7ba0c63e9157e8",
+      "name": "mailbox.read",
+      "service": "mailbox",
+      "start_us": 1797261180682000,
+      "duration_us": 65000,
+      "outcome": "ok",
+      "attributes": {
+       "returned_messages": 2,
+       "evidence_bytes": 102,
+       "truncated": false
+      }
+     },
+     {
+      "request_id": "demo-sara-002",
+      "trace_id": "bb4f7a7984e458518a7f64b767ebd728",
+      "span_id": "5a68a0516c6a532b",
+      "parent_id": "2d7ba0c63e9157e8",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797261180747000,
+      "duration_us": 724000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 2,
+       "input_tokens": 1540,
+       "output_tokens": 290,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-sara-002",
+      "trace_id": "bb4f7a7984e458518a7f64b767ebd728",
+      "span_id": "c4064597332a5501",
+      "parent_id": "91166ab7cfd15856",
+      "name": "answer.validate",
+      "service": "validator",
+      "start_us": 1797261181476000,
+      "duration_us": 7000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-sara-002",
+      "trace_id": "bb4f7a7984e458518a7f64b767ebd728",
+      "span_id": "7b03ca9aea995c43",
+      "parent_id": "976c0cbe0de15dd8",
+      "name": "response.check",
+      "service": "workspace",
+      "start_us": 1797261181500000,
+      "duration_us": 9000,
+      "outcome": "ok",
+      "attributes": {}
+     }
+    ],
+    "usage": {
+     "model_calls": 2,
+     "tool_calls": 1,
+     "retries": 0,
+     "input_tokens": 2240,
+     "output_tokens": 350,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 0
+    },
+    "estimated_cost_usd": 0.003619,
+    "rates": {
+     "input": 1.1,
+     "output": 3.3,
+     "cache_read": 0.033,
+     "cache_write": 1.375,
+     "as_of": "2026-12-14"
+    },
+    "clock_shift_us": 0,
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   },
+   "isolation": {
+    "request_id": "demo-sara-002-isolation",
+    "parent_request_id": "demo-sara-002",
+    "decision": "deny",
+    "returned_messages": 0
+   },
+   "audit": {
+    "request_id": "demo-sara-002",
+    "mode": "simulated",
+    "policy_version": "2026-12-14.1",
+    "events": [
+     {
+      "event_id": "evt_85cf476ee9605575",
+      "request_id": "demo-sara-002",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "investigate",
+      "target": "thr_3a6d64c24cf8",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:13:00.116-05:00"
+     },
+     {
+      "event_id": "evt_4ab8f761ffc95584",
+      "request_id": "demo-sara-002",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "get_thread",
+      "target": "thr_3a6d64c24cf8",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 2,
+      "at": "2026-12-14T10:13:00.670-05:00"
+     },
+     {
+      "event_id": "evt_ec2db02924a252a8",
+      "request_id": "demo-sara-002-isolation",
+      "parent_request_id": "demo-sara-002",
+      "actor": "act_f66e5d037f4a",
+      "operation": "isolation_check",
+      "target": "thr_5f5a8ed8f139",
+      "policy_version": "2026-12-14.1",
+      "decision": "deny",
+      "reason": "owner_mismatch",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:13:30.000-05:00"
+     }
+    ],
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   }
+  },
+  {
+   "investigation": {
+    "request_id": "demo-sara-003",
+    "thread_id": "sara",
+    "question": "Is there a deadline, and did it change?",
+    "mode": "simulated",
+    "snapshot": "synthetic-v1",
+    "status": "completed",
+    "accepted_at": 1797261240.0,
+    "completed_at": 1797261241.513,
+    "answer": {
+     "state": "action_required",
+     "action": "Send Sara two workshop dates",
+     "owner": "me",
+     "due_date": null,
+     "evidence_ids": [
+      "sara-02"
+     ],
+     "reason": "Sara has not stated a deadline."
+    },
+    "error_code": null
+   },
+   "trace": {
+    "request_id": "demo-sara-003",
+    "trace_id": "77035456e13f5f8e9cbd18d9194da7b0",
+    "mode": "simulated",
+    "status": "completed",
+    "spans": [
+     {
+      "request_id": "demo-sara-003",
+      "trace_id": "77035456e13f5f8e9cbd18d9194da7b0",
+      "span_id": "7663e5c841f5528f",
+      "parent_id": null,
+      "name": "workspace.request",
+      "service": "workspace",
+      "start_us": 1797261240000000,
+      "duration_us": 1513000,
+      "outcome": "ok",
+      "attributes": {
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-sara-003",
+      "trace_id": "77035456e13f5f8e9cbd18d9194da7b0",
+      "span_id": "7d12d21bd3dc5914",
+      "parent_id": "7663e5c841f5528f",
+      "name": "agentcore.invoke",
+      "service": "agentcore",
+      "start_us": 1797261240006000,
+      "duration_us": 1494000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-sara-003",
+      "trace_id": "77035456e13f5f8e9cbd18d9194da7b0",
+      "span_id": "84c6d55e17d65465",
+      "parent_id": "7d12d21bd3dc5914",
+      "name": "runtime.handle",
+      "service": "agentcore",
+      "start_us": 1797261240094000,
+      "duration_us": 1392000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "runtime_revision": "local",
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-sara-003",
+      "trace_id": "77035456e13f5f8e9cbd18d9194da7b0",
+      "span_id": "4819abf1529a5333",
+      "parent_id": "84c6d55e17d65465",
+      "name": "identity.verify",
+      "service": "cognito",
+      "start_us": 1797261240098000,
+      "duration_us": 18000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-sara-003",
+      "trace_id": "77035456e13f5f8e9cbd18d9194da7b0",
+      "span_id": "7216b17a133953ab",
+      "parent_id": "84c6d55e17d65465",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797261240116000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-sara-003",
+      "trace_id": "77035456e13f5f8e9cbd18d9194da7b0",
+      "span_id": "ab32933b11fd506b",
+      "parent_id": "84c6d55e17d65465",
+      "name": "agent.run",
+      "service": "strands",
+      "start_us": 1797261240128000,
+      "duration_us": 1348000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-sara-003",
+      "trace_id": "77035456e13f5f8e9cbd18d9194da7b0",
+      "span_id": "fceac18168595739",
+      "parent_id": "ab32933b11fd506b",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797261240154000,
+      "duration_us": 516000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 1,
+       "input_tokens": 700,
+       "output_tokens": 60,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-sara-003",
+      "trace_id": "77035456e13f5f8e9cbd18d9194da7b0",
+      "span_id": "7a562b6359555e51",
+      "parent_id": "ab32933b11fd506b",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797261240670000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "get_thread",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-sara-003",
+      "trace_id": "77035456e13f5f8e9cbd18d9194da7b0",
+      "span_id": "66f025365cef5a7b",
+      "parent_id": "ab32933b11fd506b",
+      "name": "mailbox.read",
+      "service": "mailbox",
+      "start_us": 1797261240682000,
+      "duration_us": 65000,
+      "outcome": "ok",
+      "attributes": {
+       "returned_messages": 2,
+       "evidence_bytes": 102,
+       "truncated": false
+      }
+     },
+     {
+      "request_id": "demo-sara-003",
+      "trace_id": "77035456e13f5f8e9cbd18d9194da7b0",
+      "span_id": "a7832edc76d35a11",
+      "parent_id": "ab32933b11fd506b",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797261240747000,
+      "duration_us": 724000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 2,
+       "input_tokens": 1540,
+       "output_tokens": 290,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-sara-003",
+      "trace_id": "77035456e13f5f8e9cbd18d9194da7b0",
+      "span_id": "8fb63d20694b5456",
+      "parent_id": "84c6d55e17d65465",
+      "name": "answer.validate",
+      "service": "validator",
+      "start_us": 1797261241476000,
+      "duration_us": 7000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-sara-003",
+      "trace_id": "77035456e13f5f8e9cbd18d9194da7b0",
+      "span_id": "4647daa045f453bb",
+      "parent_id": "7663e5c841f5528f",
+      "name": "response.check",
+      "service": "workspace",
+      "start_us": 1797261241500000,
+      "duration_us": 9000,
+      "outcome": "ok",
+      "attributes": {}
+     }
+    ],
+    "usage": {
+     "model_calls": 2,
+     "tool_calls": 1,
+     "retries": 0,
+     "input_tokens": 2240,
+     "output_tokens": 350,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 0
+    },
+    "estimated_cost_usd": 0.003619,
+    "rates": {
+     "input": 1.1,
+     "output": 3.3,
+     "cache_read": 0.033,
+     "cache_write": 1.375,
+     "as_of": "2026-12-14"
+    },
+    "clock_shift_us": 0,
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   },
+   "isolation": {
+    "request_id": "demo-sara-003-isolation",
+    "parent_request_id": "demo-sara-003",
+    "decision": "deny",
+    "returned_messages": 0
+   },
+   "audit": {
+    "request_id": "demo-sara-003",
+    "mode": "simulated",
+    "policy_version": "2026-12-14.1",
+    "events": [
+     {
+      "event_id": "evt_a275a0948eb753a0",
+      "request_id": "demo-sara-003",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "investigate",
+      "target": "thr_3a6d64c24cf8",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:14:00.116-05:00"
+     },
+     {
+      "event_id": "evt_144c2b95576c51a8",
+      "request_id": "demo-sara-003",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "get_thread",
+      "target": "thr_3a6d64c24cf8",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 2,
+      "at": "2026-12-14T10:14:00.670-05:00"
+     },
+     {
+      "event_id": "evt_4c78ccbfa6415194",
+      "request_id": "demo-sara-003-isolation",
+      "parent_request_id": "demo-sara-003",
+      "actor": "act_f66e5d037f4a",
+      "operation": "isolation_check",
+      "target": "thr_5f5a8ed8f139",
+      "policy_version": "2026-12-14.1",
+      "decision": "deny",
+      "reason": "owner_mismatch",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:14:30.000-05:00"
+     }
+    ],
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   }
+  },
+  {
+   "investigation": {
+    "request_id": "demo-owen-001",
+    "thread_id": "owen",
+    "question": "What do I owe Owen, and when?",
+    "mode": "simulated",
+    "snapshot": "synthetic-v1",
+    "status": "completed",
+    "accepted_at": 1797261300.0,
+    "completed_at": 1797261301.373,
+    "answer": {
+     "state": "resolved",
+     "action": null,
+     "owner": null,
+     "due_date": null,
+     "evidence_ids": [
+      "owen-01"
+     ],
+     "reason": "Owen received the invoice and said no action is needed."
+    },
+    "error_code": null
+   },
+   "trace": {
+    "request_id": "demo-owen-001",
+    "trace_id": "1b5ad79070f7539c90aa9735b191908d",
+    "mode": "simulated",
+    "status": "completed",
+    "spans": [
+     {
+      "request_id": "demo-owen-001",
+      "trace_id": "1b5ad79070f7539c90aa9735b191908d",
+      "span_id": "a23be0c3b31b50d7",
+      "parent_id": null,
+      "name": "workspace.request",
+      "service": "workspace",
+      "start_us": 1797261300000000,
+      "duration_us": 1373000,
+      "outcome": "ok",
+      "attributes": {
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-owen-001",
+      "trace_id": "1b5ad79070f7539c90aa9735b191908d",
+      "span_id": "561abfb264525f2e",
+      "parent_id": "a23be0c3b31b50d7",
+      "name": "agentcore.invoke",
+      "service": "agentcore",
+      "start_us": 1797261300006000,
+      "duration_us": 1354000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-owen-001",
+      "trace_id": "1b5ad79070f7539c90aa9735b191908d",
+      "span_id": "e194fb4e63c15eed",
+      "parent_id": "561abfb264525f2e",
+      "name": "runtime.handle",
+      "service": "agentcore",
+      "start_us": 1797261300094000,
+      "duration_us": 1252000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "runtime_revision": "local",
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-owen-001",
+      "trace_id": "1b5ad79070f7539c90aa9735b191908d",
+      "span_id": "d79ad4f54579534f",
+      "parent_id": "e194fb4e63c15eed",
+      "name": "identity.verify",
+      "service": "cognito",
+      "start_us": 1797261300098000,
+      "duration_us": 18000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-owen-001",
+      "trace_id": "1b5ad79070f7539c90aa9735b191908d",
+      "span_id": "e4dfdeb29d265d4e",
+      "parent_id": "e194fb4e63c15eed",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797261300116000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-owen-001",
+      "trace_id": "1b5ad79070f7539c90aa9735b191908d",
+      "span_id": "68d8a7a289e7519f",
+      "parent_id": "e194fb4e63c15eed",
+      "name": "agent.run",
+      "service": "strands",
+      "start_us": 1797261300128000,
+      "duration_us": 1208000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-owen-001",
+      "trace_id": "1b5ad79070f7539c90aa9735b191908d",
+      "span_id": "c7e39e4719b35741",
+      "parent_id": "68d8a7a289e7519f",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797261300154000,
+      "duration_us": 468000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 1,
+       "input_tokens": 700,
+       "output_tokens": 60,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-owen-001",
+      "trace_id": "1b5ad79070f7539c90aa9735b191908d",
+      "span_id": "88fb51ac467e5384",
+      "parent_id": "68d8a7a289e7519f",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797261300622000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "get_thread",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-owen-001",
+      "trace_id": "1b5ad79070f7539c90aa9735b191908d",
+      "span_id": "fd0d7e8575605686",
+      "parent_id": "68d8a7a289e7519f",
+      "name": "mailbox.read",
+      "service": "mailbox",
+      "start_us": 1797261300634000,
+      "duration_us": 55000,
+      "outcome": "ok",
+      "attributes": {
+       "returned_messages": 1,
+       "evidence_bytes": 46,
+       "truncated": false
+      }
+     },
+     {
+      "request_id": "demo-owen-001",
+      "trace_id": "1b5ad79070f7539c90aa9735b191908d",
+      "span_id": "02f378d4fee45976",
+      "parent_id": "68d8a7a289e7519f",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797261300689000,
+      "duration_us": 642000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 2,
+       "input_tokens": 1220,
+       "output_tokens": 290,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-owen-001",
+      "trace_id": "1b5ad79070f7539c90aa9735b191908d",
+      "span_id": "dc24832a51a45cf9",
+      "parent_id": "e194fb4e63c15eed",
+      "name": "answer.validate",
+      "service": "validator",
+      "start_us": 1797261301336000,
+      "duration_us": 7000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-owen-001",
+      "trace_id": "1b5ad79070f7539c90aa9735b191908d",
+      "span_id": "e99961b2fee554d5",
+      "parent_id": "a23be0c3b31b50d7",
+      "name": "response.check",
+      "service": "workspace",
+      "start_us": 1797261301360000,
+      "duration_us": 9000,
+      "outcome": "ok",
+      "attributes": {}
+     }
+    ],
+    "usage": {
+     "model_calls": 2,
+     "tool_calls": 1,
+     "retries": 0,
+     "input_tokens": 1920,
+     "output_tokens": 350,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 0
+    },
+    "estimated_cost_usd": 0.003267,
+    "rates": {
+     "input": 1.1,
+     "output": 3.3,
+     "cache_read": 0.033,
+     "cache_write": 1.375,
+     "as_of": "2026-12-14"
+    },
+    "clock_shift_us": 0,
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   },
+   "isolation": {
+    "request_id": "demo-owen-001-isolation",
+    "parent_request_id": "demo-owen-001",
+    "decision": "deny",
+    "returned_messages": 0
+   },
+   "audit": {
+    "request_id": "demo-owen-001",
+    "mode": "simulated",
+    "policy_version": "2026-12-14.1",
+    "events": [
+     {
+      "event_id": "evt_3e4d316a76e55fad",
+      "request_id": "demo-owen-001",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "investigate",
+      "target": "thr_b8746e3fc5eb",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:15:00.116-05:00"
+     },
+     {
+      "event_id": "evt_653d08b223a25735",
+      "request_id": "demo-owen-001",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "get_thread",
+      "target": "thr_b8746e3fc5eb",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 1,
+      "at": "2026-12-14T10:15:00.622-05:00"
+     },
+     {
+      "event_id": "evt_ba06425cede75cff",
+      "request_id": "demo-owen-001-isolation",
+      "parent_request_id": "demo-owen-001",
+      "actor": "act_f66e5d037f4a",
+      "operation": "isolation_check",
+      "target": "thr_5f5a8ed8f139",
+      "policy_version": "2026-12-14.1",
+      "decision": "deny",
+      "reason": "owner_mismatch",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:15:30.000-05:00"
+     }
+    ],
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   }
+  },
+  {
+   "investigation": {
+    "request_id": "demo-owen-002",
+    "thread_id": "owen",
+    "question": "What is Owen still waiting on?",
+    "mode": "simulated",
+    "snapshot": "synthetic-v1",
+    "status": "completed",
+    "accepted_at": 1797261360.0,
+    "completed_at": 1797261361.373,
+    "answer": {
+     "state": "resolved",
+     "action": null,
+     "owner": null,
+     "due_date": null,
+     "evidence_ids": [
+      "owen-01"
+     ],
+     "reason": "Owen is not waiting on anything."
+    },
+    "error_code": null
+   },
+   "trace": {
+    "request_id": "demo-owen-002",
+    "trace_id": "cb03faeff82b597280255fb8b2a751a7",
+    "mode": "simulated",
+    "status": "completed",
+    "spans": [
+     {
+      "request_id": "demo-owen-002",
+      "trace_id": "cb03faeff82b597280255fb8b2a751a7",
+      "span_id": "937b548f22725ef4",
+      "parent_id": null,
+      "name": "workspace.request",
+      "service": "workspace",
+      "start_us": 1797261360000000,
+      "duration_us": 1373000,
+      "outcome": "ok",
+      "attributes": {
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-owen-002",
+      "trace_id": "cb03faeff82b597280255fb8b2a751a7",
+      "span_id": "2f67894241f35e85",
+      "parent_id": "937b548f22725ef4",
+      "name": "agentcore.invoke",
+      "service": "agentcore",
+      "start_us": 1797261360006000,
+      "duration_us": 1354000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-owen-002",
+      "trace_id": "cb03faeff82b597280255fb8b2a751a7",
+      "span_id": "12b205fbf9955ee3",
+      "parent_id": "2f67894241f35e85",
+      "name": "runtime.handle",
+      "service": "agentcore",
+      "start_us": 1797261360094000,
+      "duration_us": 1252000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "runtime_revision": "local",
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-owen-002",
+      "trace_id": "cb03faeff82b597280255fb8b2a751a7",
+      "span_id": "e93c0e8a56c25049",
+      "parent_id": "12b205fbf9955ee3",
+      "name": "identity.verify",
+      "service": "cognito",
+      "start_us": 1797261360098000,
+      "duration_us": 18000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-owen-002",
+      "trace_id": "cb03faeff82b597280255fb8b2a751a7",
+      "span_id": "555f52ee6c3b56ad",
+      "parent_id": "12b205fbf9955ee3",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797261360116000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-owen-002",
+      "trace_id": "cb03faeff82b597280255fb8b2a751a7",
+      "span_id": "5f045ae7eb645437",
+      "parent_id": "12b205fbf9955ee3",
+      "name": "agent.run",
+      "service": "strands",
+      "start_us": 1797261360128000,
+      "duration_us": 1208000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-owen-002",
+      "trace_id": "cb03faeff82b597280255fb8b2a751a7",
+      "span_id": "11c44ebaf9ee5e0f",
+      "parent_id": "5f045ae7eb645437",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797261360154000,
+      "duration_us": 468000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 1,
+       "input_tokens": 700,
+       "output_tokens": 60,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-owen-002",
+      "trace_id": "cb03faeff82b597280255fb8b2a751a7",
+      "span_id": "c9dd7aa0f6ec5e4f",
+      "parent_id": "5f045ae7eb645437",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797261360622000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "get_thread",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-owen-002",
+      "trace_id": "cb03faeff82b597280255fb8b2a751a7",
+      "span_id": "e6b92b4da0265db1",
+      "parent_id": "5f045ae7eb645437",
+      "name": "mailbox.read",
+      "service": "mailbox",
+      "start_us": 1797261360634000,
+      "duration_us": 55000,
+      "outcome": "ok",
+      "attributes": {
+       "returned_messages": 1,
+       "evidence_bytes": 46,
+       "truncated": false
+      }
+     },
+     {
+      "request_id": "demo-owen-002",
+      "trace_id": "cb03faeff82b597280255fb8b2a751a7",
+      "span_id": "2044a701ee6e5cef",
+      "parent_id": "5f045ae7eb645437",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797261360689000,
+      "duration_us": 642000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 2,
+       "input_tokens": 1220,
+       "output_tokens": 290,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-owen-002",
+      "trace_id": "cb03faeff82b597280255fb8b2a751a7",
+      "span_id": "eb5e1451be2a5275",
+      "parent_id": "12b205fbf9955ee3",
+      "name": "answer.validate",
+      "service": "validator",
+      "start_us": 1797261361336000,
+      "duration_us": 7000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-owen-002",
+      "trace_id": "cb03faeff82b597280255fb8b2a751a7",
+      "span_id": "16d37bedc49c590a",
+      "parent_id": "937b548f22725ef4",
+      "name": "response.check",
+      "service": "workspace",
+      "start_us": 1797261361360000,
+      "duration_us": 9000,
+      "outcome": "ok",
+      "attributes": {}
+     }
+    ],
+    "usage": {
+     "model_calls": 2,
+     "tool_calls": 1,
+     "retries": 0,
+     "input_tokens": 1920,
+     "output_tokens": 350,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 0
+    },
+    "estimated_cost_usd": 0.003267,
+    "rates": {
+     "input": 1.1,
+     "output": 3.3,
+     "cache_read": 0.033,
+     "cache_write": 1.375,
+     "as_of": "2026-12-14"
+    },
+    "clock_shift_us": 0,
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   },
+   "isolation": {
+    "request_id": "demo-owen-002-isolation",
+    "parent_request_id": "demo-owen-002",
+    "decision": "deny",
+    "returned_messages": 0
+   },
+   "audit": {
+    "request_id": "demo-owen-002",
+    "mode": "simulated",
+    "policy_version": "2026-12-14.1",
+    "events": [
+     {
+      "event_id": "evt_878adaca5e6f5648",
+      "request_id": "demo-owen-002",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "investigate",
+      "target": "thr_b8746e3fc5eb",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:16:00.116-05:00"
+     },
+     {
+      "event_id": "evt_d4153ef7f7ea5ce0",
+      "request_id": "demo-owen-002",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "get_thread",
+      "target": "thr_b8746e3fc5eb",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 1,
+      "at": "2026-12-14T10:16:00.622-05:00"
+     },
+     {
+      "event_id": "evt_d355c1763f785d40",
+      "request_id": "demo-owen-002-isolation",
+      "parent_request_id": "demo-owen-002",
+      "actor": "act_f66e5d037f4a",
+      "operation": "isolation_check",
+      "target": "thr_5f5a8ed8f139",
+      "policy_version": "2026-12-14.1",
+      "decision": "deny",
+      "reason": "owner_mismatch",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:16:30.000-05:00"
+     }
+    ],
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   }
+  },
+  {
+   "investigation": {
+    "request_id": "demo-owen-003",
+    "thread_id": "owen",
+    "question": "Is there a deadline, and did it change?",
+    "mode": "simulated",
+    "snapshot": "synthetic-v1",
+    "status": "completed",
+    "accepted_at": 1797261420.0,
+    "completed_at": 1797261421.373,
+    "answer": {
+     "state": "resolved",
+     "action": null,
+     "owner": null,
+     "due_date": null,
+     "evidence_ids": [
+      "owen-01"
+     ],
+     "reason": "There is no deadline. Owen closed the thread."
+    },
+    "error_code": null
+   },
+   "trace": {
+    "request_id": "demo-owen-003",
+    "trace_id": "dc2e8395ad8f5b6b972df3f67a21c410",
+    "mode": "simulated",
+    "status": "completed",
+    "spans": [
+     {
+      "request_id": "demo-owen-003",
+      "trace_id": "dc2e8395ad8f5b6b972df3f67a21c410",
+      "span_id": "babdddeca3c15592",
+      "parent_id": null,
+      "name": "workspace.request",
+      "service": "workspace",
+      "start_us": 1797261420000000,
+      "duration_us": 1373000,
+      "outcome": "ok",
+      "attributes": {
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-owen-003",
+      "trace_id": "dc2e8395ad8f5b6b972df3f67a21c410",
+      "span_id": "008c8a91fe60551b",
+      "parent_id": "babdddeca3c15592",
+      "name": "agentcore.invoke",
+      "service": "agentcore",
+      "start_us": 1797261420006000,
+      "duration_us": 1354000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-owen-003",
+      "trace_id": "dc2e8395ad8f5b6b972df3f67a21c410",
+      "span_id": "defdeb5fcb9d55ee",
+      "parent_id": "008c8a91fe60551b",
+      "name": "runtime.handle",
+      "service": "agentcore",
+      "start_us": 1797261420094000,
+      "duration_us": 1252000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "runtime_revision": "local",
+       "status": "completed",
+       "error_code": ""
+      }
+     },
+     {
+      "request_id": "demo-owen-003",
+      "trace_id": "dc2e8395ad8f5b6b972df3f67a21c410",
+      "span_id": "68abb2874faa5b09",
+      "parent_id": "defdeb5fcb9d55ee",
+      "name": "identity.verify",
+      "service": "cognito",
+      "start_us": 1797261420098000,
+      "duration_us": 18000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-owen-003",
+      "trace_id": "dc2e8395ad8f5b6b972df3f67a21c410",
+      "span_id": "b493c93e87145406",
+      "parent_id": "defdeb5fcb9d55ee",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797261420116000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "investigate",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-owen-003",
+      "trace_id": "dc2e8395ad8f5b6b972df3f67a21c410",
+      "span_id": "8caa16e7a53156d7",
+      "parent_id": "defdeb5fcb9d55ee",
+      "name": "agent.run",
+      "service": "strands",
+      "start_us": 1797261420128000,
+      "duration_us": 1208000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-owen-003",
+      "trace_id": "dc2e8395ad8f5b6b972df3f67a21c410",
+      "span_id": "bf45423c36cf5194",
+      "parent_id": "8caa16e7a53156d7",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797261420154000,
+      "duration_us": 468000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 1,
+       "input_tokens": 700,
+       "output_tokens": 60,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-owen-003",
+      "trace_id": "dc2e8395ad8f5b6b972df3f67a21c410",
+      "span_id": "7288dba5ea2a5dbf",
+      "parent_id": "8caa16e7a53156d7",
+      "name": "policy.check",
+      "service": "policy",
+      "start_us": 1797261420622000,
+      "duration_us": 12000,
+      "outcome": "ok",
+      "attributes": {
+       "operation": "get_thread",
+       "decision": "allow",
+       "reason": "owner_verified",
+       "policy_version": "2026-12-14.1"
+      }
+     },
+     {
+      "request_id": "demo-owen-003",
+      "trace_id": "dc2e8395ad8f5b6b972df3f67a21c410",
+      "span_id": "8f1e622a2e2859c1",
+      "parent_id": "8caa16e7a53156d7",
+      "name": "mailbox.read",
+      "service": "mailbox",
+      "start_us": 1797261420634000,
+      "duration_us": 55000,
+      "outcome": "ok",
+      "attributes": {
+       "returned_messages": 1,
+       "evidence_bytes": 46,
+       "truncated": false
+      }
+     },
+     {
+      "request_id": "demo-owen-003",
+      "trace_id": "dc2e8395ad8f5b6b972df3f67a21c410",
+      "span_id": "c24ceff54fca5845",
+      "parent_id": "8caa16e7a53156d7",
+      "name": "model.call",
+      "service": "bedrock",
+      "start_us": 1797261420689000,
+      "duration_us": 642000,
+      "outcome": "ok",
+      "attributes": {
+       "model_id": "simulated",
+       "attempt": 2,
+       "input_tokens": 1220,
+       "output_tokens": 290,
+       "cache_read_tokens": 0,
+       "cache_write_tokens": 0,
+       "stop_reason": "tool_use"
+      }
+     },
+     {
+      "request_id": "demo-owen-003",
+      "trace_id": "dc2e8395ad8f5b6b972df3f67a21c410",
+      "span_id": "c497ef164c185223",
+      "parent_id": "defdeb5fcb9d55ee",
+      "name": "answer.validate",
+      "service": "validator",
+      "start_us": 1797261421336000,
+      "duration_us": 7000,
+      "outcome": "ok",
+      "attributes": {}
+     },
+     {
+      "request_id": "demo-owen-003",
+      "trace_id": "dc2e8395ad8f5b6b972df3f67a21c410",
+      "span_id": "bd7cf53c11af52ff",
+      "parent_id": "babdddeca3c15592",
+      "name": "response.check",
+      "service": "workspace",
+      "start_us": 1797261421360000,
+      "duration_us": 9000,
+      "outcome": "ok",
+      "attributes": {}
+     }
+    ],
+    "usage": {
+     "model_calls": 2,
+     "tool_calls": 1,
+     "retries": 0,
+     "input_tokens": 1920,
+     "output_tokens": 350,
+     "cache_read_tokens": 0,
+     "cache_write_tokens": 0
+    },
+    "estimated_cost_usd": 0.003267,
+    "rates": {
+     "input": 1.1,
+     "output": 3.3,
+     "cache_read": 0.033,
+     "cache_write": 1.375,
+     "as_of": "2026-12-14"
+    },
+    "clock_shift_us": 0,
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   },
+   "isolation": {
+    "request_id": "demo-owen-003-isolation",
+    "parent_request_id": "demo-owen-003",
+    "decision": "deny",
+    "returned_messages": 0
+   },
+   "audit": {
+    "request_id": "demo-owen-003",
+    "mode": "simulated",
+    "policy_version": "2026-12-14.1",
+    "events": [
+     {
+      "event_id": "evt_6ca8773b14615ef8",
+      "request_id": "demo-owen-003",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "investigate",
+      "target": "thr_b8746e3fc5eb",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:17:00.116-05:00"
+     },
+     {
+      "event_id": "evt_4323d9e9cf2359db",
+      "request_id": "demo-owen-003",
+      "parent_request_id": null,
+      "actor": "act_f66e5d037f4a",
+      "operation": "get_thread",
+      "target": "thr_b8746e3fc5eb",
+      "policy_version": "2026-12-14.1",
+      "decision": "allow",
+      "reason": "owner_verified",
+      "returned_messages": 1,
+      "at": "2026-12-14T10:17:00.622-05:00"
+     },
+     {
+      "event_id": "evt_1d5bd35c1fce5af0",
+      "request_id": "demo-owen-003-isolation",
+      "parent_request_id": "demo-owen-003",
+      "actor": "act_f66e5d037f4a",
+      "operation": "isolation_check",
+      "target": "thr_5f5a8ed8f139",
+      "policy_version": "2026-12-14.1",
+      "decision": "deny",
+      "reason": "owner_mismatch",
+      "returned_messages": 0,
+      "at": "2026-12-14T10:17:30.000-05:00"
+     }
+    ],
+    "cloudwatch": {
+     "state": "not_applicable",
+     "expected": 0,
+     "matched": 0
+    }
+   }
+  }
+ ]
+}
