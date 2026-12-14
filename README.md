@@ -12,7 +12,7 @@ mail and people are invented.
 | --- | --- |
 | Replay, no credentials | Working. Tested in a browser from phone to desktop. |
 | Local app and ARM64 container, scripted model | Working. Tested offline. |
-| Live on AWS | Built, **not deployed yet**. No real Ergo call has been made. |
+| Live on AWS | Deployed and tested on December 14, 2026, from sign-in to audit trail. Teardown not run yet. |
 
 ## Quick start
 
@@ -28,8 +28,9 @@ make demo        # http://localhost:4173
 3. Open **Observability**. The slowest step is named, with the token counts behind the cost.
 4. Open **Governance** and try a cross-mailbox read. It is denied, returns nothing and is recorded.
 
-The replay is marked **Simulated**. Its steps and access decisions came from running this code. The
-model's words, timings and token counts were written by hand, so they say nothing about real speed.
+Maya's first question plays a **Recorded** AWS run with real Ergo output, timings and tokens. The other
+answers are marked **Simulated**. Their steps came from running this code, but the model's words,
+timings and token counts were written by hand.
 
 To run the API and agent locally with a scripted model, install [uv](https://docs.astral.sh/uv/) and
 use `make dev` (http://localhost:8000). Run `make` to list every command.
@@ -38,7 +39,7 @@ use `make dev` (http://localhost:8000). Run `make` to list every command.
 
 | | |
 | --- | --- |
-| ![Request journey with twelve steps, paused at the tool policy check](docs/images/architecture.png) | ![Trace waterfall for the same request, with the second Ergo call as the slowest step](docs/images/observability.png) |
+| ![Request journey with twelve recorded steps, ending on the answer](docs/images/architecture.png) | ![Trace waterfall for the same request, with the second Ergo call as the slowest step](docs/images/observability.png) |
 | **Architecture** plays the recorded steps. Each one shows its code, AWS service and duration. | **Observability** shows the same steps as a waterfall, with tokens, retries and estimated cost. |
 
 ![Audit trail for the same request, ending in a denied cross-mailbox read](docs/images/governance.png)
@@ -88,7 +89,8 @@ answer:
 | Browser tests | 18 pass at 390, 768 and 1440 px, with axe accessibility checks |
 | Container | Non-root ARM64 image passes 6 contract checks |
 | Sabotaged guards | 12 of 12 caught by the tests |
-| Ergo accuracy, AWS latency, cloud concurrency | Not measured yet |
+| Ergo on 30 labelled threads | 27 match on state, owner, date and evidence |
+| 48 AWS runs at 1, 5 and 10 at once | 46 complete, 2 throttled, 0 evidence leaks. Median 5 to 7 s. |
 
 Details and commands are in [docs/verification.md](docs/verification.md).
 
@@ -101,11 +103,11 @@ testing and $0 after `make destroy`.
 ## Limitations
 
 - Mail is a fixed synthetic snapshot. There is no Gmail or Outlook connection.
-- The checks prove a citation is real, not that the model read it correctly. `make evaluate` measures
-  that against the 30 labelled threads once AWS is connected.
+- The checks prove a citation is real, not that the model read it correctly. Ergo got 3 of 30 threads
+  wrong, and the prompt was adjusted on those same threads, so expect lower accuracy on new mail.
+- On this new AWS account, Bedrock refused about a quarter of model calls. The agent retries within its
+  limits, then shows the run as throttled.
 - Spans go to a project log group, not X-Ray, because X-Ray's setup changes the whole account.
 - The audit trail covers the agent's reads. Opening your own inbox in the app is access-checked but
   not audited.
 - Sign-in sessions live in memory, so restarting the local API signs you out.
-
-Next: deploy, score Ergo on the labelled threads and add a recorded live run beside the simulated one.
