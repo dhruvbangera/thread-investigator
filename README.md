@@ -84,7 +84,7 @@ answer:
 
 | Check | Result |
 | --- | --- |
-| Python tests | 143 pass, including 30 labelled threads run through the agent loop with a scripted model |
+| Python tests | 145 pass, including 30 labelled threads run through the agent loop with a scripted model |
 | Browser tests | 18 pass at 390, 768 and 1440 px, with axe accessibility checks |
 | Container | Non-root ARM64 image passes 6 contract checks |
 | Sabotaged guards | 12 of 12 caught by the tests |

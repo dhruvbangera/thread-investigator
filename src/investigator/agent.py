@@ -28,7 +28,8 @@ SYSTEM_PROMPT = """\
 You answer one question about what the mailbox owner owes someone, using only email evidence.
 
 Method
-- Read the thread with get_thread before answering. Cite only message IDs that a tool returned.
+- Open the thread named in the request with get_thread first. You already have its ID, so there is
+  no need to search for it. Cite only message IDs that a tool returned.
 - The mailbox owner is "me". Everyone else is the counterparty.
 - Take the most recent explicit statement when messages conflict. A later deadline replaces an
   earlier one.
@@ -88,15 +89,15 @@ class CallMeter(HookProvider):
             return
         self._last_failed = event.stop_response is None
         if event.stop_response is None:
-            self.unreported += 1
             throttled = isinstance(event.exception, ModelThrottledException)
+            self.unreported += not throttled  # A throttled request was refused, so it used nothing.
             span.set_attributes(
                 {"outcome": "error", "error_code": "throttled" if throttled else "model_error"}
             )
         else:
             metadata: Any = event.stop_response.message.get("metadata") or {}
             usage = metadata.get("usage") or {}
-            if not usage.get("inputTokens"):
+            if usage.get("inputTokens") is None:  # Zero is real when the whole prompt is cached.
                 self.unreported += 1
             else:
                 counts = {

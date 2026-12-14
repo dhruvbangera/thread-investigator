@@ -1,6 +1,7 @@
 import asyncio
 import json
 import uuid
+from types import SimpleNamespace
 
 import pytest
 from conftest import MARKER
@@ -8,10 +9,12 @@ from strands.types.exceptions import ModelThrottledException
 
 from devkit.issuer import LocalIssuer
 from devkit.model import ScriptedModel
-from investigator.budget import Limits
+from investigator.agent import CallMeter
+from investigator.budget import Budget, Limits
 from investigator.contracts import InvokeRequest
 from investigator.handler import Runtime
 from investigator.identity import InvalidToken
+from investigator.telemetry import RequestTrace
 
 ISSUER = LocalIssuer()
 READ = {"tool": "get_thread", "input": {"thread_id": "maya"}}
@@ -139,15 +142,22 @@ def test_tool_cap_stops_the_run(store):
     assert model.calls == 2
 
 
-def test_throttle_retries_once_and_usage_becomes_unknown(store):
+def test_throttle_retries_once_and_uses_no_tokens(store):
     result, model = run(store, [ModelThrottledException("slow down"), READ, final()])
     assert result.status == "completed"
     assert (model.calls, result.usage.retries) == (3, 1)
-    assert result.usage.input_tokens is None
+    calls = [s for s in result.spans if s.name == "model.call"]
+    assert result.usage.input_tokens == sum(s.attributes["input_tokens"] for s in calls[1:]) > 0
     first = next(s for s in result.spans if s.name == "model.call")
     assert first.attributes["error_code"] == "throttled"
     # The backoff is a wait between calls. It is not model time.
     assert first.duration_us < 500_000
+
+
+def test_usage_is_unknown_after_an_unexplained_provider_error(store):
+    result, _ = run(store, [READ, RuntimeError("connection reset")])
+    assert (result.status, result.error_code) == ("failed", "model_error")
+    assert result.usage.input_tokens is None
 
 
 def test_persistent_throttle_fails_visibly(store):
@@ -253,3 +263,13 @@ def test_concurrent_users_never_share_evidence(store):
         assert result.answer.evidence_ids == [["maya-01"], ["river-01"]][i % 2]
         assert {s.request_id for s in result.spans} == {result.request_id}
         assert len({s.trace_id for s in result.spans}) == 1
+
+
+def test_fully_cached_prompt_still_reports_usage():
+    budget = Budget(Limits())
+    meter = CallMeter(budget, RequestTrace("r", "a" * 32, "b" * 16), "ergo")
+    usage = {"inputTokens": 0, "outputTokens": 9, "cacheReadInputTokens": 1031}
+    stop = SimpleNamespace(message={"metadata": {"usage": usage}}, stop_reason="tool_use")
+    meter._before(None)
+    meter._after(SimpleNamespace(stop_response=stop, exception=None))
+    assert (meter.usage().input_tokens, meter.usage().cache_read_tokens) == (0, 1031)
