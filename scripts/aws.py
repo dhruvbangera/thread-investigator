@@ -212,6 +212,7 @@ def record(found: dict[str, str], image: str, revision: str) -> None:
         "at": datetime.now(UTC).isoformat(timespec="seconds"),
         "revision": revision,
         "image": image,
+        "runtime_id": found["RuntimeArn"].split("/")[-1],
         "runtime_version": found["RuntimeVersion"],
     }
     with HISTORY.open("a") as file:
@@ -274,17 +275,26 @@ def rollback(options: argparse.Namespace) -> None:
     say("Next: make smoke-live")
 
 
-def service_log_groups(session: boto3.Session) -> list[str]:
-    prefix = f"/aws/bedrock-agentcore/runtimes/{PROJECT.replace('-', '_')}-"
+def runtime_ids(cfn: Any) -> set[str]:
+    """Runtimes this project created, from the stack and from earlier deployments."""
+    entries = [json.loads(x) for x in HISTORY.read_text().splitlines()] if HISTORY.exists() else []
+    arn = outputs(cfn).get("RuntimeArn")
+    return {e["runtime_id"] for e in entries} | ({arn.split("/")[-1]} if arn else set())
+
+
+def service_log_groups(session: boto3.Session, runtimes: set[str]) -> list[str]:
+    """AgentCore creates these outside the stack. A similar name alone is not proof of ownership."""
+    prefix = "/aws/bedrock-agentcore/runtimes/"
     pages = session.client("logs").get_paginator("describe_log_groups")
     return [
         g["logGroupName"]
         for page in pages.paginate(logGroupNamePrefix=prefix)
         for g in page["logGroups"]
+        if any(g["logGroupName"].startswith(f"{prefix}{r}-") for r in runtimes)
     ]
 
 
-def list_resources(session: boto3.Session) -> int:
+def list_resources(session: boto3.Session, runtimes: set[str]) -> int:
     cfn = session.client("cloudformation")
     count = 0
     if stack(cfn):
@@ -294,12 +304,17 @@ def list_resources(session: boto3.Session) -> int:
                     f"  {item['ResourceType']:<40} {item['LogicalResourceId']:<18} "
                     f"{item['ResourceStatus']}"
                 )
-                count += 1
-        images = session.client("ecr").describe_images(repositoryName=PROJECT)["imageDetails"]
+        count += 1
+        try:
+            images = session.client("ecr").describe_images(repositoryName=PROJECT)["imageDetails"]
+        except ClientError as error:  # A rolled-back stack has no repository.
+            if error.response["Error"]["Code"] != "RepositoryNotFoundException":
+                raise
+            images = []
         for image in images:
             size = image["imageSizeInBytes"] / 1e6
             say(f"  {'ECR image':<40} {', '.join(image.get('imageTags', []))} {size:.0f} MB")
-    for group in service_log_groups(session):
+    for group in service_log_groups(session, runtimes):
         say(f"  {'Service log group (outside the stack)':<40} {group}")
         count += 1
     return count
@@ -308,26 +323,27 @@ def list_resources(session: boto3.Session) -> int:
 def inventory(_: argparse.Namespace) -> None:
     session = connect()
     say(f"Region            {REGION}\n")
-    if not list_resources(session):
+    if not list_resources(session, runtime_ids(session.client("cloudformation"))):
         say("No project resources found.")
 
 
 def destroy(options: argparse.Namespace) -> None:
     session = connect()
+    cfn = session.client("cloudformation")
+    runtimes = runtime_ids(cfn)  # Read before the stack and its outputs are gone.
     say(f"\nResources that will be deleted in {REGION}:")
-    if not list_resources(session):
+    if not list_resources(session, runtimes):
         sys.exit("No project resources found. Nothing to delete.")
     confirm("This permanently deletes everything listed above.", options.confirm)
-    cfn = session.client("cloudformation")
     if stack(cfn):
         cfn.delete_stack(StackName=STACK)
         cfn.get_waiter("stack_delete_complete").wait(
             StackName=STACK, WaiterConfig={"Delay": 10, "MaxAttempts": 120}
         )
-    for group in service_log_groups(session):
+    for group in service_log_groups(session, runtimes):
         session.client("logs").delete_log_group(logGroupName=group)
     time.sleep(3)
-    if list_resources(session):
+    if list_resources(session, runtimes):
         sys.exit("Some resources remain. See the list above.")
     for path in (SETTINGS, USERS):
         path.unlink(missing_ok=True)

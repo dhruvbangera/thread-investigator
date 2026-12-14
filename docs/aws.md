@@ -77,7 +77,7 @@ make destroy     # type the project name to confirm
 ```
 
 This deletes the stack, its images, users and logs, plus the service log group AgentCore creates
-outside the stack. It then lists what remains and fails if anything does. The expected cost
+outside the stack. Log groups are matched by this project's runtime IDs, never by name alone. It then lists what remains and fails if anything does. The expected cost
 afterwards is $0. Billing data can lag by a day, so check it the next day.
 
 ## Troubleshooting

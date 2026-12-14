@@ -67,8 +67,8 @@ answer:
 
 - **The model never chooses whose mail it reads.** The mailbox comes from signed Cognito groups.
   Code checks it on every read, and each investigation is limited to one thread.
-- **No audit record, no mail.** The policy writes its decision before content is returned. If that
-  write fails, the run stops.
+- **No audit record, no mail for the agent.** The policy writes its decision before content is
+  returned. If that write fails, the run stops.
 - **Answers must cite what was read.** Code rejects a citation the agent never opened, or a deadline
   with no dated source. The agent gets one chance to correct it.
 - **Telemetry can't carry content.** Spans pass through an allowlist of fields, so prompts, messages
@@ -84,7 +84,7 @@ answer:
 
 | Check | Result |
 | --- | --- |
-| Python tests | 133 pass, including 30 labelled threads run through the agent loop with a scripted model |
+| Python tests | 136 pass, including 30 labelled threads run through the agent loop with a scripted model |
 | Browser tests | 18 pass at 390, 768 and 1440 px, with axe accessibility checks |
 | Container | Non-root ARM64 image passes 6 contract checks |
 | Sabotaged guards | 12 of 12 caught by the tests |
@@ -104,6 +104,8 @@ testing and $0 after `make destroy`.
 - The checks prove a citation is real, not that the model read it correctly. `make evaluate` measures
   that against the 30 labelled threads once AWS is connected.
 - Spans go to a project log group, not X-Ray, because X-Ray's setup changes the whole account.
+- The audit trail covers the agent's reads. Opening your own inbox in the app is access-checked but
+  not audited.
 - Sign-in sessions live in memory, so restarting the local API signs you out.
 
 Next: deploy, score Ergo on the labelled threads and add a recorded live run beside the simulated one.

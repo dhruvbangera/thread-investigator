@@ -76,6 +76,8 @@ def main() -> None:
     path = ROOT / ".local/evaluation.json"
     path.parent.mkdir(exist_ok=True)
     path.write_text(json.dumps({"model": MODEL_ID, "cost_usd": spent, "rows": rows}, indent=2))
+    if right < len(cases):
+        sys.exit("Not every case ran and matched.")
 
 
 if __name__ == "__main__":
