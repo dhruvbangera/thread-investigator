@@ -11,7 +11,7 @@ LOCK = json.loads((ROOT / "evals/LOCK.json").read_text())
 def test_locked_evaluation_files_are_unchanged():
     changed = [
         name
-        for name, digest in LOCK["evaluation"].items()
+        for name, digest in (LOCK["evaluation"] | LOCK["harness"]).items()
         if hashlib.sha256((ROOT / name).read_bytes()).hexdigest() != digest
     ]
     assert changed == []

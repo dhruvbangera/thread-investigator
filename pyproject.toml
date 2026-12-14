@@ -34,6 +34,7 @@ packages = ["src/investigator", "src/api", "src/devkit"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["evals"]
 addopts = "-q"
 
 [tool.ruff]
