@@ -1,0 +1,140 @@
+{
+  "version": "synthetic-v1",
+  "timezone": "America/Indiana/Indianapolis",
+  "as_of": "2026-12-14T10:00:00-05:00",
+  "threads": [
+    {
+      "thread_id": "maya",
+      "mailbox": "A",
+      "subject": "Revised pricing sheet",
+      "messages": [
+        {
+          "id": "maya-01",
+          "sender": "Maya Chen",
+          "role": "counterparty",
+          "sent_at": "2026-12-14T08:12:00-05:00",
+          "text": "Could you send the proposal and revised pricing sheet by Friday?"
+        },
+        {
+          "id": "maya-02",
+          "sender": "Maya Chen",
+          "role": "counterparty",
+          "sent_at": "2026-12-14T09:16:00-05:00",
+          "text": "Thanks for sending the proposal. I still need the revised pricing sheet."
+        },
+        {
+          "id": "maya-03",
+          "sender": "Maya Chen",
+          "role": "counterparty",
+          "sent_at": "2026-12-14T09:42:00-05:00",
+          "text": "Our review moved up. Could you get that sheet to me by Tuesday instead?"
+        }
+      ]
+    },
+    {
+      "thread_id": "alex",
+      "mailbox": "A",
+      "subject": "Design handoff",
+      "messages": [
+        {
+          "id": "alex-01",
+          "sender": "Alex Rivera",
+          "role": "counterparty",
+          "sent_at": "2026-12-13T16:16:00-05:00",
+          "text": "Can you share the final mockups?"
+        },
+        {
+          "id": "alex-02",
+          "sender": "Alex Rivera",
+          "role": "counterparty",
+          "sent_at": "2026-12-14T08:31:00-05:00",
+          "text": "Found the link you sent yesterday. We’re all set."
+        }
+      ]
+    },
+    {
+      "thread_id": "nina",
+      "mailbox": "A",
+      "subject": "Launch checklist",
+      "messages": [
+        {
+          "id": "nina-01",
+          "sender": "Nina Patel",
+          "role": "counterparty",
+          "sent_at": "2026-12-11T16:05:00-05:00",
+          "text": "Can someone take over the launch checklist?"
+        },
+        {
+          "id": "nina-02",
+          "sender": "Nina Patel",
+          "role": "counterparty",
+          "sent_at": "2026-12-13T18:30:00-05:00",
+          "text": "Has anyone picked this up yet?"
+        }
+      ]
+    },
+    {
+      "thread_id": "leo",
+      "mailbox": "A",
+      "subject": "Quarterly review",
+      "messages": [
+        {
+          "id": "leo-01",
+          "sender": "Leo Brooks",
+          "role": "counterparty",
+          "sent_at": "2026-12-13T14:15:00-05:00",
+          "text": "Please share the usage report by Thursday for our quarterly review."
+        }
+      ]
+    },
+    {
+      "thread_id": "sara",
+      "mailbox": "A",
+      "subject": "Workshop dates",
+      "messages": [
+        {
+          "id": "sara-01",
+          "sender": "Sara Kim",
+          "role": "counterparty",
+          "sent_at": "2026-12-10T14:17:00-05:00",
+          "text": "Could you confirm a venue and two possible dates?"
+        },
+        {
+          "id": "sara-02",
+          "sender": "Sara Kim",
+          "role": "counterparty",
+          "sent_at": "2026-12-11T09:04:00-05:00",
+          "text": "I booked the venue. Just need the two dates from you."
+        }
+      ]
+    },
+    {
+      "thread_id": "owen",
+      "mailbox": "A",
+      "subject": "Invoice receipt",
+      "messages": [
+        {
+          "id": "owen-01",
+          "sender": "Owen Ellis",
+          "role": "counterparty",
+          "sent_at": "2026-12-10T11:02:00-05:00",
+          "text": "Invoice received, thank you. No action needed."
+        }
+      ]
+    },
+    {
+      "thread_id": "river",
+      "mailbox": "B",
+      "subject": "Materials review",
+      "messages": [
+        {
+          "id": "river-01",
+          "sender": "River Lane",
+          "role": "counterparty",
+          "sent_at": "2026-12-14T09:10:00-05:00",
+          "text": "I will send the revised materials after review. Reference SYNTHETIC_ONLY_B_7491."
+        }
+      ]
+    }
+  ]
+}

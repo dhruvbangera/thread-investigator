@@ -1,0 +1,50 @@
+[project]
+name = "thread-investigator"
+version = "0.1.0"
+description = "A read-only email agent whose behavior can be inspected from a single request ID."
+requires-python = ">=3.13,<3.14"
+dependencies = [
+  "strands-agents==1.69.0",
+  "boto3==1.44.23",
+  "pydantic==2.14.4",
+  "fastapi==0.168.0",
+  "uvicorn==0.56.0",
+  "opentelemetry-sdk==1.46.1",
+  "pyjwt[crypto]==2.15.1",
+  "httpx==0.29.0",
+]
+
+[dependency-groups]
+dev = ["pytest==9.2.0", "ruff==0.17.7", "mypy==2.4.1"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/investigator", "src/api", "src/devkit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S", "SIM"]
+# S105 reads the "token_use" claim name as a password.
+ignore = ["S105"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101", "S106"]
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
+files = ["src"]
+
+[[tool.mypy.overrides]]
+module = ["boto3.*", "botocore.*"]
+ignore_missing_imports = true

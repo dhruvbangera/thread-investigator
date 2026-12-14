@@ -1,0 +1,45 @@
+"""Deterministic checks on the model's answer.
+
+These prove that citations are real and that a deadline has a source. They do not prove that the
+model read the thread correctly. Labelled cases cover that separately.
+"""
+
+import re
+from collections.abc import Mapping
+
+from investigator.contracts import Answer
+from investigator.mail import Message
+
+DATE_CUE = re.compile(
+    r"\b(mon|tues|wednes|thurs|fri|satur|sun)day\b|\b(today|tonight|tomorrow|eod|eow)\b"
+    r"|\b(end|close) of (the )?(day|week|month|business)\b|\bnext week\b"
+    r"|\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.? \d{1,2}\b"
+    r"|\b\d{4}-\d{2}-\d{2}\b|\b\d{1,2}/\d{1,2}\b|\bthe \d{1,2}(st|nd|rd|th)\b"
+    r"|\bin (\d+|a|two|three) (days?|weeks?)\b",
+    re.IGNORECASE,
+)
+
+
+def problems(answer: Answer, delivered: Mapping[str, Message]) -> list[str]:
+    """Return reason codes. An empty list means the answer is supported by what was read."""
+    found = []
+    cited = [delivered[i] for i in answer.evidence_ids if i in delivered]
+    if len(cited) != len(answer.evidence_ids):
+        found.append("citation_not_delivered")
+    if not answer.evidence_ids:
+        found.append("evidence_missing")
+
+    if answer.state == "action_required":
+        if not answer.action:
+            found.append("action_missing")
+        if answer.owner != "me":
+            found.append("owner_missing")
+    elif answer.action:
+        found.append("resolved_with_action")
+
+    if answer.due_date:
+        if not any(DATE_CUE.search(m.text) for m in cited):
+            found.append("deadline_not_cited")
+        elif answer.due_date < max(m.sent_at.date() for m in cited):
+            found.append("deadline_before_evidence")
+    return found
