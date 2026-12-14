@@ -163,7 +163,7 @@ def test_usage_is_unknown_after_an_unexplained_provider_error(store):
 def test_persistent_throttle_fails_visibly(store):
     result, model = run(store, [ModelThrottledException("slow down")] * 9)
     assert (result.status, result.error_code) == ("failed", "throttled")
-    assert model.calls == 2
+    assert model.calls == 3
 
 
 def test_deadline_cancels_a_slow_model(store):

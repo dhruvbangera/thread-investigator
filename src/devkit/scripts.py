@@ -96,7 +96,7 @@ SCRIPTS: dict[str, tuple[dict[str, Any], list[str]]] = {
 
 def _choose(messages: list[Any], call: int) -> Step:
     prompt = messages[0]["content"][0]["text"]
-    found = re.search(r"^Thread: (\S+)", prompt, re.MULTILINE)
+    found = re.search(r'^Exact thread_id for get_thread: "(\S+)"', prompt, re.MULTILINE)
     thread_id = found.group(1) if found else ""
     if call == 0:
         return {"tool": "get_thread", "input": {"thread_id": thread_id}}

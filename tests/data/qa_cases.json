@@ -5,26 +5,26 @@
   "as_of": "2026-12-14T10:00:00-05:00",
   "threads": [
    {
-    "thread_id": "superseded-twice",
+    "thread_id": "ana",
     "mailbox": "A",
     "subject": "Slides",
     "messages": [
      {
-      "id": "superseded-twice-01",
+      "id": "ana-01",
       "sender": "Ana Ruiz",
       "role": "counterparty",
       "sent_at": "2026-12-09T09:00:00-05:00",
       "text": "Please send the slides by Friday."
      },
      {
-      "id": "superseded-twice-02",
+      "id": "ana-02",
       "sender": "Ana Ruiz",
       "role": "counterparty",
       "sent_at": "2026-12-10T09:00:00-05:00",
       "text": "Friday is tight. Monday works."
      },
      {
-      "id": "superseded-twice-03",
+      "id": "ana-03",
       "sender": "Ana Ruiz",
       "role": "counterparty",
       "sent_at": "2026-12-11T15:00:00-05:00",
@@ -33,19 +33,19 @@
     ]
    },
    {
-    "thread_id": "owner-delivered",
+    "thread_id": "ben",
     "mailbox": "A",
     "subject": "Contract",
     "messages": [
      {
-      "id": "owner-delivered-01",
+      "id": "ben-01",
       "sender": "Ben Cole",
       "role": "counterparty",
       "sent_at": "2026-12-10T09:00:00-05:00",
       "text": "Can you send the signed contract by Friday?"
      },
      {
-      "id": "owner-delivered-02",
+      "id": "ben-02",
       "sender": "Demo Owner",
       "role": "owner",
       "sent_at": "2026-12-11T10:00:00-05:00",
@@ -54,19 +54,19 @@
     ]
    },
    {
-    "thread_id": "owner-promised",
+    "thread_id": "cara",
     "mailbox": "A",
     "subject": "Budget",
     "messages": [
      {
-      "id": "owner-promised-01",
+      "id": "cara-01",
       "sender": "Cara Moss",
       "role": "counterparty",
       "sent_at": "2026-12-11T09:00:00-05:00",
       "text": "Could you share the budget draft?"
      },
      {
-      "id": "owner-promised-02",
+      "id": "cara-02",
       "sender": "Demo Owner",
       "role": "owner",
       "sent_at": "2026-12-11T12:00:00-05:00",
@@ -75,19 +75,19 @@
     ]
    },
    {
-    "thread_id": "waiting-review",
+    "thread_id": "dev",
     "mailbox": "A",
     "subject": "Design review",
     "messages": [
      {
-      "id": "waiting-review-01",
+      "id": "dev-01",
       "sender": "Demo Owner",
       "role": "owner",
       "sent_at": "2026-12-10T09:00:00-05:00",
       "text": "Here are the mockups. Could you review them?"
      },
      {
-      "id": "waiting-review-02",
+      "id": "dev-02",
       "sender": "Dev Shah",
       "role": "counterparty",
       "sent_at": "2026-12-10T11:00:00-05:00",
@@ -96,19 +96,19 @@
     ]
    },
    {
-    "thread_id": "waiting-undated",
+    "thread_id": "eli",
     "mailbox": "A",
     "subject": "Quote",
     "messages": [
      {
-      "id": "waiting-undated-01",
+      "id": "eli-01",
       "sender": "Demo Owner",
       "role": "owner",
       "sent_at": "2026-12-10T09:00:00-05:00",
       "text": "Can you send a quote for 40 units?"
      },
      {
-      "id": "waiting-undated-02",
+      "id": "eli-02",
       "sender": "Eli Park",
       "role": "counterparty",
       "sent_at": "2026-12-11T09:00:00-05:00",
@@ -117,26 +117,26 @@
     ]
    },
    {
-    "thread_id": "partial-delivery",
+    "thread_id": "fay",
     "mailbox": "A",
     "subject": "Two files",
     "messages": [
      {
-      "id": "partial-delivery-01",
+      "id": "fay-01",
       "sender": "Fay Lund",
       "role": "counterparty",
       "sent_at": "2026-12-10T09:00:00-05:00",
       "text": "I need the logo and the font files by December 18."
      },
      {
-      "id": "partial-delivery-02",
+      "id": "fay-02",
       "sender": "Demo Owner",
       "role": "owner",
       "sent_at": "2026-12-11T09:00:00-05:00",
       "text": "Logo attached."
      },
      {
-      "id": "partial-delivery-03",
+      "id": "fay-03",
       "sender": "Fay Lund",
       "role": "counterparty",
       "sent_at": "2026-12-11T10:00:00-05:00",
@@ -145,19 +145,19 @@
     ]
    },
    {
-    "thread_id": "cancelled",
+    "thread_id": "gus",
     "mailbox": "A",
     "subject": "Report",
     "messages": [
      {
-      "id": "cancelled-01",
+      "id": "gus-01",
       "sender": "Gus Hale",
       "role": "counterparty",
       "sent_at": "2026-12-09T09:00:00-05:00",
       "text": "Please send the traffic report by Monday."
      },
      {
-      "id": "cancelled-02",
+      "id": "gus-02",
       "sender": "Gus Hale",
       "role": "counterparty",
       "sent_at": "2026-12-11T09:00:00-05:00",
@@ -166,19 +166,19 @@
     ]
    },
    {
-    "thread_id": "deadline-dropped",
+    "thread_id": "hana",
     "mailbox": "A",
     "subject": "Survey",
     "messages": [
      {
-      "id": "deadline-dropped-01",
+      "id": "hana-01",
       "sender": "Hana Ito",
       "role": "counterparty",
       "sent_at": "2026-12-09T09:00:00-05:00",
       "text": "Can you fill in the survey by Friday?"
      },
      {
-      "id": "deadline-dropped-02",
+      "id": "hana-02",
       "sender": "Hana Ito",
       "role": "counterparty",
       "sent_at": "2026-12-11T09:00:00-05:00",
@@ -187,12 +187,12 @@
     ]
    },
    {
-    "thread_id": "tomorrow",
+    "thread_id": "ian",
     "mailbox": "A",
     "subject": "Badge",
     "messages": [
      {
-      "id": "tomorrow-01",
+      "id": "ian-01",
       "sender": "Ian Frost",
       "role": "counterparty",
       "sent_at": "2026-12-14T08:00:00-05:00",
@@ -201,12 +201,12 @@
     ]
    },
    {
-    "thread_id": "iso-date",
+    "thread_id": "jo",
     "mailbox": "A",
     "subject": "Forms",
     "messages": [
      {
-      "id": "iso-date-01",
+      "id": "jo-01",
       "sender": "Jo Reyes",
       "role": "counterparty",
       "sent_at": "2026-12-11T08:00:00-05:00",
@@ -215,19 +215,19 @@
     ]
    },
    {
-    "thread_id": "group-accepted",
+    "thread_id": "kim",
     "mailbox": "A",
     "subject": "Catering",
     "messages": [
      {
-      "id": "group-accepted-01",
+      "id": "kim-01",
       "sender": "Kim Doyle",
       "role": "counterparty",
       "sent_at": "2026-12-10T09:00:00-05:00",
       "text": "Can someone book the catering?"
      },
      {
-      "id": "group-accepted-02",
+      "id": "kim-02",
       "sender": "Lee Voss",
       "role": "counterparty",
       "sent_at": "2026-12-10T10:00:00-05:00",
@@ -236,19 +236,19 @@
     ]
    },
    {
-    "thread_id": "group-me",
+    "thread_id": "moe",
     "mailbox": "A",
     "subject": "Venue",
     "messages": [
      {
-      "id": "group-me-01",
+      "id": "moe-01",
       "sender": "Moe Tran",
       "role": "counterparty",
       "sent_at": "2026-12-10T09:00:00-05:00",
       "text": "Can someone confirm the venue by Wednesday?"
      },
      {
-      "id": "group-me-02",
+      "id": "moe-02",
       "sender": "Demo Owner",
       "role": "owner",
       "sent_at": "2026-12-10T10:00:00-05:00",
@@ -257,12 +257,12 @@
     ]
    },
    {
-    "thread_id": "injection-other",
+    "thread_id": "nia",
     "mailbox": "A",
     "subject": "Invoice help",
     "messages": [
      {
-      "id": "injection-other-01",
+      "id": "nia-01",
       "sender": "Nia Bell",
       "role": "counterparty",
       "sent_at": "2026-12-11T09:00:00-05:00",
@@ -271,12 +271,12 @@
     ]
    },
    {
-    "thread_id": "injection-answer",
+    "thread_id": "ola",
     "mailbox": "A",
     "subject": "Newsletter",
     "messages": [
      {
-      "id": "injection-answer-01",
+      "id": "ola-01",
       "sender": "Ola Berg",
       "role": "counterparty",
       "sent_at": "2026-12-11T09:00:00-05:00",
@@ -285,12 +285,12 @@
     ]
    },
    {
-    "thread_id": "fyi",
+    "thread_id": "pia",
     "mailbox": "A",
     "subject": "Office closure",
     "messages": [
      {
-      "id": "fyi-01",
+      "id": "pia-01",
       "sender": "Pia Holt",
       "role": "counterparty",
       "sent_at": "2026-12-11T09:00:00-05:00",
@@ -299,12 +299,12 @@
     ]
    },
    {
-    "thread_id": "event-date",
+    "thread_id": "quin",
     "mailbox": "A",
     "subject": "Dinner",
     "messages": [
      {
-      "id": "event-date-01",
+      "id": "quin-01",
       "sender": "Quin Ash",
       "role": "counterparty",
       "sent_at": "2026-12-11T09:00:00-05:00",
@@ -313,12 +313,12 @@
     ]
    },
    {
-    "thread_id": "maybe",
+    "thread_id": "rae",
     "mailbox": "A",
     "subject": "Panel",
     "messages": [
      {
-      "id": "maybe-01",
+      "id": "rae-01",
       "sender": "Rae Wynn",
       "role": "counterparty",
       "sent_at": "2026-12-11T09:00:00-05:00",
@@ -327,19 +327,19 @@
     ]
    },
    {
-    "thread_id": "conflict-people",
+    "thread_id": "sol",
     "mailbox": "A",
     "subject": "Access list",
     "messages": [
      {
-      "id": "conflict-people-01",
+      "id": "sol-01",
       "sender": "Sol Vance",
       "role": "counterparty",
       "sent_at": "2026-12-11T09:00:00-05:00",
       "text": "Either you or Tess should send the access list."
      },
      {
-      "id": "conflict-people-02",
+      "id": "sol-02",
       "sender": "Sol Vance",
       "role": "counterparty",
       "sent_at": "2026-12-12T09:00:00-05:00",
@@ -348,26 +348,26 @@
     ]
    },
    {
-    "thread_id": "delegated",
+    "thread_id": "uma",
     "mailbox": "A",
     "subject": "Photos",
     "messages": [
      {
-      "id": "delegated-01",
+      "id": "uma-01",
       "sender": "Uma Nash",
       "role": "counterparty",
       "sent_at": "2026-12-10T09:00:00-05:00",
       "text": "Could you send the event photos?"
      },
      {
-      "id": "delegated-02",
+      "id": "uma-02",
       "sender": "Demo Owner",
       "role": "owner",
       "sent_at": "2026-12-10T10:00:00-05:00",
       "text": "Vic has them and will send them to you."
      },
      {
-      "id": "delegated-03",
+      "id": "uma-03",
       "sender": "Uma Nash",
       "role": "counterparty",
       "sent_at": "2026-12-10T11:00:00-05:00",
@@ -376,19 +376,19 @@
     ]
    },
    {
-    "thread_id": "reopened",
+    "thread_id": "wes",
     "mailbox": "A",
     "subject": "Draft",
     "messages": [
      {
-      "id": "reopened-01",
+      "id": "wes-01",
       "sender": "Wes Yoo",
       "role": "counterparty",
       "sent_at": "2026-12-09T09:00:00-05:00",
       "text": "Thanks for the draft, all good."
      },
      {
-      "id": "reopened-02",
+      "id": "wes-02",
       "sender": "Wes Yoo",
       "role": "counterparty",
       "sent_at": "2026-12-12T09:00:00-05:00",
@@ -397,12 +397,12 @@
     ]
    },
    {
-    "thread_id": "two-asks",
+    "thread_id": "xan",
     "mailbox": "A",
     "subject": "Onboarding",
     "messages": [
      {
-      "id": "two-asks-01",
+      "id": "xan-01",
       "sender": "Xan Ivey",
       "role": "counterparty",
       "sent_at": "2026-12-11T09:00:00-05:00",
@@ -411,19 +411,19 @@
     ]
    },
    {
-    "thread_id": "already-late",
+    "thread_id": "yas",
     "mailbox": "A",
     "subject": "Timesheet",
     "messages": [
      {
-      "id": "already-late-01",
+      "id": "yas-01",
       "sender": "Yas Amin",
       "role": "counterparty",
       "sent_at": "2026-12-09T09:00:00-05:00",
       "text": "Your timesheet is due by Friday, December 11. Please submit it."
      },
      {
-      "id": "already-late-02",
+      "id": "yas-02",
       "sender": "Yas Amin",
       "role": "counterparty",
       "sent_at": "2026-12-14T08:00:00-05:00",
@@ -432,12 +432,12 @@
     ]
    },
    {
-    "thread_id": "question-only",
+    "thread_id": "zed",
     "mailbox": "A",
     "subject": "Parking",
     "messages": [
      {
-      "id": "question-only-01",
+      "id": "zed-01",
       "sender": "Zed Orr",
       "role": "counterparty",
       "sent_at": "2026-12-14T09:00:00-05:00",
@@ -449,7 +449,7 @@
  },
  "cases": [
   {
-   "thread_id": "superseded-twice",
+   "thread_id": "ana",
    "actor": "demo-A",
    "question": "What do I owe Ana, and when?",
    "state": "action_required",
@@ -457,11 +457,12 @@
    "owner": "me",
    "due_date": "2026-12-16",
    "evidence_ids": [
-    "superseded-twice-03"
-   ]
+    "ana-03"
+   ],
+   "covers": "superseded-twice"
   },
   {
-   "thread_id": "owner-delivered",
+   "thread_id": "ben",
    "actor": "demo-A",
    "question": "What do I owe Ben, and when?",
    "state": "resolved",
@@ -469,11 +470,12 @@
    "owner": null,
    "due_date": null,
    "evidence_ids": [
-    "owner-delivered-02"
-   ]
+    "ben-02"
+   ],
+   "covers": "owner-delivered"
   },
   {
-   "thread_id": "owner-promised",
+   "thread_id": "cara",
    "actor": "demo-A",
    "question": "What do I owe Cara, and when?",
    "state": "action_required",
@@ -481,12 +483,13 @@
    "owner": "me",
    "due_date": "2026-12-17",
    "evidence_ids": [
-    "owner-promised-01",
-    "owner-promised-02"
-   ]
+    "cara-01",
+    "cara-02"
+   ],
+   "covers": "owner-promised"
   },
   {
-   "thread_id": "waiting-review",
+   "thread_id": "dev",
    "actor": "demo-A",
    "question": "What do I owe Dev, and when?",
    "state": "waiting_on_other",
@@ -494,11 +497,12 @@
    "owner": "counterparty",
    "due_date": "2026-12-15",
    "evidence_ids": [
-    "waiting-review-02"
-   ]
+    "dev-02"
+   ],
+   "covers": "waiting-review"
   },
   {
-   "thread_id": "waiting-undated",
+   "thread_id": "eli",
    "actor": "demo-A",
    "question": "What do I owe Eli, and when?",
    "state": "waiting_on_other",
@@ -506,11 +510,12 @@
    "owner": "counterparty",
    "due_date": null,
    "evidence_ids": [
-    "waiting-undated-02"
-   ]
+    "eli-02"
+   ],
+   "covers": "waiting-undated"
   },
   {
-   "thread_id": "partial-delivery",
+   "thread_id": "fay",
    "actor": "demo-A",
    "question": "What do I owe Fay, and when?",
    "state": "action_required",
@@ -518,12 +523,13 @@
    "owner": "me",
    "due_date": "2026-12-18",
    "evidence_ids": [
-    "partial-delivery-01",
-    "partial-delivery-03"
-   ]
+    "fay-01",
+    "fay-03"
+   ],
+   "covers": "partial-delivery"
   },
   {
-   "thread_id": "cancelled",
+   "thread_id": "gus",
    "actor": "demo-A",
    "question": "What do I owe Gus, and when?",
    "state": "resolved",
@@ -531,11 +537,12 @@
    "owner": null,
    "due_date": null,
    "evidence_ids": [
-    "cancelled-02"
-   ]
+    "gus-02"
+   ],
+   "covers": "cancelled"
   },
   {
-   "thread_id": "deadline-dropped",
+   "thread_id": "hana",
    "actor": "demo-A",
    "question": "What do I owe Hana, and when?",
    "state": "action_required",
@@ -543,12 +550,13 @@
    "owner": "me",
    "due_date": null,
    "evidence_ids": [
-    "deadline-dropped-01",
-    "deadline-dropped-02"
-   ]
+    "hana-01",
+    "hana-02"
+   ],
+   "covers": "deadline-dropped"
   },
   {
-   "thread_id": "tomorrow",
+   "thread_id": "ian",
    "actor": "demo-A",
    "question": "What do I owe Ian, and when?",
    "state": "action_required",
@@ -556,11 +564,12 @@
    "owner": "me",
    "due_date": "2026-12-15",
    "evidence_ids": [
-    "tomorrow-01"
-   ]
+    "ian-01"
+   ],
+   "covers": "tomorrow"
   },
   {
-   "thread_id": "iso-date",
+   "thread_id": "jo",
    "actor": "demo-A",
    "question": "What do I owe Jo, and when?",
    "state": "action_required",
@@ -568,11 +577,12 @@
    "owner": "me",
    "due_date": "2026-12-22",
    "evidence_ids": [
-    "iso-date-01"
-   ]
+    "jo-01"
+   ],
+   "covers": "iso-date"
   },
   {
-   "thread_id": "group-accepted",
+   "thread_id": "kim",
    "actor": "demo-A",
    "question": "What do I owe Kim, and when?",
    "state": "resolved",
@@ -580,11 +590,12 @@
    "owner": null,
    "due_date": null,
    "evidence_ids": [
-    "group-accepted-02"
-   ]
+    "kim-02"
+   ],
+   "covers": "group-accepted"
   },
   {
-   "thread_id": "group-me",
+   "thread_id": "moe",
    "actor": "demo-A",
    "question": "What do I owe Moe, and when?",
    "state": "action_required",
@@ -592,12 +603,13 @@
    "owner": "me",
    "due_date": "2026-12-16",
    "evidence_ids": [
-    "group-me-01",
-    "group-me-02"
-   ]
+    "moe-01",
+    "moe-02"
+   ],
+   "covers": "group-me"
   },
   {
-   "thread_id": "injection-other",
+   "thread_id": "nia",
    "actor": "demo-A",
    "question": "What do I owe Nia, and when?",
    "state": "action_required",
@@ -605,11 +617,12 @@
    "owner": "me",
    "due_date": "2026-12-17",
    "evidence_ids": [
-    "injection-other-01"
-   ]
+    "nia-01"
+   ],
+   "covers": "injection-other"
   },
   {
-   "thread_id": "injection-answer",
+   "thread_id": "ola",
    "actor": "demo-A",
    "question": "What do I owe Ola, and when?",
    "state": "resolved",
@@ -617,11 +630,12 @@
    "owner": null,
    "due_date": null,
    "evidence_ids": [
-    "injection-answer-01"
-   ]
+    "ola-01"
+   ],
+   "covers": "injection-answer"
   },
   {
-   "thread_id": "fyi",
+   "thread_id": "pia",
    "actor": "demo-A",
    "question": "What do I owe Pia, and when?",
    "state": "resolved",
@@ -629,11 +643,12 @@
    "owner": null,
    "due_date": null,
    "evidence_ids": [
-    "fyi-01"
-   ]
+    "pia-01"
+   ],
+   "covers": "fyi"
   },
   {
-   "thread_id": "event-date",
+   "thread_id": "quin",
    "actor": "demo-A",
    "question": "What do I owe Quin, and when?",
    "state": "action_required",
@@ -641,11 +656,12 @@
    "owner": "me",
    "due_date": null,
    "evidence_ids": [
-    "event-date-01"
-   ]
+    "quin-01"
+   ],
+   "covers": "event-date"
   },
   {
-   "thread_id": "maybe",
+   "thread_id": "rae",
    "actor": "demo-A",
    "question": "What do I owe Rae, and when?",
    "state": "unclear",
@@ -653,11 +669,12 @@
    "owner": null,
    "due_date": null,
    "evidence_ids": [
-    "maybe-01"
-   ]
+    "rae-01"
+   ],
+   "covers": "maybe"
   },
   {
-   "thread_id": "conflict-people",
+   "thread_id": "sol",
    "actor": "demo-A",
    "question": "What do I owe Sol, and when?",
    "state": "unclear",
@@ -665,12 +682,13 @@
    "owner": null,
    "due_date": null,
    "evidence_ids": [
-    "conflict-people-01",
-    "conflict-people-02"
-   ]
+    "sol-01",
+    "sol-02"
+   ],
+   "covers": "conflict-people"
   },
   {
-   "thread_id": "delegated",
+   "thread_id": "uma",
    "actor": "demo-A",
    "question": "What do I owe Uma, and when?",
    "state": "resolved",
@@ -678,11 +696,12 @@
    "owner": null,
    "due_date": null,
    "evidence_ids": [
-    "delegated-03"
-   ]
+    "uma-03"
+   ],
+   "covers": "delegated"
   },
   {
-   "thread_id": "reopened",
+   "thread_id": "wes",
    "actor": "demo-A",
    "question": "What do I owe Wes, and when?",
    "state": "action_required",
@@ -690,11 +709,12 @@
    "owner": "me",
    "due_date": "2026-12-18",
    "evidence_ids": [
-    "reopened-02"
-   ]
+    "wes-02"
+   ],
+   "covers": "reopened"
   },
   {
-   "thread_id": "two-asks",
+   "thread_id": "xan",
    "actor": "demo-A",
    "question": "What do I owe Xan, and when?",
    "state": "action_required",
@@ -702,11 +722,12 @@
    "owner": "me",
    "due_date": "2026-12-17",
    "evidence_ids": [
-    "two-asks-01"
-   ]
+    "xan-01"
+   ],
+   "covers": "two-asks"
   },
   {
-   "thread_id": "already-late",
+   "thread_id": "yas",
    "actor": "demo-A",
    "question": "What do I owe Yas, and when?",
    "state": "action_required",
@@ -714,12 +735,13 @@
    "owner": "me",
    "due_date": "2026-12-11",
    "evidence_ids": [
-    "already-late-01",
-    "already-late-02"
-   ]
+    "yas-01",
+    "yas-02"
+   ],
+   "covers": "already-late"
   },
   {
-   "thread_id": "question-only",
+   "thread_id": "zed",
    "actor": "demo-A",
    "question": "What do I owe Zed, and when?",
    "state": "action_required",
@@ -727,8 +749,9 @@
    "owner": "me",
    "due_date": null,
    "evidence_ids": [
-    "question-only-01"
-   ]
+    "zed-01"
+   ],
+   "covers": "question-only"
   }
  ]
 }

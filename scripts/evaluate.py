@@ -62,7 +62,8 @@ def main() -> None:
         row = {"case": case["thread_id"], "wrong": wrong, "expected": case, "answer": got}
         rows.append(row | {"spans": spans})
         action = f"  action: {got['action']}" if got and got["action"] else ""
-        print(f"{'ok  ' if not wrong else 'MISS'} {case['thread_id']} {', '.join(wrong)}{action}")
+        topic = case.get("covers", case["thread_id"])
+        print(f"{'ok  ' if not wrong else 'MISS'} {topic} {', '.join(wrong)}{action}")
         cost = estimate_usd(result.usage)
         if cost is None:
             print("Usage is unknown for this run, so spend can't be bounded. Stopped.")

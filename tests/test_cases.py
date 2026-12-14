@@ -56,3 +56,11 @@ def test_the_answer_key_is_not_in_shipped_code():
     assert "expected.json" not in text
     assert "qa_cases" not in text
     assert "devkit" not in "\n".join(p.read_text() for p in ROOT.glob("src/investigator/*.py"))
+
+
+def test_thread_ids_do_not_hint_at_the_answer():
+    """The model sees these IDs, so each one is only the other person's first name."""
+    for thread in QA["mail"]["threads"]:
+        other = next(m["sender"] for m in thread["messages"] if m["role"] != "owner")
+        assert thread["thread_id"] == other.split()[0].lower()
+        assert all(m["id"].startswith(f"{thread['thread_id']}-") for m in thread["messages"])
