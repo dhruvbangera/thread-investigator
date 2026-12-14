@@ -4,7 +4,8 @@ Ask what you owe someone in an email thread, get an answer that cites the messag
 one request ID through every service, timing and access decision behind it.
 
 **[Open the demo](https://dhruvbangera.github.io/thread-investigator/)** in your browser, no sign-in needed, or
-**[watch the 1-minute walkthrough](https://dhruvbangera.github.io/thread-investigator/demo.mp4)**. The demo plays saved runs and calls no model.
+**[watch the 1-minute walkthrough](https://dhruvbangera.github.io/thread-investigator/demo.mp4)**. The demo plays saved runs and calls no
+model. The video's voice and music were generated locally with Qwen3-TTS and ACE-Step 1.5.
 
 ![Workspace showing the answer "Send Maya the revised pricing sheet by Tuesday, December 15", with the message that moved the deadline highlighted](docs/images/workspace.png)
 
