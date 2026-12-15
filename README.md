@@ -5,12 +5,16 @@ one request ID through every service, timing and access decision behind it.
 
 **[Open the demo](https://dhruvbangera.github.io/thread-investigator/)** in your browser, no sign-in needed, or
 **[watch the 1-minute walkthrough](https://dhruvbangera.github.io/thread-investigator/demo.mp4)**. The demo plays saved runs and calls no
-model. The video's voice and music were generated locally with Qwen3-TTS and ACE-Step 1.5.
+model.
 
 ![Workspace showing the answer "Send Maya the revised pricing sheet by Tuesday, December 15", with the message that moved the deadline highlighted](docs/images/workspace.png)
 
-A read-only email agent built with Strands Agents, Amazon Ergo on Bedrock and AgentCore Runtime. All
-mail and people are invented.
+A read-only email agent. One Strands Agents SDK agent calls Amazon Ergo through the Amazon Bedrock
+Converse API and runs in a Linux ARM64 Docker container on Amazon Bedrock AgentCore Runtime. AWS
+CloudFormation provisions Amazon ECR, Amazon Cognito, least-privilege IAM roles and Amazon CloudWatch
+logs, and OpenTelemetry ties every step to one request ID. The backend is Python with FastAPI and
+Pydantic. The UI is TypeScript with Preact and Vite. GitHub Actions tests both and publishes the replay to
+GitHub Pages. All mail and people are invented.
 
 | Path | Status |
 | --- | --- |
@@ -20,9 +24,11 @@ mail and people are invented.
 
 ## Quick start
 
-To run the same demo yourself, you need Node 24 and Make.
+To run the same demo yourself, you need Git, Node 24 and Make.
 
 ```bash
+git clone https://github.com/dhruvbangera/thread-investigator.git
+cd thread-investigator
 make demo        # http://localhost:4173
 ```
 
@@ -68,6 +74,14 @@ answer:
 }
 ```
 
+## Where to look in the code
+
+- [`src/investigator/agent.py`](src/investigator/agent.py): the Strands agent, its two read-only tools and the answer checks
+- [`src/investigator/policy.py`](src/investigator/policy.py): the mailbox access check and audit write before every read
+- [`src/investigator/telemetry.py`](src/investigator/telemetry.py): OpenTelemetry spans keyed to the request ID, with the field allowlist
+- [`infra/template.yaml`](infra/template.yaml): the CloudFormation stack, including the IAM roles
+- [`.github/workflows/ci.yml`](.github/workflows/ci.yml): the CI pipeline and the Pages deploy
+
 ## Decisions
 
 - **The model never chooses whose mail it reads.** The mailbox comes from signed Cognito groups.
@@ -76,14 +90,21 @@ answer:
   returned. If that write fails, the run stops.
 - **Answers must cite what was read.** Code rejects a citation the agent never opened, or a deadline
   with no dated source. The agent gets one chance to correct it.
-- **Telemetry can't carry content.** Spans pass through an allowlist of fields, so prompts, messages
-  and tokens have no way in. SDK auto-instrumentation is off because it captures them.
+- **Telemetry keeps content out by design.** Exported spans keep only allowlisted fields, and SDK
+  auto-instrumentation is off because it records prompts. The live checks found no mail content in the
+  logs. Token counts are kept. Sign-in tokens are not.
+- **Credentials never reach the browser.** Sign-in uses the OAuth 2.0 authorization code flow with PKCE.
+  The local backend holds the tokens, and the browser gets only an HttpOnly session cookie.
+- **IAM is scoped to named resources.** The runtime role can pull one image, call one inference profile
+  and write to its own log groups. The two wildcards are the ECR sign-in token, which AWS doesn't allow
+  to be scoped, and AgentCore's own log path.
 - **A lost connection is not retried.** The run may have been billed, so it is shown as an unknown
   outcome and left to the user.
 - **Failures stay visible.** The live path never falls back to the replay. They are separate builds,
   and the replay contains no API client.
 - **The live web app stays local.** The hosted demo is static files with no link to AWS. Only the
-  agent runs in AWS, so nothing bills while idle except cents of storage.
+  agent runs in AWS, and it costs nothing while idle. Logs, metrics and the stored image still cost a
+  little until `make destroy`.
 
 ## Verification
 
@@ -96,6 +117,8 @@ answer:
 | Locked evaluation, 96 unseen threads, 3 runs each | **Pass.** 273 of 288 runs fully correct (94.8%), 0 missed obligations, 0 of 24 hidden instructions obeyed |
 | 48 AWS runs at 1, 5 and 10 at once | 46 complete, 2 throttled, 0 evidence leaks. Median 5 to 7 s. |
 
+GitHub Actions runs the Python tests, the Playwright and axe browser tests and the ARM64 container checks
+on every push, then deploys the replay to GitHub Pages. AWS deployment is run by hand with `make`.
 Details and commands are in [docs/verification.md](docs/verification.md).
 
 ### How the evaluation was kept honest
@@ -123,6 +146,10 @@ testing and $0 after `make destroy`.
 - The audit trail covers the agent's reads. Opening your own inbox in the app is access-checked but
   not audited.
 - Sign-in sessions live in memory, so restarting the local API signs you out.
+
+## Credits
+
+The walkthrough's voice and music were generated locally with Qwen3-TTS and ACE-Step 1.5.
 
 ## License
 
