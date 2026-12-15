@@ -47,7 +47,7 @@ Run on December 14, 2026, in us-east-2 on a new Free plan account.
 | `make evaluate`, development threads | 27 of 30 |
 | `make load LIVE=1` | 46 of 48 complete, 0 evidence leaks, every trace complete |
 | `make rollback` | Pass: the earlier image passed the live check, and so did the redeploy after it |
-| Teardown and final bill | Not run yet |
+| `make destroy` | Pass on December 14, 2026: the stack, images, sign-in pool and AgentCore's service log group were deleted. `make inventory` and a direct check in us-east-2 and us-east-1 found nothing left. The bill showed $0.00 posted that day, and the free-plan credit was untouched. Billing lags, so the final bill is not confirmed yet. |
 
 All live testing used about $2.40 of inference, estimated from token counts. Runtime and logs are
 extra. The live check failed once, right after the last deploy, when the second demo user's sign-in did not

@@ -20,7 +20,7 @@ GitHub Pages. All mail and people are invented.
 | --- | --- |
 | Replay, no credentials | Working, and [hosted on GitHub Pages](https://dhruvbangera.github.io/thread-investigator/). Tested from phone to desktop. |
 | Local app and ARM64 container, scripted model | Working. Tested offline. |
-| Live on AWS | Deployed and tested on December 14, 2026, from sign-in to audit trail. Teardown not run yet. |
+| Live on AWS | Deployed and tested on December 14, 2026, from sign-in to audit trail, then torn down with `make destroy`. The demo replays the recorded run. |
 
 ## Quick start
 
@@ -103,8 +103,8 @@ answer:
 - **Failures stay visible.** The live path never falls back to the replay. They are separate builds,
   and the replay contains no API client.
 - **The live web app stays local.** The hosted demo is static files with no link to AWS. Only the
-  agent runs in AWS, and it costs nothing while idle. Logs, metrics and the stored image still cost a
-  little until `make destroy`.
+  agent runs in AWS, and it costs nothing while idle. Logs, metrics and the stored image cost a little
+  until `make destroy` removes them.
 
 ## Verification
 
