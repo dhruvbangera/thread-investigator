@@ -1,5 +1,10 @@
 # Thread Investigator
 
+[![CI](https://github.com/dhruvbangera/thread-investigator/actions/workflows/ci.yml/badge.svg)](https://github.com/dhruvbangera/thread-investigator/actions/workflows/ci.yml)
+[![Demo](https://img.shields.io/badge/demo-live-2ea44f)](https://dhruvbangera.github.io/thread-investigator/)
+[![Locked evaluation](https://img.shields.io/badge/locked%20eval-273%2F288%20pass-2ea44f)](evals/RESULT.json)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 Ask what you owe someone in an email thread, get an answer that cites the messages, then follow that
 one request ID through every service, timing and access decision behind it.
 
